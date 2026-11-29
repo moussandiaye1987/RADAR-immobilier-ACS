@@ -183,6 +183,17 @@
      ],
      "ecarts": [],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-11-29": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774"
+     ],
+     "constat": "la fiche 41482774 redirige toujours vers la page de recherche « mareuil-les-meaux-77100/vente-commerces » (annonce retirée) ; le site de l'agence (investisseur-immo.fr) est refusé par le proxy réseau (403) ; parmi les 3 650 candidates BureauxLocaux du 29/11/2026, aucune offre Investisseur Immo de deux cellules à Mareuil-lès-Meaux (seulement GHT Immo 2 277 m² et 240 m², Karea 177 m²)",
+     "concordances": [
+      "aucune nouvelle (seulement celles des examens précédents, d'après l'extrait du moteur de recherche)"
+     ],
+     "ecarts": [],
+     "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
     }
    }
   },

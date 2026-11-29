@@ -4979,5 +4979,269 @@
   "decision": "doublon",
   "motif": "Vaux-le-Pénil : même offre que BureauxLocaux 43383464 (ajoutée)",
   "_id": "vaux-le-penil-local-commercial-loue-superette-573"
+ },
+ "43384151": {
+  "date": "2026-11-29",
+  "decision": "retenue",
+  "motif": "Bureaux « Erpéables » en partie occupés par une micro-crèche",
+  "_id": "montigny-le-bretonneux-observatoire-bureaux-rdc-erpeables-micro-creche-283"
+ },
+ "43384970": {
+  "date": "2026-11-29",
+  "decision": "retenue",
+  "motif": "Bâtiment d'activité neuf de 1 426 m², parc des Temps Modernes",
+  "_id": "chanteloup-en-brie-temps-modernes-batiment-activite-hsp8-1426"
+ },
+ "42833688": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même bâtiment de 1 426 m² (SCAMAC)",
+  "_id": "chanteloup-en-brie-temps-modernes-batiment-activite-hsp8-1426"
+ },
+ "43384974": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même offre EOL (1 427 m², même prix à 2 150 € près)",
+  "_id": "chanteloup-en-brie-temps-modernes-batiment-activite-hsp8-1426"
+ },
+ "42452577": {
+  "date": "2026-11-29",
+  "decision": "retenue",
+  "motif": "Local d'activité indépendant neuf de 781 m²",
+  "_id": "chanteloup-en-brie-karea-local-activite-independant-hsp8-781"
+ },
+ "42847064": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même local de 781-786 m² (SISTOM)",
+  "_id": "chanteloup-en-brie-karea-local-activite-independant-hsp8-781"
+ },
+ "43384969": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même local de 781 m² (EOL, titre « A LOUER »)",
+  "_id": "chanteloup-en-brie-karea-local-activite-independant-hsp8-781"
+ },
+ "43384975": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même bâtiment de 867 m² que chanteloup-en-brie-temps-modernes-867",
+  "_id": "chanteloup-en-brie-temps-modernes-867"
+ },
+ "43384971": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même bâtiment de 1 027 m² que chanteloup-en-brie-1027",
+  "_id": "chanteloup-en-brie-1027"
+ },
+ "40673198": {
+  "date": "2026-11-29",
+  "decision": "retenue",
+  "motif": "Local de 600 m² en RDC (local « crèche » du plan)",
+  "_id": "nanterre-groues-canopee-local-rdc-ex-creche-plan-600"
+ },
+ "40636299": {
+  "date": "2026-11-29",
+  "decision": "retenue",
+  "motif": "Bureaux en duplex avec RDC de 295 m², « ERP ( à vérifier) »",
+  "_id": "courbevoie-guynemer-bureaux-duplex-rdc-entree-independante-erp-a-verifier-569"
+ },
+ "42359073": {
+  "date": "2026-11-29",
+  "decision": "retenue",
+  "motif": "Bâtiment indépendant, loft avec grand volume en RDC",
+  "_id": "boulogne-pelloutier-batiment-independant-loft-rdc-hsp-585"
+ },
+ "42459837": {
+  "date": "2026-11-29",
+  "decision": "retenue",
+  "motif": "Bâtiment d'angle en pleine propriété, RDC + mezzanine + sous-sol",
+  "_id": "neuilly-casimir-pinel-batiment-angle-rdc-sous-sol-mezzanine-734"
+ },
+ "42514030": {
+  "date": "2026-11-29",
+  "decision": "retenue",
+  "motif": "Immeuble indépendant « Accès PMR et ERP »",
+  "_id": "paris10-canal-saint-martin-immeuble-independant-atypique-erp-pmr-645"
+ },
+ "43268451": {
+  "date": "2026-11-29",
+  "decision": "retenue",
+  "motif": "Murs libres de boutique, 318 m² en RDC",
+  "_id": "paris13-tolbiac-murs-libres-boutique-rdc-sous-sol-porte-cochere-633"
+ },
+ "43384109": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Doublon possible de dammarie-les-lys-eol-local-activite-terrain-5500-hsp7-1050 (même terrain ≈ 5 500 m², hangar/préau de 300 m², 3 accès de plain-pied ; autre agence, découpage et prix différents) : non ajouté",
+  "_id": "dammarie-les-lys-eol-local-activite-terrain-5500-hsp7-1050"
+ },
+ "42359624": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même bâtiment Evolis que 43384109 (750 m², 995 000 €, vente ou location) : doublon possible de dammarie-les-lys-eol-…-1050",
+  "_id": "dammarie-les-lys-eol-local-activite-terrain-5500-hsp7-1050"
+ },
+ "43384976": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Courtry 700 m² : « à la location » (location seule)",
+  "_id": ""
+ },
+ "43384978": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Courtry 1 225 m² : « à la location » (location seule)",
+  "_id": ""
+ },
+ "43384112": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Bailly-Romainvilliers : programme neuf de 8 387 m² divisible dès 353 m², prix d'un lot",
+  "_id": ""
+ },
+ "43384146": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Paris 11e : immeuble de bureaux R+5 à vendre ou à louer, prix non communiqué, plateaux en étages",
+  "_id": ""
+ },
+ "43384113": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Magny-le-Hongre : bureaux de 216 m², niveau non précisé, aucun accueil du public décrit",
+  "_id": ""
+ },
+ "42357555": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Gennevilliers : bureaux divisibles dès 417 m² en immeuble de standing, niveaux non précisés, prix d'un lot (« à partir de »)",
+  "_id": ""
+ },
+ "42359048": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même immeuble Riverside que saint-cloud-carnot-erp3-2231",
+  "_id": "saint-cloud-carnot-erp3-2231"
+ },
+ "40694190": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même immeuble Riverside que saint-cloud-carnot-erp3-2231",
+  "_id": "saint-cloud-carnot-erp3-2231"
+ },
+ "40684633": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même local d'angle de plain-pied de 550 m² que paris20-flagship-murs-boutique-angle-plain-pied-550 (Leaseo, 2 790 000 €)",
+  "_id": "paris20-flagship-murs-boutique-angle-plain-pied-550"
+ },
+ "40623996": {
+  "date": "2026-11-29",
+  "decision": "doublon",
+  "motif": "Même local d'angle de 544-550 m² (Korn Immobilier)",
+  "_id": "paris20-flagship-murs-boutique-angle-plain-pied-550"
+ },
+ "38481805": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Paris 18e rue Letort : deux lots de bureaux en RDC de 145 et 100 m² (< 150 m² chacun), prix « à partir de » 420 000 €",
+  "_id": ""
+ },
+ "43311421": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Saint-Cyr-l'École 412 m² : « Nous vous proposons à la location » (EOL) ; prix de vente affiché sans offre de vente décrite",
+  "_id": ""
+ },
+ "paruvendu-1293805379": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Grez-sur-Loing : local industriel de 468 m² avec quai poids lourds, 399 000 € (entrepôt sans accueil du public)",
+  "_id": ""
+ },
+ "paruvendu-1291066880": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Palaiseau : fonds de commerce de restaurant de 250 m² (fonds seul)",
+  "_id": ""
+ },
+ "paruvendu-1295776668": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Joinville-le-Pont : fonds de restaurant traiteur, 210 m² + logement (fonds seul)",
+  "_id": ""
+ },
+ "eol-69362": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Saint-Germain-Laxis 530 m² : local d'activité neuf « en cours de livraison » (bien non livré)",
+  "_id": ""
+ },
+ "eol-107857": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Limeil-Brévannes 400 m² : local d'activité en VEFA, bâtiment non indépendant (bien non livré)",
+  "_id": ""
+ },
+ "eol-74400": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Villepinte : bureaux de 260 m² au 1er étage",
+  "_id": ""
+ },
+ "eol-26362": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Noisy-le-Grand : plateau de bureaux en R+6, « à louer »",
+  "_id": ""
+ },
+ "eol-34253": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Saint-Aubin : bureaux au 1er étage, location ou vente",
+  "_id": ""
+ },
+ "eol-49179": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Les Ulis 180 m² : bureaux, location ou vente, niveau non précisé",
+  "_id": ""
+ },
+ "eol-108678": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Évry-Courcouronnes : immeuble de bureaux de 1 240 m² en location ou vente",
+  "_id": ""
+ },
+ "eol-74480": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Savigny-le-Temple : site industriel de 21 426 m², prix « nous consulter »",
+  "_id": ""
+ },
+ "eol-141565": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Louvres : entrepôt de 3 502 m² à 6 933 960 € (> 6 M€)",
+  "_id": ""
+ },
+ "eol-13282": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Louvres : entrepôt de 3 959 m² à 7 423 125 € (> 6 M€)",
+  "_id": ""
+ },
+ "eol-147317": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Servon : entrepôt de 5 400 m² à 7 000 000 € (> 6 M€)",
+  "_id": ""
+ },
+ "laforet-53046562": {
+  "date": "2026-11-29",
+  "decision": "ecartee",
+  "motif": "Paris 10e rue Paradis : 150 m² affichés mais 97 m² de RDC + 45 m² de sous-sol décrits (< 150 m²), republication de 52962421",
+  "_id": ""
  }
 }
