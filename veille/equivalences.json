@@ -96,6 +96,21 @@
       "aucune fiche de vente accessible pour comparer le prix (1 215 000 €) et le logement de 271 m²"
      ],
      "conclusion": "statut laissé « probable » ; passage en « verifiee » toujours proposé au propriétaire"
+    },
+    "examen_2026-11-30": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--40845249",
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--41900855",
+      "https://www.bureauxlocaux.com/annonce/location-local-dactivites-villeneuve-le-roi-94290--39409530"
+     ],
+     "constat": "les deux fiches de vente redirigent toujours vers la recherche « villeneuve-le-roi-94290/vente-entrepots » (retirées) ; la fiche 39409530 « A LOUER - A VENDRE » (BNP Paribas RE) est en ligne",
+     "concordances": [
+      "fiche 39409530 : mêmes distances de transport que l'annonce du radar, au mètre près (RER C Ablon 980 m, Orly-Ville 1,2 km, Villeneuve-le-Roi 1,4 km ; T9 Orly - Gaston Viens 1,4 km), même surface d'activité 1 196 m², hauteur ≈ 5 m, même agence"
+     ],
+     "ecarts": [
+      "aucune fiche de vente accessible : prix de 1 215 000 € et logement de 271 m² non retrouvés sur la fiche ouverte"
+     ],
+     "conclusion": "même bien très probable (description identique), mais l'équivalence porte sur les fiches de vente, retirées : statut laissé « probable »"
     }
    }
   },
