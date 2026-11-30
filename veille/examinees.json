@@ -5243,5 +5243,251 @@
   "decision": "ecartee",
   "motif": "Paris 10e rue Paradis : 150 m² affichés mais 97 m² de RDC + 45 m² de sous-sol décrits (< 150 m²), republication de 52962421",
   "_id": ""
+ },
+ "42359080": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Issy 295 m² RDC neuf, vente ou location",
+  "_id": "issy-les-moulineaux-rdc-neuf-vitrine-acces-independant-295"
+ },
+ "42593450": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Issy 350 m² RDC",
+  "_id": "issy-les-moulineaux-trois-moulins-local-commercial-rdc-350"
+ },
+ "42076905": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Courbevoie immeuble indépendant 483 m²",
+  "_id": "courbevoie-immeuble-independant-bureaux-activites-rdc-hsp-4m70-483"
+ },
+ "42547629": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Neuilly immeuble indépendant 420 m²",
+  "_id": "neuilly-bineau-immeuble-independant-rooftop-2-parkings-420"
+ },
+ "40671617": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Courbevoie bâtiment indépendant 735 m²",
+  "_id": "courbevoie-bnp-batiment-independant-activite-rdc-hsp-5m5-735"
+ },
+ "36993823": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Colombes bâtiment indépendant 597 m²",
+  "_id": "colombes-colbert-batiment-independant-activite-plain-pied-pc-1215-597"
+ },
+ "39121096": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Paris 13e 150 m² RDC HSP 5,30 m",
+  "_id": "paris13-bnf-local-rdc-hsp-5m30-vitrine-entree-independante-150"
+ },
+ "paruvendu-1293796774": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Antony murs loués pharmacie 337 m²",
+  "_id": "antony-murs-pharmacie-loues-rdc-plain-pied-337"
+ },
+ "paruvendu-1290660195": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Gazeran 155 m²",
+  "_id": "gazeran-za-local-commercial-vitrine-2-places-155"
+ },
+ "paruvendu-1291704298": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Saint-Pierre-lès-Nemours immeuble de bureaux 546 m²",
+  "_id": "saint-pierre-les-nemours-immeuble-bureaux-accueil-26-bureaux-546"
+ },
+ "paruvendu-1296518422": {
+  "date": "2026-11-30",
+  "decision": "retenue",
+  "motif": "Chanteloup-les-Vignes YFIMO 980 m²",
+  "_id": "chanteloup-les-vignes-yfimo-batiment-independant-entrepot-hsp9-980"
+ },
+ "43383402": {
+  "date": "2026-11-30",
+  "decision": "doublon",
+  "motif": "Rueil 699 m² Corpimmo réf. 7780 = rueil-belle-rive (même réf., même adresse, même prix)",
+  "_id": "rueil-belle-rive-bureaux-rdc-rdj-jardin-terrasse-15-parkings-699"
+ },
+ "43391397": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Créteil : ensemble mixte loué (boulangerie, atelier) avec appartement duplex (logement, murs occupés)",
+  "_id": ""
+ },
+ "42355282": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Antony 333 m² Immprove : bâtiment avec partie habitation (logement)",
+  "_id": ""
+ },
+ "42739673": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Paris 16e Pierre-Ier-de-Serbie : bureaux au 1er étage",
+  "_id": ""
+ },
+ "43137035": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Courbevoie 230 m² : local d'activité en immeuble mixte, niveau non précisé",
+  "_id": ""
+ },
+ "paruvendu-1294862509": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Saclay murs commerciaux loués : 195 m² (titre) contre 220 m² (description), activité du locataire non décrite — à vérifier",
+  "_id": ""
+ },
+ "paruvendu-1296518438": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Plaisir : programme neuf divisible par unités de 498 m² (prix d'ensemble)",
+  "_id": ""
+ },
+ "paruvendu-1298001247": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Mulcent : fonds de restaurant (fonds seul)",
+  "_id": ""
+ },
+ "paruvendu-1298002164": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Cergy : fonds de restauration rapide (fonds seul)",
+  "_id": ""
+ },
+ "paruvendu-1291056729": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Saclay : fonds de restaurant (fonds seul)",
+  "_id": ""
+ },
+ "paruvendu-1295056791": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Asnières : fonds de restaurant japonais (fonds seul)",
+  "_id": ""
+ },
+ "paruvendu-1293796550": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Paris 15e : fonds de restaurant (fonds seul)",
+  "_id": ""
+ },
+ "paruvendu-1270903632": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Morainvilliers : ancienne tuilerie « maison ou bureaux » avec combles habitables (usage mixte logement)",
+  "_id": ""
+ },
+ "paruvendu-1296633777": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Argenteuil : 9 box de stockage loués de 23 à 107 m²",
+  "_id": ""
+ },
+ "paruvendu-1295260934": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Achères : local de stockage de 91 m²",
+  "_id": ""
+ },
+ "paruvendu-1296137972": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Meaux : murs de restaurant 80 m² + cave (< 150 m²)",
+  "_id": ""
+ },
+ "paruvendu-1295315111": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Paris 5e : boutique de 85 m² (< 150 m²)",
+  "_id": ""
+ },
+ "paruvendu-1296020196": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Paris 15e : boutique de 86 m² (< 150 m²)",
+  "_id": ""
+ },
+ "paruvendu-1297549411": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Limay : local de 39 m² (< 150 m²)",
+  "_id": ""
+ },
+ "paruvendu-1298046236": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Gonesse : appartement F2 de 53 m² (logement)",
+  "_id": ""
+ },
+ "eol-91159": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Moissy-Cramayel : programme en VEFA divisible dès 439 m²",
+  "_id": ""
+ },
+ "eol-106034": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Persan : cellules de stockage divisibles dès 1 304 m²",
+  "_id": ""
+ },
+ "eol-142933": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Bondoufle : local d'activité en VEFA (non livré)",
+  "_id": ""
+ },
+ "eol-112071": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Buchelay : bâtiment de 1 989 m² divisible, prix d'un lot",
+  "_id": ""
+ },
+ "eol-105996": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Gentilly : plateau de bureaux en R+1",
+  "_id": ""
+ },
+ "eol-88566": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Saint-Cyr-l'École : location ou vente",
+  "_id": ""
+ },
+ "eol-97630": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Trappes : programme, prix au m²",
+  "_id": ""
+ },
+ "eol-135201": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Fontenay-Trésigny : location ou vente, prix au m²",
+  "_id": ""
+ },
+ "eol-108127": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Serris : location ou vente (programme)",
+  "_id": ""
+ },
+ "eol-133233": {
+  "date": "2026-11-30",
+  "decision": "ecartee",
+  "motif": "Serris : bureaux en location ou vente",
+  "_id": ""
  }
 }
