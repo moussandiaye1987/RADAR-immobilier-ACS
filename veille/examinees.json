@@ -5489,5 +5489,329 @@
   "decision": "ecartee",
   "motif": "Serris : bureaux en location ou vente",
   "_id": ""
+ },
+ "fnaim-53267133": {
+  "date": "2026-12-01",
+  "decision": "retenue",
+  "motif": "Paris 10e murs libres 330 m²",
+  "_id": "paris10-porte-saint-martin-murs-libres-rdc-sous-sol-double-entree-330"
+ },
+ "42387182": {
+  "date": "2026-12-01",
+  "decision": "retenue",
+  "motif": "Paris 19e murs loués épicerie 230 m²",
+  "_id": "paris19-murs-epicerie-loues-rdc-vitrine-bail-neuf-230"
+ },
+ "paruvendu-1298110634": {
+  "date": "2026-12-01",
+  "decision": "retenue",
+  "motif": "Montévrain local d'activité 618 m²",
+  "_id": "montevrain-clos-du-chene-local-activite-libre-baies-vitrees-618"
+ },
+ "43393141": {
+  "date": "2026-12-01",
+  "decision": "retenue",
+  "motif": "Paris 9e RDC sur cour 202 m²",
+  "_id": "paris09-rochechouart-bureaux-rdc-sur-cour-verrieres-entree-independante-202"
+ },
+ "43394439": {
+  "date": "2026-12-01",
+  "decision": "retenue",
+  "motif": "Meaux bâtiment industriel 1 180 m²",
+  "_id": "meaux-ght-batiment-industriel-hsp-9m60-bureaux-parcelle-3120-1180"
+ },
+ "43394562": {
+  "date": "2026-12-01",
+  "decision": "retenue",
+  "motif": "Saint-Soupplets entrepôt et bureaux 940 m²",
+  "_id": "saint-soupplets-ght-entrepot-hsp6-bureaux-cour-940"
+ },
+ "43394561": {
+  "date": "2026-12-01",
+  "decision": "retenue",
+  "motif": "Jouy-sur-Morin bâtiment indépendant 4 540 m²",
+  "_id": "jouy-sur-morin-ght-batiment-activite-independant-hsp-5-8m-4540"
+ },
+ "43392079": {
+  "date": "2026-12-01",
+  "decision": "retenue",
+  "motif": "Villetaneuse entrepôt 1 600 m²",
+  "_id": "villetaneuse-avinim-entrepot-independant-hsp10-4-quais-1600"
+ },
+ "42742399": {
+  "date": "2026-12-01",
+  "decision": "retenue",
+  "motif": "Neuilly RDC sur jardin 197 m²",
+  "_id": "neuilly-jatte-bureaux-rdc-plain-pied-jardin-5-parkings-197"
+ },
+ "42385897": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "même bien que BL 43394561 (GHT Jouy-sur-Morin) : 4 540 m², 1 378 000 €, ajouté le 01/12",
+  "_id": "jouy-sur-morin-ght-batiment-activite-independant-hsp-5-8m-4540"
+ },
+ "42967577": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "même bâtiment que BL 43392079 (Villetaneuse 1 600 m², 4 quais) ; prix 3 300 000 € à confirmer",
+  "_id": "villetaneuse-avinim-entrepot-independant-hsp10-4-quais-1600"
+ },
+ "42956594": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "même bâtiment que BL 43392079 (Villetaneuse 1 600 m²) ; prix 3 300 000 € à confirmer",
+  "_id": "villetaneuse-avinim-entrepot-independant-hsp10-4-quais-1600"
+ },
+ "paruvendu-1294657940": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "même bien que BL 42387182 (Paris 19e, 230 m², loyer 69 000 / 69 120 €) ; SOWEPRO 1 200 000 €",
+  "_id": "paris19-murs-epicerie-loues-rdc-vitrine-bail-neuf-230"
+ },
+ "43401691": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "même surface et prix que paris11-faidherbe-…-192 (SAFTI) : Cité de l'Ameublement, 192 m², 1 450 000 €",
+  "_id": "paris11-faidherbe-local-commercial-rdc-vitre-7-parkings-192"
+ },
+ "43401607": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "republication Babylone de montrouge-…-472 (même texte, même prix)",
+  "_id": "montrouge-batiment-independant-r1-bureaux-activites-legeres-472"
+ },
+ "41051345": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "doublon possible de montrouge-…-472 (même bâtiment indépendant, lots)",
+  "_id": "montrouge-batiment-independant-r1-bureaux-activites-legeres-472"
+ },
+ "43392081": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "Avinim : même bâtiment que saint-ouen-l-aumone-vert-galant-1500 (1 534 m², parcelle 3 360 m², Vert Galant, 1 450 000 €)",
+  "_id": "saint-ouen-l-aumone-vert-galant-1500"
+ },
+ "43401623": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "Courbevoie 390 m² RDC, 858 000 € : commune, surface et prix (±1 %) de courbevoie-pierre-curie-390 (850 000 €)",
+  "_id": "courbevoie-pierre-curie-390"
+ },
+ "43401618": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "même annonce que 43401623 (Courbevoie 390 m²)",
+  "_id": "courbevoie-pierre-curie-390"
+ },
+ "43401645": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "doublon possible de boulogne-porte-saint-cloud-…-216 (Babylone RDC vitrine 187 + 33 m², 1 350 000 €, déjà jugé le 17/11)",
+  "_id": "boulogne-porte-saint-cloud-locaux-rdc-vitrine-issue-secours-pmr-216"
+ },
+ "43401643": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "même annonce que 43401645 (Boulogne 187 m²)",
+  "_id": "boulogne-porte-saint-cloud-locaux-rdc-vitrine-issue-secours-pmr-216"
+ },
+ "paruvendu-1296441776": {
+  "date": "2026-12-01",
+  "decision": "doublon",
+  "motif": "Ennery 952 m², 2 083 000 € HT hors honoraires = ennery-bnp-953 (même prix net vendeur) ; inclut aussi un appartement de 82 m²",
+  "_id": "ennery-bnp-953"
+ },
+ "43401678": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Paris 3e : plateau de bureaux au 1er étage",
+  "_id": ""
+ },
+ "43401646": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Levallois : immeuble tertiaire divisible, prix par lot (813 700 € pour 2 128 m²)",
+  "_id": ""
+ },
+ "43401644": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Levallois : bureaux en étage (terrasse au 2e)",
+  "_id": ""
+ },
+ "43401634": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Levallois : plateaux de bureaux, prix par lot",
+  "_id": ""
+ },
+ "43401631": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Levallois : bureaux en R+1, cession de parts de SCI",
+  "_id": ""
+ },
+ "43401613": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Boulogne : bureaux dans un immeuble R+5 (étage)",
+  "_id": ""
+ },
+ "43401606": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Puteaux La Défense : plateau de bureaux",
+  "_id": ""
+ },
+ "43401416": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Paris 10e : bureaux, étage non précisé, bail commercial 3/6/9 en cours",
+  "_id": ""
+ },
+ "43401286": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Clichy : plateau au 5e étage",
+  "_id": ""
+ },
+ "43007336": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Meudon : lots RDC et 5e étage, prix incohérent",
+  "_id": ""
+ },
+ "42357640": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Colombes : campus divisible, vente ou location",
+  "_id": ""
+ },
+ "42532522": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Nanterre : bureaux divisibles en étages",
+  "_id": ""
+ },
+ "41971497": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Colombes : campus divisible, vente ou location",
+  "_id": ""
+ },
+ "39802136": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Levallois : immeuble de bureaux à la découpe, prix par lot",
+  "_id": ""
+ },
+ "39263928": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Saint-Cloud : bureaux loués en complexe tertiaire (placement), accueil du public non évoqué",
+  "_id": ""
+ },
+ "38826134": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Gennevilliers : plateaux de bureaux divisibles",
+  "_id": ""
+ },
+ "37949810": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Vanves : prix (631 300 €) incohérent avec 929 m², lots",
+  "_id": ""
+ },
+ "43139081": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Saint-Cloud : bureaux neufs divisibles dès 58 m², « A LOUER »",
+  "_id": ""
+ },
+ "43039500": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Suresnes : plateaux aux 1er et 3e étages",
+  "_id": ""
+ },
+ "42623881": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Paris 8e : bureaux en immeuble haussmannien, étage non précisé",
+  "_id": ""
+ },
+ "paruvendu-1296479288": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Versailles : deux hôtels (murs et exploitation), 6 360 000 € FAI, au-delà du plafond, avec logement",
+  "_id": ""
+ },
+ "paruvendu-1298086516": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Colombes 253 m² : VEFA livrable au 4e trimestre 2028",
+  "_id": ""
+ },
+ "paruvendu-1284945146": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Paris 16e : 26 m²",
+  "_id": ""
+ },
+ "paruvendu-1292439071": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Paris 5e : 63 m², loué",
+  "_id": ""
+ },
+ "paruvendu-1298110744": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Paris 10e : 50 m²",
+  "_id": ""
+ },
+ "fnaim-53107184": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Colombes : 69 m²",
+  "_id": ""
+ },
+ "fnaim-53213873": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Chennevières : 146 m²",
+  "_id": ""
+ },
+ "fnaim-53222290": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Paris 10e : 46 m²",
+  "_id": ""
+ },
+ "fnaim-46856434": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Fontainebleau : fonds de restaurant (loyer)",
+  "_id": ""
+ },
+ "fnaim-53144672": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Fontainebleau : droit au bail, 30 m²",
+  "_id": ""
+ },
+ "fnaim-53254524": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Presles : boutique de 30 m² + étage",
+  "_id": ""
+ },
+ "fnaim-52737961": {
+  "date": "2026-12-01",
+  "decision": "ecartee",
+  "motif": "Paris 15e : box de 13 m²",
+  "_id": ""
  }
 }
