@@ -209,6 +209,17 @@
      ],
      "ecarts": [],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-12-01": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774"
+     ],
+     "constat": "la fiche 41482774 répond 301 vers la page de recherche « mareuil-les-meaux-77100/vente-commerces » (annonce retirée) ; recherche web du 01/12/2026 : seul l'extrait de cette fiche (Investisseur Immo, 1 847 m², 2 000 000 €, « deux cellules commerciales de 1480m² ») ; parmi les 3 639 candidates BureauxLocaux du jour, aucune offre Investisseur Immo à Mareuil-lès-Meaux (seulement GHT Immo 2 277 m² et 240 m², Karea 177 m²)",
+     "concordances": [
+      "aucune nouvelle (extrait du moteur de recherche seulement : même agence, même prix, même titre, même incohérence de surface)"
+     ],
+     "ecarts": [],
+     "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
     }
    }
   },
@@ -236,7 +247,20 @@
      "référence VP940-OPE_IMMO (BL) contre VP847-OPE IMMO (radar) : republication sous un nouveau numéro",
      "les deux anciennes URL BL (42194230, 42128929) redirigent vers la recherche : retirées"
     ],
-    "conclusion": "même bien : doublon certain, BL 42833648 ne doit pas être ajoutée ; annonce du radar non modifiée"
+    "conclusion": "même bien : doublon certain, BL 42833648 ne doit pas être ajoutée ; annonce du radar non modifiée",
+    "examen_2026-12-01": {
+     "fiche_ouverte": "https://www.bureauxlocaux.com/annonce/a-vendre-local-dactivites-de-1-534-m2-saint-ouen-l--43392081",
+     "constat": "nouvelle publication par Avinim Réseau Brokers (BL 43392081, référence non relevée) du même bâtiment",
+     "concordances": [
+      "local d'activités de 1 534 m² sur une parcelle de 3 360 m², zone industrielle du Vert Galant",
+      "même prix 1 450 000 €",
+      "entrepôt de 1 011 m² + bureaux 152 m² et 371 m², pont roulant de 8 t, potentiel d'extension d'environ 1 080 m²"
+     ],
+     "ecarts": [
+      "agence différente (Avinim au lieu d'OPE Immo)"
+     ],
+     "conclusion": "republication du même bien par une autre agence : doublon, non ajouté ; l'URL n'est pas ajoutée à « urls » (agence différente), décision laissée au propriétaire"
+    }
    },
    "preuves_precedentes": {
     "date": "2026-11-16",

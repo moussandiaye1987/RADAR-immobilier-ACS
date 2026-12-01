@@ -1,5 +1,5 @@
 {
- "date": "30/11/2026",
+ "date": "01/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -20950,7 +20950,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -20988,7 +20988,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21019,7 +21019,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "murs_occupes"
@@ -21048,7 +21048,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21077,7 +21077,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21115,7 +21115,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21145,7 +21145,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21175,7 +21175,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21205,7 +21205,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21244,7 +21244,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21290,7 +21290,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21329,7 +21329,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21360,7 +21360,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21390,7 +21390,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21431,7 +21431,7 @@
     "M"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "murs_occupes"
@@ -21461,7 +21461,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21502,7 +21502,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "murs_occupes"
@@ -21541,7 +21541,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21593,7 +21593,7 @@
     "W"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -21631,7 +21631,7 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1795414974459,
    "vu": "2026-11-23",
    "nature": "vente"
@@ -24294,12 +24294,304 @@
    "notes": "1 350 000 € net vendeur (+ 5 % HT d'honoraires), environ 1 380 €/m². Grand volume indépendant sous 9 m sur 1 500 m² de terrain ; différent du bâtiment CBRE de 1 000 m² déjà sur le radar (terrain de 2 800 m²). Changement de destination et issues à vérifier. Ouverte et vérifiée le 30/11/2026 (ParuVendu, YFIMO, mise à jour du 18/11/2026).",
    "analyseV": "Entrepôt indépendant de grande hauteur avec bureaux : potentiel de salle ou de sport couvert après transformation. Aucun ERP cité ; destination d'urbanisme, isolation et issues à vérifier.",
    "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "3, 5, 8, 9, 11",
+     "station": "République",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "5",
+     "station": "Jacques Bonsergent",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nouveau": true,
+   "ajoute": 1796105116169,
+   "vu": "2026-12-01",
+   "profil": "transformable",
+   "_id": "paris10-porte-saint-martin-murs-libres-rdc-sous-sol-double-entree-330",
+   "titre": "Murs commerciaux libres d'environ 330 m² (RDC sur rue et sous-sol), double entrée, près de République (Paris 10e)",
+   "ville": "Paris 10e",
+   "dept": "75",
+   "agence": "Bosquet Patrimoine",
+   "ref": "",
+   "url": "https://www.fnaim.fr/annonce-immobiliere/53267133/17-acheter-localcommercial-paris-10-75010.htm",
+   "prix": 2332000,
+   "surface": 330,
+   "adresse": "Quartier Porte-Saint-Martin, 75010 Paris (adresse non communiquée)",
+   "erpDetail": "ERP non mentionné ; « Murs commerciaux à vendre (libres) d'environ 330 m² », « Local commercial en rez-de-chaussée sur rue avec sous-sol, d'environ 330 m² au total », « Double entrée. Climatisation »",
+   "notes": "2 332 000 € honoraires inclus (à la charge de l'acquéreur), environ 7 070 €/m² ; charges 11 000 € HT/an, taxe foncière 5 000 € HT/an, disponibilité immédiate. Surface totale avec sous-sol : la part du rez-de-chaussée n'est pas précisée. Copropriété, issues et accessibilité à vérifier. Ouverte et vérifiée le 01/12/2026 (FNAIM, Bosquet Patrimoine).",
+   "analyseV": "Murs libres en rez-de-chaussée avec double entrée entre République et le canal Saint-Martin : potentiel commerce (M) ou salle après aménagement. Aucun ERP cité ; part utile du sous-sol et règlement de copropriété à vérifier.",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": true,
+   "typesDeclares": [
+    "M"
+   ],
+   "typesPotentiels": [],
+   "nouveau": true,
+   "ajoute": 1796105116169,
+   "vu": "2026-12-01",
+   "profil": "transformable",
+   "_id": "paris19-murs-epicerie-loues-rdc-vitrine-bail-neuf-230",
+   "titre": "Murs d'un local commercial de 230 m² en rez-de-chaussée loués à une épicerie (bail 3/6/9 neuf) (Paris 19e)",
+   "ville": "Paris 19e",
+   "dept": "75",
+   "agence": "Avinim Réseau Brokers",
+   "ref": "VP53083-BROKERS",
+   "url": "https://www.bureauxlocaux.com/annonce/immobilier-professionnel-a-vendre-paris--42387182",
+   "prix": 1100000,
+   "surface": 230,
+   "adresse": "",
+   "erpDetail": "ERP non mentionné ; « Local commercial de 230m² au rez-de-chaussée, avec vitrine / réserve / cellule froide », « occupé par une épicerie de quartier », « Bail commercial 3/6/9 ans signé en 2026 »",
+   "erpSource": "« les murs d'un local commercial occupé par une épicerie de quartier, situés à Paris 19è » — https://www.bureauxlocaux.com/annonce/immobilier-professionnel-a-vendre-paris--42387182",
+   "notes": "1 100 000 € FAI (murs seuls), environ 4 780 €/m² ; loyer 69 120 € HT/HC par an, rendement brut annoncé 6,5 %. Murs vendus occupés : pas disponibles pour un autre usage avant la fin du bail. Même bien probable publié par SOWEPRO France sur ParuVendu (230 m² dont 60 m² en R-1, loyer 69 000 €, 1 200 000 €) : surface au RDC et prix à confirmer. Ouverte et vérifiée le 01/12/2026 (BureauxLocaux).",
+   "analyseV": "Commerce de plain-pied exploité (épicerie, type M) : investissement locatif. Le bail neuf exclut un autre usage à court terme ; répartition RDC / sous-sol à vérifier.",
+   "nature": "murs_occupes"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "W",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796105116169,
+   "vu": "2026-12-01",
+   "profil": "transformable",
+   "_id": "montevrain-clos-du-chene-local-activite-libre-baies-vitrees-618",
+   "titre": "Local d'activité libre de 618 m² avec grandes baies vitrées, bureaux, stockage ou atelier (Montévrain, Clos du Chêne)",
+   "ville": "Montévrain",
+   "dept": "77",
+   "agence": "We Invest France (Sandrine Berry)",
+   "ref": "2604",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1298110634A1KIIPVELCO",
+   "prix": 1260000,
+   "surface": 618,
+   "adresse": "Quartier Clos du Chêne, 77144 Montévrain",
+   "erpDetail": "ERP non mentionné ; « Local d'Activité Exceptionnel – Libre Occupation », « grandes baies vitrées », « Idéal pour une multitude d'activités : commerce, artisanat, bureaux » ; annexes : parking",
+   "notes": "1 260 000 € (honoraires à la charge du vendeur), environ 2 040 €/m². Annonce très générale : niveaux, hauteur, terrain et nombre de places non précisés. DPE B. Ouverte et vérifiée le 01/12/2026 (ParuVendu, We Invest, mise à jour du 01/12/2026) ; différent du local EOL de 580 m² et de l'offre Evolis de 711 m² à Montévrain.",
+   "analyseV": "Local d'activité libre et vitré : potentiel commerce, salle ou sport après aménagement. Aucun ERP cité ; configuration (plain-pied, hauteur) et destination d'urbanisme à vérifier.",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "W"
+   ],
+   "nouveau": true,
+   "ajoute": 1796105116169,
+   "vu": "2026-12-01",
+   "profil": "transformable",
+   "_id": "paris09-rochechouart-bureaux-rdc-sur-cour-verrieres-entree-independante-202",
+   "titre": "Bureaux de 202 m² en rez-de-chaussée sur cour avec verrières et entrée indépendante (Paris 9e, Rochechouart)",
+   "ville": "Paris 9e",
+   "dept": "75",
+   "agence": "Harbour Real Estate",
+   "ref": "",
+   "url": "https://www.bureauxlocaux.com/annonce/vente-bureau-paris-75009--43393141",
+   "prix": 1100000,
+   "surface": 202,
+   "adresse": "Quartier Rochechouart, 75009 Paris",
+   "erpDetail": "ERP non mentionné ; « surface de bureaux en rez-de-chaussée sur cour, avec verrières et puits de lumières », « Entrée indépendante sur cour + double accès par les communs possible », open space de 98 m², 4 bureaux",
+   "notes": "1 100 000 €, environ 5 450 €/m² ; deux places de parking en sus. « Très beau potentiel après travaux ». En fond de cour d'un immeuble ancien : copropriété, voisinage et issues à vérifier. Ouverte et vérifiée le 01/12/2026 (BureauxLocaux, lot RDC de 202 m²).",
+   "analyseV": "Rez-de-chaussée sur cour avec entrée indépendante et verrières : potentiel salle de réunion ou formation après travaux. Aucun ERP cité ; accès depuis la rue, évacuation et accord de la copropriété à vérifier.",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796105116169,
+   "vu": "2026-12-01",
+   "profil": "transformable",
+   "_id": "meaux-ght-batiment-industriel-hsp-9m60-bureaux-parcelle-3120-1180",
+   "titre": "Bâtiment industriel de 1 180 m² (dépôt de 730 m² sous 9,60 m et 450 m² de bureaux), parcelle de 3 120 m² (Meaux)",
+   "ville": "Meaux",
+   "dept": "77",
+   "agence": "GHT Immo",
+   "ref": "9400411851",
+   "url": "https://www.bureauxlocaux.com/annonce/batiment-industriel-de-1-180-m2-a-vendre-meaux--43394439",
+   "prix": 990000,
+   "surface": 1180,
+   "adresse": "",
+   "erpDetail": "ERP non mentionné ; « Dépôt d'environ 730 m² avec une hauteur sous plafond de 9,60 m », « Bureaux d'environ 450 m² avec une hauteur sous plafond de 3,50 m », porte sectionnelle 4 m x 4 m, « Parking extérieur et accès poids lourds »",
+   "notes": "990 000 €, environ 840 €/m². Bâtiment de 1985 sur une parcelle d'environ 3 120 m² (1 500 m² exploitables). Changement de destination, isolation et issues à vérifier ; adresse non publiée. Ouverte et vérifiée le 01/12/2026 (BureauxLocaux, GHT Immo).",
+   "analyseV": "Grand volume de 9,60 m avec bureaux et parking : potentiel salle ou sport couvert après transformation. Aucun ERP cité ; destination d'urbanisme et mise aux normes à vérifier.",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796105116169,
+   "vu": "2026-12-01",
+   "profil": "transformable",
+   "_id": "saint-soupplets-ght-entrepot-hsp6-bureaux-cour-940",
+   "titre": "Ensemble entrepôt (760 m² sous 6 m) et bureaux sur deux niveaux (180 m²), cour de 160 m² (Saint-Soupplets)",
+   "ville": "Saint-Soupplets",
+   "dept": "77",
+   "agence": "GHT Immo",
+   "ref": "9400411817",
+   "url": "https://www.bureauxlocaux.com/annonce/entrepot-de-760-m2-a-vendre-saint-soupplets--43394562",
+   "prix": 880000,
+   "surface": 940,
+   "adresse": "",
+   "erpDetail": "ERP non mentionné ; « Dépôt d'environ 760 m², avec 6 m HSP », « Bureaux sur deux niveaux, comprenant environ 110 m² en rez-de-chaussée et 70 m² à l'étage », « Cour extérieure d'environ 160 m² »",
+   "notes": "880 000 €, environ 940 €/m². Stationnement non précisé (cour de 160 m²). Changement de destination, isolation et issues à vérifier. Ouverte et vérifiée le 01/12/2026 (BureauxLocaux, GHT Immo).",
+   "analyseV": "Entrepôt de plain-pied sous 6 m avec bureaux : potentiel salle ou sport après transformation. Aucun ERP cité ; stationnement et destination d'urbanisme à vérifier.",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "W",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796105116169,
+   "vu": "2026-12-01",
+   "profil": "transformable",
+   "_id": "jouy-sur-morin-ght-batiment-activite-independant-hsp-5-8m-4540",
+   "titre": "Bâtiment d'activité indépendant de 4 540 m² (2 640 m² au RDC sous 5 à 8 m et 1 900 m² à l'étage), rénové (Jouy-sur-Morin)",
+   "ville": "Jouy-sur-Morin",
+   "dept": "77",
+   "agence": "GHT Immo",
+   "ref": "940051561",
+   "url": "https://www.bureauxlocaux.com/annonce/batiment-dactivite-independant-4-540-m2-a-vendre-j--43394561",
+   "prix": 1378000,
+   "surface": 4540,
+   "adresse": "",
+   "erpDetail": "ERP non mentionné ; « bâtiment d'activité indépendant », « Le RDC offre environ 2 640 m² comprenant 140 m² de bureaux, un espace de vie d'environ 80 m², sanitaires et vestiaires. De 5 à 8M de hauteur », étage de 1 900 m² « stockage, préparation de commandes, activité légère ou showroom »",
+   "notes": "1 378 000 €, environ 300 €/m². Électricité et plomberie refaites à neuf. L'« espace de vie » de 80 m² correspond, d'après le tableau des surfaces, aux sanitaires et vestiaires. Même bien publié par Jauly (BL 42385897, « Coulommiers / Ferté-Gaucher », 4 540 m², 1 378 000 €). Secteur rural, éloigné des transports. Ouverte et vérifiée le 01/12/2026 (BureauxLocaux, GHT Immo).",
+   "analyseV": "Très grand volume indépendant de plain-pied (5 à 8 m) : potentiel salle ou sport couvert après transformation. Aucun ERP cité ; destination d'urbanisme, issues et accès à vérifier.",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796105116169,
+   "vu": "2026-12-01",
+   "profil": "transformable",
+   "_id": "villetaneuse-avinim-entrepot-independant-hsp10-4-quais-1600",
+   "titre": "Bâtiment d'activité et de stockage de 1 600 m² sous 10 m (1 090 m² au RDC), 4 quais, parcelle de 2 666 m² (Villetaneuse)",
+   "ville": "Villetaneuse",
+   "dept": "93",
+   "agence": "Avinim Réseau Brokers",
+   "ref": "VP54733-BROKERS",
+   "url": "https://www.bureauxlocaux.com/annonce/a-vendre-entrepot-de-1-600-m2-villetaneuse-93430--43392079",
+   "prix": 3400000,
+   "surface": 1600,
+   "adresse": "",
+   "erpDetail": "ERP non mentionné ; « 1 090 m² d'entrepôt et locaux sociaux en RDC, 255 m² de mezzanine, 255 m² de bureaux en R+1 », « Hauteur sous plafond : 10 mètres », « 4 quais de chargement », « Cour de manoeuvre avec servitude »",
+   "notes": "3 400 000 € (+ 5 % HT d'honoraires), environ 2 125 €/m² ; taxe foncière 36 000 €/an ; libre. Même bâtiment proposé à 3 300 000 € par Sistom (BL 42967577) et WIT (BL 42956594, « 2 200 m² de parking à l'avant ») : prix à confirmer. Bâtiment logistique : changement de destination et issues à vérifier. Ouverte et vérifiée le 01/12/2026 (BureauxLocaux, Avinim).",
+   "analyseV": "Grand volume de 10 m de plain-pied : potentiel salle ou sport couvert après transformation lourde. Aucun ERP cité ; destination d'urbanisme, isolation et servitude de la cour à vérifier.",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "U",
+    "W",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796105116169,
+   "vu": "2026-12-01",
+   "profil": "transformable",
+   "_id": "neuilly-jatte-bureaux-rdc-plain-pied-jardin-5-parkings-197",
+   "titre": "Bureaux de 197 m² en rez-de-chaussée sur jardin (160 m² de plain-pied et 35 m² de sous-sol), 5 parkings (Neuilly-sur-Seine)",
+   "ville": "Neuilly-sur-Seine",
+   "dept": "92",
+   "agence": "Iburoshop",
+   "ref": "UH1-5674B",
+   "url": "https://www.bureauxlocaux.com/annonce/vente-bureau-neuilly-sur-seine-92200--42742399",
+   "prix": 1490000,
+   "surface": 197,
+   "adresse": "",
+   "erpDetail": "ERP non mentionné ; « bureaux en rez de chaussée surface carrez 197M2 sur jardin au sein d'une résidence », « une surface de plain pied de 160M2 », « idéal pour un bureau, une activité libérale et médicale et service à la personne, Salle de sport ou activité culturelle »",
+   "notes": "1 490 000 €, environ 7 560 €/m² ; vendu avec 5 emplacements de parking, à 2 min de l'île de la Jatte. En résidence d'habitation : règlement de copropriété et voisinage à vérifier avant tout accueil du public. Ouverte et vérifiée le 01/12/2026 (BureauxLocaux, Iburoshop, exclusivité).",
+   "analyseV": "Rez-de-chaussée de plain-pied sur jardin, présenté pour une activité médicale, sportive ou culturelle : potentiel W, U ou salle. Aucun ERP cité ; copropriété résidentielle et accessibilité à vérifier.",
+   "nature": "vente"
   }
  ],
  "veille": {
-  "date": "30/11/2026",
+  "date": "01/12/2026",
   "statut": "ok",
-  "ajouts": 11,
-  "message": "Veille du 30/11/2026 : 11 nouvelles annonces vérifiées (BureauxLocaux ×7, ParuVendu ×4), 676 → 687 annonces : surfaces commerciales en RDC à Issy-les-Moulineaux (295 m², vente ou location, et 350 m²), immeubles indépendants à Courbevoie (483 m²) et Neuilly-sur-Seine (420 m²), bâtiments d'activité indépendants à Courbevoie (735 m²), Colombes (597 m²) et Chanteloup-les-Vignes (980 m²), local de 150 m² sous 5,30 m face à la BNF (Paris 13e), murs loués à une pharmacie à Antony (337 m²), local commercial à Gazeran (155 m²) et immeuble de bureaux à Saint-Pierre-lès-Nemours (546 m²). Foncia, Laforêt, FNAIM et EOL relus : aucun bien nouveau. Toutes les nouveautés sont « ERP à vérifier »."
+  "ajouts": 9,
+  "message": "Veille du 01/12/2026 : 9 nouvelles annonces vérifiées (BureauxLocaux ×7, FNAIM ×1, ParuVendu ×1), 687 → 696 annonces : murs libres de 330 m² près de République (Paris 10e), murs loués à une épicerie (Paris 19e, 230 m²), rez-de-chaussée sur cour avec entrée indépendante (Paris 9e, 202 m²), rez-de-chaussée sur jardin avec 5 parkings (Neuilly-sur-Seine, 197 m²), local d'activité vitré à Montévrain (618 m²), bâtiments d'activité à Meaux (1 180 m²), Saint-Soupplets (940 m²), Jouy-sur-Morin (4 540 m²) et Villetaneuse (1 600 m²). Foncia, Laforêt et EOL relus : aucun bien nouveau. Toutes les nouveautés sont « ERP à vérifier »."
  }
 }
