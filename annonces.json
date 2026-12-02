@@ -1,5 +1,5 @@
 {
- "date": "01/12/2026",
+ "date": "02/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -21663,7 +21663,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -21692,7 +21691,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -21733,7 +21731,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -21765,7 +21762,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -21797,7 +21793,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -21830,7 +21825,6 @@
    ],
    "statut": "en_vente",
    "occupe": true,
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "murs_occupes"
@@ -21862,7 +21856,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -21894,7 +21887,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -21925,7 +21917,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -21955,7 +21946,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente_ou_location"
@@ -21994,7 +21984,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -22027,7 +22016,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -22067,7 +22055,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -22099,7 +22086,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -22140,7 +22126,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -22171,7 +22156,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -22200,7 +22184,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -22230,7 +22213,6 @@
     "X"
    ],
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795500458298,
    "vu": "2026-11-24",
    "nature": "vente"
@@ -24586,12 +24568,381 @@
    "notes": "1 490 000 €, environ 7 560 €/m² ; vendu avec 5 emplacements de parking, à 2 min de l'île de la Jatte. En résidence d'habitation : règlement de copropriété et voisinage à vérifier avant tout accueil du public. Ouverte et vérifiée le 01/12/2026 (BureauxLocaux, Iburoshop, exclusivité).",
    "analyseV": "Rez-de-chaussée de plain-pied sur jardin, présenté pour une activité médicale, sportive ou culturelle : potentiel W, U ou salle. Aucun ERP cité ; copropriété résidentielle et accessibilité à vérifier.",
    "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "13",
+     "station": "Plaisance",
+     "distance": 600,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [
+    "R"
+   ],
+   "typesPotentiels": [
+    "L",
+    "W"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "2212086-0V",
+   "adresse": "18 rue Saint-Amand, 75015 Paris",
+   "_id": "paris15-saint-amand-ecole-privee-erp5-plain-pied-deux-acces-175",
+   "titre": "Locaux ERP 5e catégorie de 175 m² de plain-pied avec deux accès sur rue, occupés par une école privée (Paris 15e)",
+   "ville": "Paris 15e",
+   "dept": "75",
+   "agence": "Alex Bolton",
+   "url": "https://www.bureauxlocaux.com/annonce/a-vendre-acces-direct-sur-rue-erppmr--43414815",
+   "prix": 1090000,
+   "surface": 175,
+   "categorie": 5,
+   "erpDetail": "« ERP : 5ème catégorie », « Destination EICSP (Ex CINASPIC) », « Intégralement rénové et mis aux normes ERP en 2016 » ; « Actuellement occupés par une école privée » ; 175 m² (Loi Carrez) de plain-pied, « deux accès indépendants sur rue, accessibles aux PMR », grande salle avec point d'eau",
+   "erpSource": "« Actuellement occupés par une école privée, les locaux se composent d'un espace d'accueil, d'une grande salle avec point d'eau, d'un vaste open space » ; « ERP : 5ème catégorie - Accès indépendant sur la rue - Hall d'entrée en marbre - Destination EICSP (Ex CINASPIC) - Intégralement rénové et mis aux normes ERP en 2016 » — https://www.bureauxlocaux.com/annonce/a-vendre-acces-direct-sur-rue-erppmr--43414815",
+   "notes": "1 090 000 € HD (honoraires 5 % HT en sus), environ 6 230 €/m² ; taxe foncière 4 081 €/an. École privée en place mais « Disponibilité : Immédiate » : conditions de libération à confirmer. Destination EICSP (ex-CINASPIC) et mise aux normes ERP de 2016 : base solide pour un ERP de 5e catégorie ; effectif admissible et règlement de copropriété à vérifier. Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, Alex Bolton).",
+   "analyseV": "Locaux d'enseignement (R) de plain-pied en exploitation, classés ERP 5e catégorie selon l'annonce, avec deux accès PMR sur rue et une grande salle. Changement d'usage vers un autre type d'ERP (salle L, culte V) à instruire ; effectif et copropriété à vérifier.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "12",
+     "station": "Vaugirard",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "12",
+     "station": "Volontaires",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M",
+    "U",
+    "W"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "896536",
+   "adresse": "Rue de Vaugirard, 75015 Paris",
+   "_id": "paris15-vaugirard-local-rdc-pmr-cabinet-medical-229",
+   "titre": "Local de 229 m² en rez-de-chaussée d'un immeuble moderne avec accès PMR, au pied du métro Vaugirard (Paris 15e)",
+   "ville": "Paris 15e",
+   "dept": "75",
+   "agence": "GIF Immobilier",
+   "url": "https://www.bureauxlocaux.com/annonce/paris-15e-local-de-229-m2-en-rez-de-chaussee-au-pi--43417304",
+   "prix": 1600000,
+   "surface": 229,
+   "erpDetail": "ERP non mentionné ; « un local commercial de 229 m² à usage de bureaux, en rez-de-chaussée d'un immeuble moderne », « 229 m² non divisibles », « Accès PMR » ; « Il convient particulièrement à un cabinet médical, un centre paramédical ou un laboratoire d'analyses »",
+   "notes": "1 600 000 € HD (environ 6 987 €/m²), honoraires 5 % HT à la charge de l'acquéreur ; charges de copropriété environ 3 000 €/an, taxe sur les bureaux 26,11 €/m²/an ; disponibilité immédiate. Copropriété de 28 lots : règlement et destination à vérifier avant tout accueil du public. Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, GIF Immobilier).",
+   "analyseV": "Plateau de plain-pied en rez-de-chaussée avec accès PMR, présenté pour un cabinet médical (U) ou des bureaux (W). Aucun ERP cité ; copropriété et effectif à vérifier pour un autre usage recevant du public.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "9400411883",
+   "adresse": "",
+   "_id": "alfortville-ght-murs-commerciaux-libres-batiment-independant-vitrine-295",
+   "titre": "Murs commerciaux libres d'un bâtiment indépendant : boutique de 100 m² avec vitrine et 195 m² de réserve en sous-sol (Alfortville)",
+   "ville": "Alfortville",
+   "dept": "94",
+   "agence": "GHT Immo",
+   "url": "https://www.bureauxlocaux.com/annonce/a-vendre-alfortville-336m2--43414648",
+   "prix": 560000,
+   "surface": 295,
+   "erpDetail": "ERP non mentionné ; « murs commerciaux libres d un bâtiment indépendant de toute occupation, ouverts à tous commerces », « 100 m² en rez-de-chaussée, avec vitrine de 9 mètres sur 11 mètres de façade », « 195 m² en sous-sol, à usage de réserve, avec chambre froide », « 41 m² de cour arrière »",
+   "notes": "560 000 €, environ 1 900 €/m² bâti ; l'annonce annonce 336 m² cour comprise, dont seulement 100 m² de surface commerciale au rez-de-chaussée. La partie ouverte au public se limite au RDC : sous-sol (réserve) peu utilisable pour l'accueil. Même offre publiée sur ParuVendu (1298153846, « A VENDRE- ALFORTVILLE-336M² »), fiche non lisible (CAPTCHA). Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, GHT Immo).",
+   "analyseV": "Boutique de plain-pied avec vitrine dans un bâtiment indépendant, murs libres : potentiel commerce (M). Seuls 100 m² sont au rez-de-chaussée ; accessibilité et usage du sous-sol à vérifier.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "",
+   "adresse": "",
+   "_id": "coulommiers-we-invest-murs-professionnels-zone-commerciale-100-places-4200",
+   "titre": "Murs professionnels indépendants de plus de 4 000 m² sur 13 000 m² de terrain en zone commerciale, 100 places de parking (Coulommiers)",
+   "ville": "Coulommiers",
+   "dept": "77",
+   "agence": "We Invest Pro",
+   "url": "https://www.bureauxlocaux.com/annonce/vente-de-murs-professionnels-plus-de-4-000-m2--43411415",
+   "prix": 4855000,
+   "surface": 4200,
+   "erpDetail": "ERP non mentionné ; « murs professionnels indépendants de plus de 4 000 m², implanté sur une parcelle d'environ 13 000 m² au cœur d'une zone commerciale dynamique », « excellente visibilité, de larges accès, portes sectionnelles, HSP entre 4,65m et 7,30m et d'un parking d'environ 100 places »",
+   "notes": "4 855 000 € affichés (tableau des lots : 4 000 000 € + 855 000 €, part d'honoraires à confirmer), environ 1 160 €/m² ; disponibilité immédiate. Annonce très succincte : affectation actuelle, état et niveaux à demander. Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, We Invest Pro).",
+   "analyseV": "Grand bâtiment indépendant en zone commerciale avec hauteur de 4,65 à 7,30 m et 100 places de parking : potentiel commerce (M), salle (L) ou sport (X) après aménagement. Aucun ERP cité ; usage actuel et PLU à vérifier.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "",
+   "adresse": "",
+   "_id": "ferrieres-en-brie-belm-batiment-independant-neuf-hsp-7-5m-20-places-1300",
+   "titre": "Bâtiment indépendant neuf de 1 300 m² (1 000 m² d'activité sous 7,50 m et 300 m² de bureaux), 20 places de parking (Ferrières-en-Brie)",
+   "ville": "Ferrières-en-Brie",
+   "dept": "77",
+   "agence": "BEL'M Immo",
+   "url": "https://www.bureauxlocaux.com/annonce/a-vendre-batiment-independant-de-1-300-m2-ferriere--43411375",
+   "prix": 2275000,
+   "surface": 1300,
+   "erpDetail": "ERP non mentionné ; « bâtiment indépendant neuf d'une surface totale de 1 300 m² », « Activités / stockage : 1 000 m² », « Bureaux : 300 m² répartis sur deux niveaux », « Hauteur : 7,50 m », « 2 portes de plain pied », « Parking : environ 20 places »",
+   "notes": "2 275 000 € HT/HD, environ 1 750 €/m² ; disponibilité « Nous consulter ». Bâtiment neuf près de l'A4 : volume de plain-pied adapté à une salle ou un équipement sportif après aménagement (isolation, issues, sanitaires). Les visuels peuvent avoir été retouchés (mention de l'annonce). Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, BEL'M Immo).",
+   "analyseV": "Local d'activité indépendant et neuf avec 1 000 m² de plain-pied sous 7,50 m : potentiel salle (L) ou sport couvert (X). Aucun ERP cité ; changement de destination et accessibilité à vérifier.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "896516",
+   "adresse": "",
+   "_id": "creteil-europarc-immeuble-independant-r1-bureaux-7-parkings-270",
+   "titre": "Immeuble indépendant en R+1 de 270 m² (bureaux climatisés, accueil, salles de réunion) avec 7 parkings, zone Europarc (Créteil)",
+   "ville": "Créteil",
+   "dept": "94",
+   "agence": "Groupe VLB",
+   "url": "https://www.bureauxlocaux.com/annonce/activite-a-vendre-de-270m2--43409910",
+   "prix": 599000,
+   "surface": 270,
+   "erpDetail": "ERP non mentionné ; « Immeuble indépendant en R+1 sur la zone Europarc de Créteil », bureaux « aménagés avec espace d'accueil, open space, salles de réunion et bureaux cloisonnés », « Porte de plain-pied: 1 », « 7 places de parking incluses dans le prix de vente »",
+   "notes": "599 000 € HD (honoraires 5 % HT en sus), environ 2 220 €/m² ; « Carrez et diagnostics en cours de réalisation ». Surface répartie sur deux niveaux : la part du rez-de-chaussée n'est pas précisée. Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, Groupe VLB).",
+   "analyseV": "Petit immeuble indépendant de bureaux (W) avec accueil et salles de réunion. Aucun ERP cité ; surface du RDC, escalier et accessibilité à vérifier pour recevoir du public.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "9400411882",
+   "adresse": "",
+   "_id": "moissy-cramayel-ght-entrepot-independant-hsp-5-5m-terrain-1000-465",
+   "titre": "Entrepôt indépendant de 465 m² sous 5,50 m avec 3 portes sectionnelles et 1 000 m² de terrain, ZI de Moissy-Cramayel",
+   "ville": "Moissy-Cramayel",
+   "dept": "77",
+   "agence": "GHT Immo",
+   "url": "https://www.bureauxlocaux.com/annonce/a-vendre-entrepot-independant-465-m2-zi-de-moissy--43411714",
+   "prix": 825000,
+   "surface": 465,
+   "erpDetail": "ERP non mentionné ; « entrepôt indépendant de 465 m² », « 5,50 m de hauteur sous plafond, 3 portes sectionnelles et un accès semi-remorque », « terrain exploitable de 1 000 m², pour le stationnement »",
+   "notes": "825 000 €, environ 1 770 €/m² ; disponibilité immédiate. Entrepôt brut en zone industrielle : isolation, chauffage, sanitaires et issues à créer pour recevoir du public ; PLU de la ZI à vérifier. Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, GHT Immo).",
+   "analyseV": "Volume indépendant de plain-pied sous 5,50 m avec terrain : potentiel salle (L) ou sport (X) après travaux lourds. Aucun ERP cité ; destination d'urbanisme en zone industrielle à vérifier.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "",
+   "adresse": "",
+   "_id": "vaux-le-penil-agir-batiment-independant-entrepot-bureaux-40-places-3600",
+   "titre": "Bâtiment indépendant de 3 600 m² (3 000 m² d'entrepôt et 600 m² de bureaux) sur 7 000 m² avec 40 places de parking (Vaux-le-Pénil)",
+   "ville": "Vaux-le-Pénil",
+   "dept": "77",
+   "agence": "AGIR Real Estate",
+   "url": "https://www.bureauxlocaux.com/annonce/vente-entrepot-vaux-le-penil-77000--43411379",
+   "prix": 2400000,
+   "surface": 3600,
+   "erpDetail": "ERP non mentionné ; « bâtiment indépendant de 3600 m2 sur une parcelle privative de plus de 7.000 m2, avec 40 places de parking », « Surface entrepôt : 3.000 m² », « Surface de BUREAUX : 600 m² », « Hauteur sous plafond : 6.5 m », « possibilité de diviser le bâtiment en plusieurs lots », « bâtiment disponible fin 2026 »",
+   "notes": "2 400 000 € (honoraires 4 % HT), environ 670 €/m² ; disponible fin 2026. Même bâtiment probable chez Arthur Loyd (BL 40708740 : 3 700 m², 2 400 000 €, même DPE C / GES E, taxe foncière 56 900 €/an). Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, AGIR Real Estate).",
+   "analyseV": "Grand bâtiment d'activité indépendant sous 6,5 m avec bureaux et parking : potentiel salle (L) ou sport (X) sur une partie divisée. Aucun ERP cité ; destination en ZI et coût d'aménagement à vérifier.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "2185651-0V",
+   "adresse": "",
+   "_id": "buc-evolis-ensemble-activites-hsp-10m-monte-charge-4840",
+   "titre": "Ensemble indépendant de locaux d'activité de 4 840 m² (bâtiment sous 10,25 m, accès de plain-pied et à quai) (Buc)",
+   "ville": "Buc",
+   "dept": "78",
+   "agence": "Evolis Paris",
+   "url": "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-buc-78530--43416713",
+   "prix": 4350000,
+   "surface": 4840,
+   "erpDetail": "ERP non mentionné ; « 4 840 m² non divisibles », « Bâtiment 1 : Accès de plain pied, Accès à quai, Belle hauteur sous plafond : 10,25 m », « Bâtiment 2 : sous-sol, RDC (4,85 m), 1er étage accessible par monte charge », « Immeuble indépendant », « Surface RDC : 2160 m² »",
+   "notes": "4 350 000 € HD, environ 900 €/m² ; bardage simple peau, « Pas de chauffage ». Même ensemble chez GHT Immo (BL 40637065, 4 840 m², 4 350 000 €, taxe foncière 67 669 €/an). Gros travaux de clos-couvert et de chauffage à prévoir avant tout accueil du public. Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, Evolis).",
+   "analyseV": "Ensemble industriel indépendant avec un bâtiment de plain-pied sous 10,25 m : potentiel salle (L) ou sport couvert (X). Aucun ERP cité ; bâtiment non chauffé, simple peau : coûts et destination à vérifier.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "sur_place",
+   "transports": [
+    {
+     "mode": "RER",
+     "ligne": "E",
+     "station": "Gretz-Armainvilliers",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "",
+   "adresse": "",
+   "_id": "gretz-armainvilliers-eol-local-activite-bureaux-hsp-7-5m-rer-e-500",
+   "titre": "Local d'activité avec bureaux de 500 m², hauteur jusqu'à 7,50 m, accès de plain-pied et parkings (Gretz-Armainvilliers)",
+   "ville": "Gretz-Armainvilliers",
+   "dept": "77",
+   "agence": "EOL Paris IDF",
+   "url": "https://www.bureauxlocaux.com/annonce/ndre-local-dactivite-avec-bureaux-de-500-m2-a-gret--43402420",
+   "prix": 925000,
+   "surface": 500,
+   "erpDetail": "ERP non mentionné ; « local d'activité avec bureaux de 500 m² », « une hauteur libre pouvant atteindre 7.50 m, un accès de plain-pied ainsi que des emplacements de parking VL et PL »",
+   "notes": "925 000 €, environ 1 850 €/m². Déjà publié par EOL sous un autre numéro (BL 42833890 : 502 m², 928 700 €) et par Sistom (BL 41129621) : même bien. Répartition activité / bureaux non précisée. Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, EOL).",
+   "analyseV": "Local d'activité de plain-pied sous 7,50 m avec parking, près du RER E : potentiel salle (L) ou sport (X). Aucun ERP cité ; part des bureaux et destination à vérifier.",
+   "profil": "transformable",
+   "nature": "vente"
+  },
+  {
+   "erp": "verifier",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W"
+   ],
+   "nouveau": true,
+   "ajoute": 1796191538973,
+   "vu": "2026-12-02",
+   "ref": "2220023-0V",
+   "adresse": "",
+   "_id": "montgeron-evolis-local-activite-plain-pied-bureaux-270",
+   "titre": "Local d'activité de 270 m² (140 m² au RDC avec porte de plain-pied 3 × 3 m, bureaux aménagés) (Montgeron)",
+   "ville": "Montgeron",
+   "dept": "91",
+   "agence": "Evolis IDF Sud",
+   "url": "https://www.bureauxlocaux.com/annonce/local-dactivite-de-270-m2-a-vendre-a-montgeron-91--43416304",
+   "prix": 450000,
+   "surface": 270,
+   "erpDetail": "ERP non mentionné ; « local d'activité de 270 m² », « 1 porte de plain pied de 3 mètres x 3mètres », bureaux avec « Accueil . Espace ouvert . Bureaux cloisonnés . Cuisine », « Surface RDC : 140 m² »",
+   "notes": "450 000 € HD (honoraires 6 % HT en sus), environ 1 670 €/m² ; disponibilité immédiate. Même bien chez SCAMAC-Immo (BL 38348504 : 269 m², 450 000 €, hauteur de 2 à 6 m). Seuls 140 m² au rez-de-chaussée. Ouverte et vérifiée le 02/12/2026 (BureauxLocaux, Evolis).",
+   "analyseV": "Petit local d'activité avec 140 m² de plain-pied et bureaux : potentiel limité de petite salle (L) ou bureaux (W). Aucun ERP cité ; hauteur et accessibilité de l'étage à vérifier.",
+   "profil": "transformable",
+   "nature": "vente"
   }
  ],
  "veille": {
-  "date": "01/12/2026",
+  "date": "02/12/2026",
   "statut": "ok",
-  "ajouts": 9,
-  "message": "Veille du 01/12/2026 : 9 nouvelles annonces vérifiées (BureauxLocaux ×7, FNAIM ×1, ParuVendu ×1), 687 → 696 annonces : murs libres de 330 m² près de République (Paris 10e), murs loués à une épicerie (Paris 19e, 230 m²), rez-de-chaussée sur cour avec entrée indépendante (Paris 9e, 202 m²), rez-de-chaussée sur jardin avec 5 parkings (Neuilly-sur-Seine, 197 m²), local d'activité vitré à Montévrain (618 m²), bâtiments d'activité à Meaux (1 180 m²), Saint-Soupplets (940 m²), Jouy-sur-Morin (4 540 m²) et Villetaneuse (1 600 m²). Foncia, Laforêt et EOL relus : aucun bien nouveau. Toutes les nouveautés sont « ERP à vérifier »."
+  "ajouts": 11,
+  "message": "Veille du 02/12/2026 : 11 nouvelles annonces vérifiées (BureauxLocaux), 696 → 707 annonces : locaux ERP 5e catégorie occupés par une école privée rue Saint-Amand (Paris 15e, 175 m², type R en exploitation), rez-de-chaussée PMR au pied du métro Vaugirard (Paris 15e, 229 m²), murs commerciaux libres à Alfortville (295 m²), murs professionnels de 4 200 m² en zone commerciale à Coulommiers, immeuble indépendant à Créteil (270 m²) et bâtiments d'activité à Ferrières-en-Brie (1 300 m²), Moissy-Cramayel (465 m²), Vaux-le-Pénil (3 600 m²), Buc (4 840 m²), Gretz-Armainvilliers (500 m²) et Montgeron (270 m²). Foncia, Laforêt, FNAIM et EOL relus : aucun bien nouveau ; fiches ParuVendu bloquées par un CAPTCHA. Toutes les nouveautés sont « ERP à vérifier »."
  }
 }

@@ -111,6 +111,21 @@
       "aucune fiche de vente accessible : prix de 1 215 000 € et logement de 271 m² non retrouvés sur la fiche ouverte"
      ],
      "conclusion": "même bien très probable (description identique), mais l'équivalence porte sur les fiches de vente, retirées : statut laissé « probable »"
+    },
+    "examen_2026-12-02": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--40845249",
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--41900855",
+      "https://www.bureauxlocaux.com/annonce/location-local-dactivites-villeneuve-le-roi-94290--39409530"
+     ],
+     "constat": "les deux fiches de vente redirigent toujours (301) vers la recherche « villeneuve-le-roi-94290/vente-entrepots » ; la fiche 39409530 (BNP Paribas Real Estate, réf. OLACT2638245) est en ligne : « A LOUER - A VENDRE », 1 196 m² d'activité, hauteur 5 m, 2 portes de plain-pied, loyer 7 500 € HT-HC/mois, sans prix de vente ni logement ; aucune candidate BureauxLocaux du jour à Villeneuve-le-Roi ne correspond (37611502 : 360 m², 42128959 : 600 m²)",
+     "concordances": [
+      "même agence et même surface d'activité (1 196 m²), même hauteur (5 m) que la décomposition de l'annonce du radar"
+     ],
+     "ecarts": [
+      "aucun prix de vente ni les 271 m² de logement sur la fiche accessible ; annonce du radar sur SeLoger Bureaux & Commerces non vérifiable (403)"
+     ],
+     "conclusion": "pas de concordance propre au bien suffisante (référence, adresse ou photos) : statut laissé « probable »"
     }
    }
   },
