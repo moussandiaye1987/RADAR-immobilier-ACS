@@ -5813,5 +5813,317 @@
   "decision": "ecartee",
   "motif": "Paris 15e : box de 13 m²",
   "_id": ""
+ },
+ "43414815": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : locaux ERP 5e catégorie de plain-pied occupés par une école privée (R), deux accès PMR",
+  "_id": "paris15-saint-amand-ecole-privee-erp5-plain-pied-deux-acces-175"
+ },
+ "43417304": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : RDC de 229 m² avec accès PMR, métro Vaugirard",
+  "_id": "paris15-vaugirard-local-rdc-pmr-cabinet-medical-229"
+ },
+ "43414648": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : murs commerciaux libres, bâtiment indépendant avec vitrine",
+  "_id": "alfortville-ght-murs-commerciaux-libres-batiment-independant-vitrine-295"
+ },
+ "43411415": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : murs professionnels indépendants en zone commerciale, 100 places",
+  "_id": "coulommiers-we-invest-murs-professionnels-zone-commerciale-100-places-4200"
+ },
+ "43411375": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : bâtiment indépendant neuf, 1 000 m² sous 7,50 m",
+  "_id": "ferrieres-en-brie-belm-batiment-independant-neuf-hsp-7-5m-20-places-1300"
+ },
+ "43409910": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : immeuble indépendant R+1 avec accueil et 7 parkings",
+  "_id": "creteil-europarc-immeuble-independant-r1-bureaux-7-parkings-270"
+ },
+ "43411714": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : entrepôt indépendant sous 5,50 m avec terrain",
+  "_id": "moissy-cramayel-ght-entrepot-independant-hsp-5-5m-terrain-1000-465"
+ },
+ "43411379": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : bâtiment indépendant de 3 600 m² avec 40 places",
+  "_id": "vaux-le-penil-agir-batiment-independant-entrepot-bureaux-40-places-3600"
+ },
+ "43416713": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : ensemble indépendant, bâtiment sous 10,25 m",
+  "_id": "buc-evolis-ensemble-activites-hsp-10m-monte-charge-4840"
+ },
+ "43402420": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : local d'activité de plain-pied sous 7,50 m",
+  "_id": "gretz-armainvilliers-eol-local-activite-bureaux-hsp-7-5m-rer-e-500"
+ },
+ "43416304": {
+  "date": "2026-12-02",
+  "decision": "retenue",
+  "motif": "BL : local d'activité avec 140 m² de plain-pied",
+  "_id": "montgeron-evolis-local-activite-plain-pied-bureaux-270"
+ },
+ "40708740": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL Arthur Loyd : même bâtiment (3 700 m², même prix 2 400 000 €, même DPE) que l'ajout du jour",
+  "_id": "vaux-le-penil-agir-batiment-independant-entrepot-bureaux-40-places-3600"
+ },
+ "40637065": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL GHT : même ensemble (4 840 m², 4 350 000 €)",
+  "_id": "buc-evolis-ensemble-activites-hsp-10m-monte-charge-4840"
+ },
+ "42833890": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL EOL : même offre (502 m², 928 700 €)",
+  "_id": "gretz-armainvilliers-eol-local-activite-bureaux-hsp-7-5m-rer-e-500"
+ },
+ "41129621": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL Sistom : même offre (502 m², 928 700 €)",
+  "_id": "gretz-armainvilliers-eol-local-activite-bureaux-hsp-7-5m-rer-e-500"
+ },
+ "38348504": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL SCAMAC : même local (269 m², 450 000 €)",
+  "_id": "montgeron-evolis-local-activite-plain-pied-bureaux-270"
+ },
+ "43416730": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL Evolis : même programme de la Cité Descartes (même titre, amphithéâtre de 120 places), désormais 1 140 m² à 935 750 € — à signaler",
+  "_id": "champs-sur-marne-erpable-amphi-665"
+ },
+ "43411419": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même bâtiment (1 485 m²)",
+  "_id": "saint-thibault-des-vignes-local-1484"
+ },
+ "43416696": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même local (151 m², façade de 25 m)",
+  "_id": "evry-local-commercial-rdc-facade-vitree-25m-150"
+ },
+ "43416305": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même bien (930 m²)",
+  "_id": "limours-roussigny-cbre-930"
+ },
+ "43413710": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même bâtiment (15 rue Marie Poussepin)",
+  "_id": "dourdan-poussepin-3326"
+ },
+ "43412723": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même ensemble (4 266 m²)",
+  "_id": "courtry-regale-deux-batiments-terrain-10000-4266"
+ },
+ "43411438": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même hangar",
+  "_id": "la-ferte-gaucher-aerosphalte-hangar-3-travees-2900"
+ },
+ "43411381": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même bâtiment (450 m², 990 000 €)",
+  "_id": "saint-maur-local-activite-independant-verriere-rer-a-448"
+ },
+ "43411452": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même local (464 m², jardin)",
+  "_id": "herouville-en-vexin-immprove-local-activite-jardin-6-places-470"
+ },
+ "43411653": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même bâtiment (1 538 m²)",
+  "_id": "garges-les-gonesse-ibi-1538"
+ },
+ "43411377": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même villa G.2",
+  "_id": "bailly-romainvilliers-villa-g2-360"
+ },
+ "43411373": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL : même bâtiment (doublon possible déjà relevé)",
+  "_id": "serris-cbre-962-ght"
+ },
+ "43402446": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL DL Real Estate : doublon possible (même prix 2 900 000 €, 1 383 m² contre 1 300 m², divisible en 4)",
+  "_id": "ivry-batiment-independant-quatre-locaux-activite-1300"
+ },
+ "41305543": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL GHT : doublon possible (1 383 m², 2 900 000 €)",
+  "_id": "ivry-batiment-independant-quatre-locaux-activite-1300"
+ },
+ "41448103": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL Evolis : doublon possible (1 383 m²)",
+  "_id": "ivry-batiment-independant-quatre-locaux-activite-1300"
+ },
+ "53049441": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "Laforêt : republication (même agence, 180 m², 1 300 000 €, murs du TAKEN CLUB) ; nouvelle réf. 26021",
+  "_id": "paris04-ile-saint-louis-murs-occupes-180"
+ },
+ "1298153846": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "ParuVendu : même titre « A VENDRE- ALFORTVILLE-336M² » (fiche non lisible, CAPTCHA)",
+  "_id": "alfortville-ght-murs-commerciaux-libres-batiment-independant-vitrine-295"
+ },
+ "43411652": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Sarcelles : 1 500 m² dans la fiche mais bâtiment de 960 m² sur 1 500 m² de terrain dans le texte (surface ambiguë)",
+  "_id": ""
+ },
+ "43411949": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Chilly-Mazarin 940 m² (GHT) : ressemblance avec chilly-mazarin-vigne-aux-loups-981 (SeLoger, EOL) — à examiner, non ajouté",
+  "_id": ""
+ },
+ "43417315": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Porcheville 1 350 m² : description réduite à une phrase (composition, hauteur, usage inconnus)",
+  "_id": ""
+ },
+ "43406532": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Saint-Maur 178 m² : petit entrepôt (156 m² sous 4,10 m), intérêt faible pour l'accueil du public",
+  "_id": ""
+ },
+ "43411378": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Bailly-Romainvilliers villa G.1 651 m² : programme neuf déjà écarté (43343944)",
+  "_id": ""
+ },
+ "43411376": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Bailly-Romainvilliers villa D 1 210 m² : programme neuf déjà écarté (43343945)",
+  "_id": ""
+ },
+ "43411443": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Trilport : immeuble de bureaux occupé par 36 locataires (placement)",
+  "_id": ""
+ },
+ "43411440": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Coulommiers 179 m² : immeuble de rapport avec deux logements, commerce de 64 m²",
+  "_id": ""
+ },
+ "43409926": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Claye-Souilly : cession du fonds d'un restaurant (fonds seul)",
+  "_id": ""
+ },
+ "43416894": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Choisy-le-Roi : plateaux de bureaux en immeuble tertiaire",
+  "_id": ""
+ },
+ "43416744": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Jossigny : bureaux en étage divisibles, prix par lot incohérent (596 €/m²)",
+  "_id": ""
+ },
+ "43416595": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Meudon-la-Forêt : bureaux en immeuble tertiaire, niveau non précisé",
+  "_id": ""
+ },
+ "43416594": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Rambouillet : bureaux au 1er étage",
+  "_id": ""
+ },
+ "43415650": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Levallois : plateau au dernier étage",
+  "_id": ""
+ },
+ "43414816": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Paris 5e 672 m² : prix incohérent (670 650 € soit 1 000 €/m²)",
+  "_id": ""
+ },
+ "43413336": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Croissy-Beaubourg : plateau de bureaux à l'étage",
+  "_id": ""
+ },
+ "43410297": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Malakoff : bureaux au dernier étage",
+  "_id": ""
+ },
+ "43402415": {
+  "date": "2026-12-02",
+  "decision": "ecartee",
+  "motif": "BL Brières-les-Scellés : lots à partir de 163 m², prix par lot ambigu",
+  "_id": ""
+ },
+ "43411374": {
+  "date": "2026-12-02",
+  "decision": "doublon",
+  "motif": "BL BEL'M : même bâtiment probable que jouy-sur-morin-ght-batiment-activite-independant-hsp-5-8m-4540 (4 540 m², terrain, 3 portes) mais prix 1 290 000 € HT/HD contre 1 378 000 € — doublon possible, prix à confirmer",
+  "_id": "jouy-sur-morin-ght-batiment-activite-independant-hsp-5-8m-4540"
  }
 }
