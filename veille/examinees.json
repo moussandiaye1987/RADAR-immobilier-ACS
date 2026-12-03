@@ -6125,5 +6125,161 @@
   "decision": "doublon",
   "motif": "BL BEL'M : même bâtiment probable que jouy-sur-morin-ght-batiment-activite-independant-hsp-5-8m-4540 (4 540 m², terrain, 3 portes) mais prix 1 290 000 € HT/HD contre 1 378 000 € — doublon possible, prix à confirmer",
   "_id": "jouy-sur-morin-ght-batiment-activite-independant-hsp-5-8m-4540"
+ },
+ "43433759": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "Ferrières-en-Brie 551 m² : plateaux de bureaux en étage (immeuble avec ascenseur), divisibles dès 115 m² ; prix de 195 500 € incohérent (≈ 355 €/m², prix par lot probable)",
+  "_id": ""
+ },
+ "43433758": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "Ferrières-en-Brie 238 m² : plateau de bureaux en étage (immeuble avec ascenseur)",
+  "_id": ""
+ },
+ "43432005": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "Maisons-Alfort 250 m² : bureaux au 1er étage, possibilité de location ; doublon possible de 43287757 (248 m², 743 400 €)",
+  "_id": ""
+ },
+ "43430353": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "Ballainvilliers 827 m² : surface incluant une maison d'habitation de 121 m² (logement de gardien) ; à soumettre au propriétaire",
+  "_id": ""
+ },
+ "43430025": {
+  "date": "2026-12-03",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après vérification de la fiche",
+  "_id": "magnanville-alcopro-local-commercial-neuf-brut-rdc-parking-151"
+ },
+ "43429728": {
+  "date": "2026-12-03",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après vérification de la fiche",
+  "_id": "bernes-sur-oise-prolocaux-local-activite-atelier-bureaux-5-parkings-276"
+ },
+ "43421439": {
+  "date": "2026-12-03",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après vérification de la fiche (vente ou location à confirmer)",
+  "_id": "saint-mard-scamac-batiment-independant-mixte-activite-bureaux-terrain-1458-920"
+ },
+ "43420588": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "Paris 8e 194 m² : description d'une phrase (« surface de bureaux » dans un immeuble haussmannien), niveau et composition inconnus",
+  "_id": ""
+ },
+ "43418656": {
+  "date": "2026-12-03",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après vérification de la fiche (vente ou location à confirmer)",
+  "_id": "epinay-sur-seine-avinim-local-commercial-brut-vitrine-jardin-tram-t8-195"
+ },
+ "43417428": {
+  "date": "2026-12-03",
+  "decision": "doublon",
+  "motif": "Montreuil 171 m², 820 000 € : même loft industriel sur deux niveaux que montreuil-robespierre-atelier-loft-entree-independante-cour-170 (BL 39862341, 169 m², 820 000 €), republié par Groupe VLB",
+  "_id": "montreuil-robespierre-atelier-loft-entree-independante-cour-170"
+ },
+ "43417427": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "Paris 12e 583 m², 4 500 000 € : même offre que 43371767 et 43274091 déjà écartées (bureaux au R+1)",
+  "_id": ""
+ },
+ "43417423": {
+  "date": "2026-12-03",
+  "decision": "doublon",
+  "motif": "Paris 12e 358 m², 3 500 000 € : même offre Groupe VLB que paris12-nation-bureaux-rdc-renoves-architecte-5-parkings-355 (BL 43371761 : 355 m², même prix, 5 parkings)",
+  "_id": "paris12-nation-bureaux-rdc-renoves-architecte-5-parkings-355"
+ },
+ "43417419": {
+  "date": "2026-12-03",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après vérification de la fiche",
+  "_id": "paris11-republique-vlb-locaux-rdc-verriere-caractere-industriel-cour-270"
+ },
+ "43417418": {
+  "date": "2026-12-03",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après vérification de la fiche (bien distinct de paris15-vaugirard-…-229 : autre arrondissement, agence et description)",
+  "_id": "paris12-daumesnil-vlb-bureaux-rdc-box-parking-231"
+ },
+ "53270656": {
+  "date": "2026-12-03",
+  "decision": "retenue",
+  "motif": "FNAIM : ajoutée au radar après vérification de la fiche",
+  "_id": "aulnay-sous-bois-may-immeuble-bureaux-independant-r2-libre-211"
+ },
+ "53270895": {
+  "date": "2026-12-03",
+  "decision": "retenue",
+  "motif": "FNAIM : ajoutée au radar après vérification de la fiche",
+  "_id": "paris09-chaussee-d-antin-murs-commerciaux-libres-boulevard-150"
+ },
+ "53270801": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "FNAIM Paris 8e 230 m², 3 413 200 € : description sans composition, niveau ni occupation, photo de façade « d'illustration »",
+  "_id": ""
+ },
+ "40137439": {
+  "date": "2026-12-03",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après vérification de la fiche (aussi sur ParuVendu 1289767221)",
+  "_id": "romainville-ght-boutique-rdc-rideau-metallique-bureaux-sous-sol-190"
+ },
+ "42450087": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "240 m², 600 000 € (GHT réf. 940047391) : commune incohérente (fiche : Cergy 95000 ; titre : Pontoise ; texte : « zone commerciale d'OSNY ») ; à examiner (aussi ParuVendu 1289767220)",
+  "_id": ""
+ },
+ "40637049": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "Saint-Maur-des-Fossés « immeuble de 926 m² », 3 685 000 € (GHT réf. 9400410580) : composition, niveaux et occupation non décrits (aussi ParuVendu 1288941849)",
+  "_id": ""
+ },
+ "1289767221": {
+  "date": "2026-12-03",
+  "decision": "doublon",
+  "motif": "ParuVendu : même offre GHT réf. 940050499 que BL 40137439, ajoutée ce jour",
+  "_id": "romainville-ght-boutique-rdc-rideau-metallique-bureaux-sous-sol-190"
+ },
+ "1289767220": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "ParuVendu : même offre que BL 42450087 (GHT réf. 940047391), commune incohérente",
+  "_id": ""
+ },
+ "1288941849": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "ParuVendu : même offre que BL 40637049 (GHT réf. 9400410580), composition non décrite",
+  "_id": ""
+ },
+ "1291816754": {
+  "date": "2026-12-03",
+  "decision": "doublon",
+  "motif": "ParuVendu : local de 400 m² loué à Brétigny-sur-Orge (GHT réf. 9400411137) = bretigny-commerce-erp-400 (BL 42840343, 590 000 €)",
+  "_id": "bretigny-commerce-erp-400"
+ },
+ "1298162571": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "ParuVendu : murs d'un restaurant de 350 m² avec licence IV et logement de 114 m² à Gennevilliers, même offre que BL 43308408 déjà écartée (logement)",
+  "_id": ""
+ },
+ "1291860824": {
+  "date": "2026-12-03",
+  "decision": "ecartee",
+  "motif": "ParuVendu : Paris 18e, 100,80 m² (< 150 m²)",
+  "_id": ""
  }
 }
