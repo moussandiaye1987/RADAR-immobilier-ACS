@@ -235,6 +235,20 @@
      ],
      "ecarts": [],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-12-03": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774",
+      "https://www.orpi.com/commerces-entreprises/annonce-vente-local-commercial-mareuil-les-meaux-77100-cdaec2c1-6c24-4591-94b2-a3613eba04b5/"
+     ],
+     "constat": "la fiche 41482774 répond toujours 301 vers la page de recherche « mareuil-les-meaux-77100/vente-commerces » (annonce retirée) ; recherche web du 03/12/2026 : seul l'extrait de cette fiche ; la fiche ORPI trouvée à Mareuil-lès-Meaux est un autre bien (local de 908 m² avec appartement loué, 795 000 €) ; parmi les candidates BureauxLocaux du jour, aucune offre Investisseur Immo à Mareuil-lès-Meaux (seulement GHT Immo 2 277 m² et 240 m², Karea 177 m²)",
+     "concordances": [
+      "aucune nouvelle (extrait du moteur de recherche seulement : même agence, même prix, même titre, même incohérence de surface)"
+     ],
+     "ecarts": [
+      "ORPI : 908 m², 795 000 €, appartement inclus : bien distinct"
+     ],
+     "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
     }
    }
   },
