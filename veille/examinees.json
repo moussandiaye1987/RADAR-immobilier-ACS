@@ -6281,5 +6281,288 @@
   "decision": "ecartee",
   "motif": "ParuVendu : Paris 18e, 100,80 m² (< 150 m²)",
   "_id": ""
+ },
+ "43447633": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "clamart-barbusse-murs-libres-local-commercial-plain-pied-angle-vitrine-25m-6-parkings-497"
+ },
+ "43447632": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "suresnes-cherchevets-immeuble-independant-bureaux-salle-sport-jardin-469"
+ },
+ "43446184": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "montreuil-local-commercial-neuf-brut-rdc-hsp-3-5-600"
+ },
+ "43447293": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "rueil-malmaison-benarde-bureaux-rdc-acces-rue-erp-pmr-179"
+ },
+ "43448124": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "arcueil-batiment-independant-loft-cour-jardin-rer-b-251"
+ },
+ "43446192": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "esmans-batiment-commercial-neuf-terrasse-drive-extraction-250"
+ },
+ "43444828": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "grigny-batiment-independant-medical-pmr-parking-partiellement-loue-809"
+ },
+ "43447259": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "puteaux-batiment-independant-verriere-double-acces-rue-commercante-420"
+ },
+ "43449414": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "ivry-sur-seine-leibniz-batiment-independant-bureaux-rer-c-201"
+ },
+ "43447880": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "saint-maur-chemin-vert-bureaux-rdc-pmr-erp-accueil-2-parkings-160"
+ },
+ "43447340": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "colombes-gare-du-stade-local-activite-rdc-mezzanine-hsp-4-155"
+ },
+ "43448145": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "coupvray-immeuble-bureaux-independant-pmr-locaux-erp-190"
+ },
+ "43451638": {
+  "date": "2026-12-04",
+  "decision": "doublon",
+  "motif": "même cellule que la fiche EOL 106958 retenue (même agence, même texte, 614 m², 1 230 000 €)",
+  "_id": "stains-bois-moussay-cellule-activite-bureaux-7-places-614"
+ },
+ "42834078": {
+  "date": "2026-12-04",
+  "decision": "doublon",
+  "motif": "même bien que FNAIM 53273114 retenu (Propriétés Privées, 260 m², 1 449 900 €, murs loués)",
+  "_id": "neuilly-sur-seine-murs-commerciaux-loues-boutique-angle-labo-260"
+ },
+ "43447264": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "Asnières 210 m² : plateaux de bureaux au 3e étage, vente ou location"
+ },
+ "43447626": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "Suresnes rue Carnot : surface incohérente (207 m² annoncés, 499,6 m² au tableau) ; à examiner"
+ },
+ "43448950": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "Clamart 245 m² : immeuble mixte présenté pour « travailler et habiter » (logement possible) ; à examiner"
+ },
+ "43444389": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "Clichy 1 015 m² à 5 500 000 € : niveaux et accès non décrits (bureaux atypiques en immeuble)"
+ },
+ "43444477": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "Ableiges : ensemble avec maison et 13 appartements (logement)"
+ },
+ "43445579": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "Châtillon : murs et fonds de bar-restaurant avec appartement de 258 m² (logement)"
+ },
+ "43451159": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "Clichy 196 m² : titre « 145 m² à louer » contradictoire avec la vente de 196 m²"
+ },
+ "43451647": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "Clichy-sous-Bois : local d'activité de 275 m² avec logement de 191 m²"
+ },
+ "42405671": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "Vitry-sur-Seine 226 m² (EOL 103214) : local d'activité loué avec « vestiaire / logement »"
+ },
+ "1298217255": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "gif-sur-yvette-surface-local-commercial-neuf-rdc-erp-u-5e-cat-182"
+ },
+ "1298217251": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "ajoutée au radar après ouverture et vérification de la fiche",
+  "_id": "saint-fargeau-ponthierry-surface-local-commercial-brut-rdc-3-places-186"
+ },
+ "1298217264": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "ParuVendu, Villiers-sur-Marne 161 m² : local neuf disponible au 2e trimestre 2028 (non livré)"
+ },
+ "1298217236": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "ParuVendu, Noisy-le-Grand 317 m² (Surface, 636 000 € HT) : doublon possible des annonces Alcopro BL 40876609 / 42223689 (317 m², 666 750 € / 717 000 €)"
+ },
+ "1298239471": {
+  "date": "2026-12-04",
+  "decision": "doublon",
+  "motif": "ParuVendu, Montreuil 156 m² (Evolis, 460 000 €) : même local que montreuil-carnot-murs-local-double-acces-156 (84 m² RDC + sous-sol, Croix de Chavaux, autre agence)",
+  "_id": "montreuil-carnot-murs-local-double-acces-156"
+ },
+ "52805946": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "FNAIM : ajoutée après vérification de la fiche",
+  "_id": "ris-orangis-clos-langlet-local-commercial-brut-rdc-jardin-278"
+ },
+ "53272326": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "FNAIM : ajoutée après vérification de la fiche",
+  "_id": "paris02-bourse-murs-commerciaux-rdc-hsp-3-20-sous-sol-222"
+ },
+ "53272682": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "FNAIM : ajoutée après vérification de la fiche (murs occupés)",
+  "_id": "pontoise-centre-murs-brasserie-restaurant-extraction-3-garages-250"
+ },
+ "53273114": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "FNAIM : ajoutée après vérification de la fiche (murs occupés)",
+  "_id": "neuilly-sur-seine-murs-commerciaux-loues-boutique-angle-labo-260"
+ },
+ "00888249": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "Foncia : ajoutée après vérification de la fiche",
+  "_id": "etampes-foncia-local-activite-hangar-atelier-accueil-154"
+ },
+ "106958": {
+  "date": "2026-12-04",
+  "decision": "retenue",
+  "motif": "EOL : ajoutée après vérification de la fiche",
+  "_id": "stains-bois-moussay-cellule-activite-bureaux-7-places-614"
+ },
+ "53273212": {
+  "date": "2026-12-04",
+  "decision": "doublon",
+  "motif": "FNAIM : même restaurant-bar que versailles-murs-libres-restaurant-bar-150 (même texte, 435 000 €)",
+  "_id": "versailles-murs-libres-restaurant-bar-150"
+ },
+ "53274657": {
+  "date": "2026-12-04",
+  "decision": "doublon",
+  "motif": "FNAIM : republication par Ariane Immobilier (VP127 au lieu de VP109) de montreuil-carnot-murs-local-double-acces-156, même prix",
+  "_id": "montreuil-carnot-murs-local-double-acces-156"
+ },
+ "53160397": {
+  "date": "2026-12-04",
+  "decision": "doublon",
+  "motif": "FNAIM : Paris 20e 657 m² (108 RDC + 549 SS), même local que paris20-cbre-commerce-neuf-657 mais prix 3 502 000 € au lieu de 1 700 000 € ; doublon possible",
+  "_id": "paris20-cbre-commerce-neuf-657"
+ },
+ "53272348": {
+  "date": "2026-12-04",
+  "decision": "doublon",
+  "motif": "FNAIM : Vincennes 350-360 m² ERP 5 PMR près de Saint-Mandé, à 3 668 000 € ; doublon possible de vincennes-consultim / vincennes-evolis (1 925 000 €)",
+  "_id": "vincennes-consultim"
+ },
+ "53273096": {
+  "date": "2026-12-04",
+  "decision": "doublon",
+  "motif": "FNAIM : Montrouge immeuble indépendant 431 m² à 2 100 000 € (Propriétés Privées) ; doublon possible de montrouge-vanne-immeuble-independant-10-salles-cour-431 (1 822 411 €)",
+  "_id": "montrouge-vanne-immeuble-independant-10-salles-cour-431"
+ },
+ "53273234": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Saint-Brice-sous-Forêt : immeuble avec F2 et logement de gardien (logement)"
+ },
+ "53273363": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Pierrefitte : immeuble de rapport 4 logements + commerce de 60 m² (logement)"
+ },
+ "53273440": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Le Blanc-Mesnil : immeuble de rapport de 5 logements (logement)"
+ },
+ "53273591": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Neuilly 359 m² : 5 lots exploités en Airbnb avec cuisines (logements)"
+ },
+ "53273452": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Neuilly : cession de parts de murs et fonds d’une boulangerie (parts sociales), même bien que 53273114"
+ },
+ "53272898": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Grigny 721 m² : local avec appartement intégré (logement)"
+ },
+ "53272990": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Emerainville 690 m² : déjà écarté sur BL 41861322 (même agence, même prix) ; murs loués, bail 3/6/9"
+ },
+ "53273100": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Nanterre 966 m² : prix incohérent (990 000 € / 954 000 € FAI), composition non décrite, bâtiment loué à un restaurateur"
+ },
+ "53273082": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Montreuil 230 m² : murs loués en R+1 (étage)"
+ },
+ "53272362": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "FNAIM Cergy 3 603 m² (43 chambres, 4 salles de réception, 3 restaurants) : prix 9 800 000 € au-delà de 6 M€"
+ },
+ "103214": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "EOL Vitry-sur-Seine 226 m² : local d’activité loué avec « vestiaire / logement »"
+ },
+ "105694": {
+  "date": "2026-12-04",
+  "decision": "ecartee",
+  "motif": "EOL Croissy-Beaubourg 190 m² : lot à louer ou à vendre dans un ensemble de 20 lots en zone d’activité (à examiner, décision n° 1 des bilans précédents)"
  }
 }
