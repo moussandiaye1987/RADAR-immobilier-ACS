@@ -6564,5 +6564,365 @@
   "date": "2026-12-04",
   "decision": "ecartee",
   "motif": "EOL Croissy-Beaubourg 190 m² : lot à louer ou à vendre dans un ensemble de 20 lots en zone d’activité (à examiner, décision n° 1 des bilans précédents)"
+ },
+ "foncia-00889089": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Foncia : ancien restaurant de 175 m² à Étampes, ajouté",
+  "_id": "etampes-foncia-ancien-restaurant-centre-gare-cuisine-chambre-froide-175"
+ },
+ "foncia-00878011": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Foncia Les Ulis 200 m² : plateau de bureaux au 1er étage, en partie loué"
+ },
+ "foncia-00687549": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Foncia Noisy-le-Sec 300 m² : deux immeubles d'habitation (T2, T3, studios)"
+ },
+ "paruvendu-1293097959": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Bussy-Saint-Georges 2 500 m², 6 000 000 €, ajouté",
+  "_id": "bussy-saint-georges-val-europe-local-commercial-2500-pmr-96-parkings-projet-hotel"
+ },
+ "paruvendu-1291130615": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Draveil 570 m² ZA de Mainville, ajouté",
+  "_id": "draveil-mainville-batiment-activite-bureaux-terrain-9-places-570"
+ },
+ "paruvendu-1298284023": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Santeny 2 000 m² (iad), vente ou location, ajouté",
+  "_id": "santeny-iad-entrepot-independant-hsp7-3-quais-sport-loisirs-2000"
+ },
+ "paruvendu-1298284021": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Santeny 440 m² (iad, 689 000 €) : doublon possible de santeny-butte-gayen-batiment-independant-activite-7m-442 (EOL, 650 000 €)"
+ },
+ "paruvendu-1298284024": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Santeny 2 440 m² (iad) : ensemble 2 000 m² ajouté + 440 m² doublon possible"
+ },
+ "paruvendu-1291930601": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Vigneux 242 m² : même annonce GHT que BL 42840342 (ajoutée)"
+ },
+ "42840342": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Vigneux-sur-Seine : murs loués à un laboratoire de diagnostic médical, ajouté",
+  "_id": "vigneux-sur-seine-ght-murs-loues-diagnostic-medical-2-niveaux-242"
+ },
+ "paruvendu-1291913995": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Marolles-en-Brie 977 m² (iad, 2 150 000 €) : doublon possible de marolles-en-brie-batiment-850 (GHT, terrain ≈ 2 500 m²), prix très différent"
+ },
+ "paruvendu-1294409936": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Boulogne 675 m² sur 3 bâtiments (SAFTI, 3 125 000 €) : doublon possible de boulogne-peupliers-trois-batiments-rdc-cour-jardin-12-places-560"
+ },
+ "paruvendu-1298283978": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Paris 11e 167 m² de bureaux : niveau non précisé"
+ },
+ "paruvendu-1298283876": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Viry-Châtillon : fonds de restauration + 3 logements"
+ },
+ "paruvendu-1291779312": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Grigny 700 m² : carrosserie, fonds vendu en parallèle, prix incohérent (1 390 000 € / 1 525 000 €)"
+ },
+ "paruvendu-1298249095": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "« Méréville » : bien situé à Autruy-sur-Juine (Loiret), hors Île-de-France"
+ },
+ "paruvendu-1298248076": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Élancourt 230 m² : bureaux au 3e étage, en partie loués"
+ },
+ "paruvendu-1296566151": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Conflans : local de 115 m² + maison de 145 m² (logement)"
+ },
+ "paruvendu-1298248361": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Magny-les-Hameaux : fonds de brasserie"
+ },
+ "paruvendu-1291140455": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Versailles : fonds de restaurant"
+ },
+ "paruvendu-1298201662": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Mantes-la-Ville : fonds de brasserie"
+ },
+ "paruvendu-1298162555": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Savigny-sur-Orge : fonds de restaurant avec logement"
+ },
+ "paruvendu-1291959585": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Villabé : fonds de boucherie"
+ },
+ "paruvendu-1291912817": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Saint-Germain-Laval : fonds de bar-tabac"
+ },
+ "paruvendu-1291912719": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Collégien : fonds de bar-tabac"
+ },
+ "paruvendu-1291866135": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Levallois : fonds de bar-brasserie"
+ },
+ "43455733": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Paris 13e : murs libres bar-brasserie 214 m², ajouté",
+  "_id": "paris13-salpetriere-murs-libres-bar-brasserie-angle-extraction-licence-iv-214"
+ },
+ "43466144": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Paris 12e : 1 300 m² rez-de-jardin, ERP en cours d'étude, vente ou location, ajouté",
+  "_id": "paris12-sergent-bauchat-locaux-activite-rez-de-jardin-hsp4-erp-etude-1300"
+ },
+ "43455660": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Neuilly-sur-Seine 858 m² ERP PMR, occupé jusqu'en 2028, ajouté",
+  "_id": "neuilly-sur-seine-sablons-surface-commerciale-erp-pmr-rdc-sous-sol-terrasse-858"
+ },
+ "43455838": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Paris 12e Bercy : bureaux RDC loués 234 m², ajouté",
+  "_id": "paris12-bercy-bureaux-rdc-acces-independant-pmr-loues-234"
+ },
+ "43466159": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Montigny-le-Bretonneux : bâtiment indépendant de bureaux 5 594 m², ajouté",
+  "_id": "montigny-le-bretonneux-observatoire-batiment-independant-bureaux-r2-patio-5594"
+ },
+ "43455662": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Aulnay-sous-Bois : bâtiment d'activité 1 315 m² vendu loué, ajouté",
+  "_id": "aulnay-sous-bois-broglie-batiment-activite-hsp8-loue-1315"
+ },
+ "43466164": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Meudon-la-Forêt : lot RDC 585 m² (Le Volta), ajouté",
+  "_id": "meudon-la-foret-volta-bureaux-rdc-livraison-pmr-possibilite-erp-585"
+ },
+ "43466350": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Bailly-Romainvilliers 1 212 m² (EOL), ajouté",
+  "_id": "bailly-romainvilliers-zac-prieure-eol-local-activite-hsp7-8-1212"
+ },
+ "43466352": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Bailly-Romainvilliers 1 206 m² : lot voisin, surface et prix à ±1 % de 43466350 (doublon possible)"
+ },
+ "43451069": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Paris 7e : ancien cinéma des années 30, ajouté",
+  "_id": "paris07-general-bertrand-ancien-cinema-annees-30-rdc-sous-sols-400"
+ },
+ "43448672": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Sèvres 302 m² RDC double accès, ajouté",
+  "_id": "sevres-local-rdc-double-acces-hsp-3-20-reception-public-parkings-302"
+ },
+ "43448878": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Meudon : immeuble de bureaux indépendant 324 m², ajouté",
+  "_id": "meudon-immeuble-bureaux-independant-3-niveaux-cour-privative-t2-324"
+ },
+ "43444567": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Conflans-Sainte-Honorine 1 530 m², ajouté",
+  "_id": "conflans-sainte-honorine-batiment-activite-hsp4-5-terrain-5000-possibilite-erp-1530"
+ },
+ "43448430": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Bobigny cellule 664 m², ajoutée",
+  "_id": "bobigny-ght-cellule-entrepot-rdc-hsp4-5-3-portes-664"
+ },
+ "43448425": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Bobigny cellule 492 m², ajoutée",
+  "_id": "bobigny-ght-cellule-entrepot-rdc-hsp4-5-492"
+ },
+ "eol-143893": {
+  "date": "2026-12-05",
+  "decision": "retenue",
+  "motif": "Bezons 1 087 m² (EOL), ajouté",
+  "_id": "bezons-zi-ouest-batiment-independant-activite-bureaux-hsp6-1087"
+ },
+ "43451633": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Bezons 1 087 m² : même offre EOL que eol-143893 (ajoutée)"
+ },
+ "43465490": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Bailly-Romainvilliers 8 387 m² : programme neuf, travaux au printemps 2027, prix par lot"
+ },
+ "43462920": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Serris (Karéa) : programme neuf, déjà écarté sous 43322496 (VEFA)"
+ },
+ "43462915": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Serris (Karéa) 287 m² : programme neuf (VEFA)"
+ },
+ "43462914": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Serris (Karéa) 1 391 m² : programme neuf (VEFA), surface incohérente (797 / 1 391 m²)"
+ },
+ "43462916": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Serris (Karéa) 14 676 m² : programme, prix par lot"
+ },
+ "43462102": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Serris (Bel'M) : VEFA, bâtiment non livré"
+ },
+ "43452466": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Noisy-le-Grand 260 m² : description technique seule, composition non décrite"
+ },
+ "43462887": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Santeny 2 400 m² (Advenis) : prix incohérent (540 000 €), divisible dès 400 m² ; doublon possible du site iad"
+ },
+ "43466161": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Meudon-la-Forêt 401 m² : plateau au 4e étage"
+ },
+ "43463720": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Paris 3e 427 m² : 1er étage ; republication de 40944818"
+ },
+ "43462261": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Chevry-Cossigny : cellules dès 114 m², prix « à partir de »"
+ },
+ "43455640": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Paris 16e 159 m² : 4e étage"
+ },
+ "43466327": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Montrouge 230/240 m² : bureaux sur 3 niveaux, RDC non décrit"
+ },
+ "43444386": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Saint-Denis : 511 m² au titre, 551 m² au texte, en résidence"
+ },
+ "43445267": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Goussainville : 259 m² au titre, 371 m² au texte"
+ },
+ "43444823": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Palaiseau : plateaux de bureaux loués en copropriété"
+ },
+ "43447470": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Rueil-Malmaison 14 900 m² : prix non global (276 000 €)"
+ },
+ "43448044": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Créteil : lots de 140 à 1 000 m², prix par lot"
+ },
+ "43445361": {
+  "date": "2026-12-05",
+  "decision": "ecartee",
+  "motif": "Villepinte : lots divisibles, prix par lot"
+ },
+ "43462558": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Même bien que chanteloup-en-brie-karea-local-activite-independant-hsp8-781 (même surface et même prix)"
+ },
+ "43462537": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Même bien que chanteloup-en-brie-temps-modernes-867 (même surface et même prix)"
+ },
+ "43462888": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Même bien que chanteloup-en-brie-temps-modernes-batiment-activite-hsp8-1426 (même surface et même prix)"
+ },
+ "43462872": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Même bien que chanteloup-en-brie-1027 (même surface et même prix)"
+ },
+ "43464275": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Même bien que boulogne-sevres-bureaux-plain-pied-cour-15-parkings-potentiel-erp-458 (même surface et même prix)"
+ },
+ "43445347": {
+  "date": "2026-12-05",
+  "decision": "doublon",
+  "motif": "Saint-Mard 920 m² (Immprove, 1 150 000 €) : doublon possible de saint-mard-scamac-batiment-independant-mixte-activite-bureaux-terrain-1458-920 (1 100 000 €)"
  }
 }
