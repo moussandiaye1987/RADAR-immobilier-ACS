@@ -1,5 +1,5 @@
 {
- "date": "05/12/2026",
+ "date": "06/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -23441,7 +23441,6 @@
    ],
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795845965965,
    "vu": "2026-11-28",
    "nature": "vente"
@@ -23481,7 +23480,6 @@
    ],
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795845965965,
    "vu": "2026-11-28",
    "nature": "vente_ou_location"
@@ -23513,7 +23511,6 @@
    ],
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
    "ajoute": 1795845965965,
    "vu": "2026-11-28",
    "occupe": true,
@@ -26538,12 +26535,169 @@
    "analyseV": "Bâtiment indépendant avec grand volume de plain-pied. Salle (L) ou sport (X) à étudier ; destination de la zone industrielle et ERP à vérifier.",
    "notes": "2 391 400 € hors fiscalité (2 200 €/m²), honoraires acquéreur à demander. Aussi publié sur BureauxLocaux (43451633). RER A Houilles-Carrières à 2,5 km. Ouverte et vérifiée le 05/12/2026 (EOL).",
    "nature": "vente"
+  },
+  {
+   "_id": "paris16-boissiere-bureaux-erp-rdc-1er-escalier-interieur-libres-290",
+   "titre": "Bureaux ERP de 290 m² en RDC et 1er étage reliés, vendus libres (Paris 16e, Boissière)",
+   "ville": "Paris 16e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "PROMOCOMM",
+   "ref": "034X841643",
+   "url": "https://www.bureauxlocaux.com/annonce/bureaux-a-vendre--43473984",
+   "prix": 4240000,
+   "surface": 290,
+   "occupe": false,
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "6",
+     "station": "Boissière",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "erpDetail": "« bureaux ERP de 290 m² sur deux niveaux (RDC et 1er étage reliés par un escalier intérieur) » ; caractéristique « Immeuble ERP » ; type et catégorie ERP non cités ; 8 bureaux, 2 salles de réunion, sanitaires à chaque niveau, cave",
+   "analyseV": "Local tertiaire en RDC et 1er étage, présenté comme « bureaux ERP » sans type ni catégorie. Bureaux (W) ou centre médical (U) évoqués par l'annonce ; escalier intérieur, accessibilité et règlement de copropriété à vérifier.",
+   "notes": "4 240 000 € (≈ 14 620 €/m²), libres de toute occupation, disponibilité immédiate. Immeuble en pierre de taille avec décors anciens (cheminées, boiseries). Type ERP, PMR et copropriété à vérifier. Ouverte et vérifiée le 06/12/2026 (BureauxLocaux).",
+   "profil": "transformable",
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796537133203,
+   "vu": "2026-12-06",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "U",
+    "W"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "saint-maur-des-fosses-capifrance-local-rdc-facade-vitree-acces-independant-pmr-178",
+   "titre": "Local de 178 m² en RDC avec façade vitrée, accès indépendant sur rue et accès PMR (Saint-Maur-des-Fossés)",
+   "ville": "Saint-Maur-des-Fossés",
+   "adresse": "",
+   "dept": "94",
+   "agence": "Capifrance",
+   "ref": "980989",
+   "url": "https://www.bureauxlocaux.com/annonce/localbureau-a-vendre-saint-maur-des-fosses-94--43473437",
+   "prix": 837400,
+   "surface": 178,
+   "occupe": false,
+   "parking": "sur_place",
+   "erpDetail": "ERP non mentionné ; « en rez-de-chaussée d'un immeuble » ; « façade vitrée et accès indépendant depuis la rue » ; « accès PMR » ; accueil, bureaux, salle de réunion, cuisine ; deux places de stationnement ; copropriété de 105 lots",
+   "analyseV": "Local de rez-de-chaussée sur rue, aménagé en bureaux, avec accès PMR. Bureaux (W) ou commerce de proximité (M) ; ERP et règlement de copropriété à vérifier.",
+   "notes": "837 400 € honoraires inclus (6 % TTC à la charge de l'acquéreur), soit ≈ 4 700 €/m² ; « environ 176 m² » dans la description, 178 m² sur la fiche. Charges de copropriété 3 600 €/an, taxe foncière 3 200 €/an. Doublon possible : BL 43046649 (Evolis, 175 m² en RDC avec vitrine, 850 000 €), non ajoutée. Ouverte et vérifiée le 06/12/2026 (BureauxLocaux).",
+   "profil": "transformable",
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796537133203,
+   "vu": "2026-12-06",
+   "transports": [],
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M",
+    "W"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "gargenville-yfimo-cellule-activite-porte-sectionnelle-5-places-431",
+   "titre": "Cellule d'activité de 431 m² avec porte sectionnelle et 5 places (Gargenville, près de l'A13)",
+   "ville": "Gargenville",
+   "adresse": "",
+   "dept": "78",
+   "agence": "Yfimo",
+   "ref": "78_1349",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1285899338A1KIIPVELCO",
+   "prix": 540000,
+   "surface": 431,
+   "occupe": false,
+   "parking": "sur_place",
+   "erpDetail": "ERP non mentionné ; « cellule d'activité d'une surface totale d'environ 431 m2 » ; « porte sectionnelle » ; « 5 places de stationnement » ; hauteur non publiée",
+   "analyseV": "Cellule d'activité en zone d'activités. Grand volume possible (salle L, sport X) si la hauteur et le plain-pied le permettent : à vérifier, ainsi que la destination de la zone.",
+   "notes": "540 000 € HT net vendeur (≈ 1 253 €/m²), TVA sur marge 37 001 €, honoraires 5 % HT à la charge de l'acquéreur. Taxe foncière et charges ≈ 18 € HT/m²/an. Fiche mise à jour le 02/12/2026. Ouverte et vérifiée le 06/12/2026 (ParuVendu).",
+   "profil": "transformable",
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796537133203,
+   "vu": "2026-12-06",
+   "transports": [],
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "buc-yfimo-batiment-independant-bureaux-stockage-parcelle-2200-1130",
+   "titre": "Bâtiment indépendant de 1 130 m² (bureaux et stockage) sur 2 200 m² de terrain, vendu loué 36 mois au plus (Buc)",
+   "ville": "Buc",
+   "adresse": "",
+   "dept": "78",
+   "agence": "Yfimo",
+   "ref": "78_1390",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1296518497A1KIIPVELCO",
+   "prix": 2100000,
+   "surface": 1130,
+   "occupe": true,
+   "parking": "non_precise",
+   "erpDetail": "ERP non mentionné ; « bâtiment indépendant d'une emprise au sol d'environ 684 m2, surface développée 1 130 m2, sur une parcelle de 2 200 m2 » ; « principalement de bureaux aménagés et cloisonnés » ; « zone de stockage de 397 m2 (HSP 2,60m) » ; construit en 1985 ; « Sale and leaseback de 36 mois maximum »",
+   "analyseV": "Bâtiment indépendant surtout de bureaux (W), avec terrain. Hauteur faible (2,60 m) : pas de grand volume. Vendu loué au vendeur 36 mois au plus (bail en cours) : disponibilité à prévoir.",
+   "notes": "2 100 000 € HD (≈ 1 858 €/m²), loyer de 130 000 € HT-HC/an pendant le « sale and leaseback ». Distinct des autres biens de Buc du radar (surfaces 797, 1 203, 1 470 et 4 840 m²). Fiche mise à jour le 18/11/2026. Ouverte et vérifiée le 06/12/2026 (ParuVendu).",
+   "profil": "transformable",
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796537133203,
+   "vu": "2026-12-06",
+   "transports": [],
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "W"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "etampes-foncia-local-commercial-centre-ville-2-niveaux-vendu-loue-470",
+   "titre": "Local commercial de 470 m² sur deux niveaux en centre-ville, vendu loué (Étampes)",
+   "ville": "Étampes",
+   "adresse": "",
+   "dept": "91",
+   "agence": "Foncia Étampes",
+   "ref": "00889874",
+   "url": "https://fr.foncia.com/achat/etampes-91150/local-commercial/00889874.htm",
+   "prix": 1045000,
+   "surface": 470,
+   "occupe": true,
+   "parking": "non_precise",
+   "erpDetail": "ERP non mentionné ; « local de 470 m² répartis sur deux niveaux » dans une « bâtisse en pierre » ; « ascenseur dans les parties communes » ; « Local vendu loué » ; « Bail ferme incompressible jusqu'en novembre 2031 » ; activité du locataire et étage non précisés ; copropriété de 10 lots",
+   "analyseV": "Local commercial de centre-ville vendu occupé jusqu'en 2031 au moins (bail en cours). Commerce (M) ou bureaux (W) ; l'étage, l'activité du locataire et le classement ERP sont à vérifier.",
+   "notes": "1 045 000 € honoraires à la charge du vendeur (≈ 2 223 €/m²) ; loyer 17 025 €/trimestre (68 100 €/an, ≈ 6,5 % brut), taxe foncière à la charge des locataires. Niveau (RDC ou étages) non précisé. Ouverte et vérifiée le 06/12/2026 (Foncia).",
+   "profil": "transformable",
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796537133203,
+   "vu": "2026-12-06",
+   "transports": [],
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M",
+    "W"
+   ],
+   "nature": "murs_occupes"
   }
  ],
  "veille": {
-  "date": "05/12/2026",
+  "date": "06/12/2026",
   "statut": "ok",
-  "ajouts": 20,
-  "message": "Veille du 05/12/2026 : 20 nouvelles annonces vérifiées (BureauxLocaux ×15, ParuVendu ×3, Foncia ×1, EOL ×1), 736 → 756 annonces : ancien cinéma des années 30 (Paris 7e, 400 m²), murs libres d'un bar-brasserie (Paris 13e, 214 m²), locaux d'activités de 1 300 m² en rez-de-jardin près de Nation (Paris 12e, vente ou location, ERP en cours d'étude), bureaux loués en RDC à Bercy (Paris 12e, 234 m²), surface commerciale ERP de 858 m² occupée jusqu'en 2028 (Neuilly-sur-Seine), locaux en RDC à Sèvres (302 m²) et Meudon-la-Forêt (585 m²), immeuble indépendant à Meudon (324 m²), grand local commercial PMR avec 96 places près de Val d'Europe (Bussy-Saint-Georges, 2 500 m²), bâtiments d'activité à Santeny (2 000 m², vente ou location), Conflans-Sainte-Honorine (1 530 m²), Bailly-Romainvilliers (1 212 m²), Bezons (1 087 m²), Draveil (570 m²), Aulnay-sous-Bois (1 315 m², loué) et Bobigny (664 et 492 m²), immeuble de bureaux indépendant de 5 594 m² (Montigny-le-Bretonneux), ancien restaurant à Étampes (175 m²), murs loués à un laboratoire médical à Vigneux-sur-Seine (242 m²). Laforêt et FNAIM relus sans nouveauté retenue. Toutes les nouveautés sont « ERP à vérifier »."
+  "ajouts": 5,
+  "message": "Veille du 06/12/2026 : 5 nouvelles annonces vérifiées (BureauxLocaux ×2, ParuVendu ×2, Foncia ×1), 756 → 761 annonces : bureaux ERP de 290 m² en RDC et 1er étage, vendus libres (Paris 16e, Boissière), local de 178 m² en RDC avec façade vitrée et accès PMR (Saint-Maur-des-Fossés), cellule d'activité de 431 m² (Gargenville), bâtiment indépendant de 1 130 m² vendu loué 36 mois au plus (Buc), local commercial de 470 m² vendu loué jusqu'en 2031 (Étampes). Laforêt, FNAIM et EOL relus sans nouveauté retenue. Toutes les nouveautés sont « ERP à vérifier »."
  }
 }

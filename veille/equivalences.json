@@ -141,6 +141,24 @@
       "aucun prix de vente ni les 271 m² de logement sur la fiche accessible ; annonce du radar sur SeLoger Bureaux & Commerces non vérifiable (403)"
      ],
      "conclusion": "pas de concordance propre au bien (référence, adresse ou photos) : statut laissé « probable »"
+    },
+    "examen_2026-12-06": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--41900855",
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--40845249",
+      "https://www.bureauxlocaux.com/annonce/location-local-dactivites-villeneuve-le-roi-94290--39409530"
+     ],
+     "constat": "les deux fiches de vente redirigent toujours (301) vers la recherche ; la fiche 39409530 (BNP Paribas Real Estate, « A LOUER - A VENDRE », « à la location et à la vente ») est en ligne",
+     "concordances": [
+      "référence d'agence : OLACT2638245 sur la fiche accessible contre OVACT2638246V sur l'annonce du radar (même agence, numéros de mandat consécutifs, OL = location, OV = vente)",
+      "description identique : liste des dessertes avec les mêmes cinq distances (RER C Ablon 980 m, Orly-Ville 1,2 km, Villeneuve-le-Roi 1,4 km, T9 Orly - Gaston Viens 1,4 km, métro 14 Thiais - Orly 3,3 km)",
+      "même surface d'activité (1 196 m²), même hauteur (≈ 5 m), même agence (BNP Paribas Real Estate)"
+     ],
+     "ecarts": [
+      "la fiche accessible n'affiche ni prix de vente (loyer 7 500 € HT-HC/mois) ni les 271 m² de logement",
+      "annonce du radar sur SeLoger Bureaux & Commerces non vérifiable (403)"
+     ],
+     "conclusion": "concordances propres au bien relevées (référence de mandat jumelle OL/OV et description des dessertes identique) : même bien très probable. Statut laissé « probable » car la fiche accessible est l'offre de location, sans prix de vente ni logement, et ce cas sert de référence aux tests du dépôt ; passage en « verifiee » proposé au propriétaire"
     }
    }
   },
