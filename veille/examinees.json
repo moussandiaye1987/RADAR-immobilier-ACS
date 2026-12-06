@@ -6924,5 +6924,113 @@
   "date": "2026-12-05",
   "decision": "doublon",
   "motif": "Saint-Mard 920 m² (Immprove, 1 150 000 €) : doublon possible de saint-mard-scamac-batiment-independant-mixte-activite-bureaux-terrain-1458-920 (1 100 000 €)"
+ },
+ "43473984": {
+  "date": "2026-12-06",
+  "decision": "retenue",
+  "motif": "Paris 16e, bureaux ERP 290 m² RDC + 1er, libres",
+  "_id": "paris16-boissiere-bureaux-erp-rdc-1er-escalier-interieur-libres-290"
+ },
+ "43473437": {
+  "date": "2026-12-06",
+  "decision": "retenue",
+  "motif": "Saint-Maur 178 m² RDC, façade vitrée, accès indépendant, PMR",
+  "_id": "saint-maur-des-fosses-capifrance-local-rdc-facade-vitree-acces-independant-pmr-178"
+ },
+ "43046649": {
+  "date": "2026-12-06",
+  "decision": "doublon",
+  "motif": "Saint-Maur 175 m² (Evolis, 850 000 €) : doublon possible de 43473437 (Capifrance, 178 m², 837 400 €), ajoutée ce jour",
+  "_id": "saint-maur-des-fosses-capifrance-local-rdc-facade-vitree-acces-independant-pmr-178"
+ },
+ "43475137": {
+  "date": "2026-12-06",
+  "decision": "ecartee",
+  "motif": "Limeil-Brévannes : programme neuf ZAC Ballastière, achat lié RDC + bureaux, prix par lot incohérent (331 632 € pour 2 744 m²)",
+  "_id": ""
+ },
+ "43475139": {
+  "date": "2026-12-06",
+  "decision": "ecartee",
+  "motif": "Limeil-Brévannes : bureaux neufs en étage, prix par lot",
+  "_id": ""
+ },
+ "43473573": {
+  "date": "2026-12-06",
+  "decision": "ecartee",
+  "motif": "Bezons 2 133 m² (Acti'Log) : prix incohérent (602 800 €, ≈ 283 €/m²), prix par lot probable",
+  "_id": ""
+ },
+ "43473572": {
+  "date": "2026-12-06",
+  "decision": "doublon",
+  "motif": "Même bâtiment que bezons-zi-ouest-batiment-independant-activite-bureaux-hsp6-1087 (1 086 m², même prix)",
+  "_id": "bezons-zi-ouest-batiment-independant-activite-bureaux-hsp6-1087"
+ },
+ "43466610": {
+  "date": "2026-12-06",
+  "decision": "doublon",
+  "motif": "Même bien que rueil-belle-rive-bureaux-rdc-rdj-jardin-terrasse-15-parkings-699 (Corpimmo, 699 m²)",
+  "_id": "rueil-belle-rive-bureaux-rdc-rdj-jardin-terrasse-15-parkings-699"
+ },
+ "43475135": {
+  "date": "2026-12-06",
+  "decision": "ecartee",
+  "motif": "Noisy-le-Grand : plateau de bureaux au 7e étage",
+  "_id": ""
+ },
+ "pv-1285899338": {
+  "date": "2026-12-06",
+  "decision": "retenue",
+  "motif": "ParuVendu Gargenville 431 m² (Yfimo)",
+  "_id": "gargenville-yfimo-cellule-activite-porte-sectionnelle-5-places-431"
+ },
+ "pv-1296518497": {
+  "date": "2026-12-06",
+  "decision": "retenue",
+  "motif": "ParuVendu Buc 1 130 m² (Yfimo), sale and leaseback",
+  "_id": "buc-yfimo-batiment-independant-bureaux-stockage-parcelle-2200-1130"
+ },
+ "foncia-00889874": {
+  "date": "2026-12-06",
+  "decision": "retenue",
+  "motif": "Foncia Étampes 470 m², vendu loué",
+  "_id": "etampes-foncia-local-commercial-centre-ville-2-niveaux-vendu-loue-470"
+ },
+ "pv-1285899335": {
+  "date": "2026-12-06",
+  "decision": "doublon",
+  "motif": "ParuVendu Les Mureaux 1 000 m² (Yfimo, 875 000 €) = mureaux-activite-1000",
+  "_id": "mureaux-activite-1000"
+ },
+ "pv-1295797936": {
+  "date": "2026-12-06",
+  "decision": "ecartee",
+  "motif": "ParuVendu Ivry 201 m² (SAFTI) : bureaux, niveau non précisé",
+  "_id": ""
+ },
+ "pv-1296518535": {
+  "date": "2026-12-06",
+  "decision": "ecartee",
+  "motif": "ParuVendu Morainvilliers/Orgeval 743 m² : VEFA, prix non publié",
+  "_id": ""
+ },
+ "pv-1296518490": {
+  "date": "2026-12-06",
+  "decision": "ecartee",
+  "motif": "ParuVendu Bougival : crayère (cave de stockage), pas un local recevant du public",
+  "_id": ""
+ },
+ "pv-1291880913": {
+  "date": "2026-12-06",
+  "decision": "ecartee",
+  "motif": "ParuVendu Paris 14e : 140 m² (< 150 m²), murs loués",
+  "_id": ""
+ },
+ "laforet-53058144": {
+  "date": "2026-12-06",
+  "decision": "doublon",
+  "motif": "Laforêt Saint-Maur 530 m² (réf. agence 2243) : republication de saint-maur-pont-de-creteil-murs-salle-sport-louee-530 (53018273, réf. 2174) : même description, prix, surface et bail",
+  "_id": "saint-maur-pont-de-creteil-murs-salle-sport-louee-530"
  }
 }
