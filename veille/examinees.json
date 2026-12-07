@@ -7032,5 +7032,131 @@
   "decision": "doublon",
   "motif": "Laforêt Saint-Maur 530 m² (réf. agence 2243) : republication de saint-maur-pont-de-creteil-murs-salle-sport-louee-530 (53018273, réf. 2174) : même description, prix, surface et bail",
   "_id": "saint-maur-pont-de-creteil-murs-salle-sport-louee-530"
+ },
+ "pv-1294948870": {
+  "date": "2026-12-07",
+  "decision": "retenue",
+  "motif": "ParuVendu Gournay-sur-Marne 320 m² (Agence Descamps) : salle de réception et restaurant, murs et fonds",
+  "_id": "gournay-sur-marne-descamps-bords-de-marne-salle-reception-restaurant-240-personnes-murs-et-fonds-320"
+ },
+ "pv-1296027337": {
+  "date": "2026-12-07",
+  "decision": "retenue",
+  "motif": "ParuVendu Boissy-sous-Saint-Yon 190 m² (iad) : local d’activité, garage automobile",
+  "_id": "boissy-sous-saint-yon-iad-local-activite-parking-260-bordure-n20-190"
+ },
+ "43444811": {
+  "date": "2026-12-07",
+  "decision": "retenue",
+  "motif": "Dammarie-lès-Lys 622 m² (Immprove) : immeuble de bureaux vendu loué",
+  "_id": "dammarie-les-lys-immprove-immeuble-independant-bureaux-loue-etat-18-parkings-622"
+ },
+ "43288503": {
+  "date": "2026-12-07",
+  "decision": "retenue",
+  "motif": "Taverny 970 m² (Arthur Loyd) : bâtiment d’activité indépendant",
+  "_id": "taverny-arthur-loyd-batiment-activite-independant-terrain-2395-hsp-5-6m-970"
+ },
+ "43289004": {
+  "date": "2026-12-07",
+  "decision": "retenue",
+  "motif": "Milly-la-Forêt 582 m² (Arthur Loyd) : bâtiment indépendant, 4 accès de plain-pied",
+  "_id": "milly-la-foret-arthur-loyd-batiment-independant-4-acces-plain-pied-cour-582"
+ },
+ "43284129": {
+  "date": "2026-12-07",
+  "decision": "retenue",
+  "motif": "Champigny 430 m² (GHT Immo, réf. 9400410319) : entrepôt et bureaux",
+  "_id": "champigny-ght-entrepot-bureaux-rdc-cour-7-places-430"
+ },
+ "40637222": {
+  "date": "2026-12-07",
+  "decision": "doublon",
+  "motif": "GHT Immo Taverny 1 090 m², 1 260 000 € : même bâtiment que taverny-verdun-la-plaine-1090 (AVINIM, SeLoger B&C), correspondance vérifiée le 07/12/2026",
+  "_id": "taverny-verdun-la-plaine-1090"
+ },
+ "pv-1298325844": {
+  "date": "2026-12-07",
+  "decision": "doublon",
+  "motif": "ParuVendu Lisses 677 m², 880 000 € (iad) = lisses-mcarre-local-activite-rdc-hsp-6m-10-parkings-675 (675 m², même prix)",
+  "_id": "lisses-mcarre-local-activite-rdc-hsp-6m-10-parkings-675"
+ },
+ "43310196": {
+  "date": "2026-12-07",
+  "decision": "doublon",
+  "motif": "Saint-Aubin 761 m² (Immprove, 1 450 000 €) : même immeuble indépendant R+2 que saint-aubin-saclay-immeuble-independant-bureaux-3-niveaux-759 (Immprove, 1 100 985 €) ; prix différent",
+  "_id": "saint-aubin-saclay-immeuble-independant-bureaux-3-niveaux-759"
+ },
+ "43448756": {
+  "date": "2026-12-07",
+  "decision": "doublon",
+  "motif": "Montrouge 287 m² RDC (Immprove) : doublon possible de montrouge-rdc-jardin-erp5-295 (RDC, jardin de 22 m²), déjà noté pour 43128532",
+  "_id": ""
+ },
+ "43448882": {
+  "date": "2026-12-07",
+  "decision": "doublon",
+  "motif": "Montrouge 295 m² (Immprove) : doublon possible de montrouge-rdc-jardin-erp5-295",
+  "_id": "montrouge-rdc-jardin-erp5-295"
+ },
+ "43310888": {
+  "date": "2026-12-07",
+  "decision": "ecartee",
+  "motif": "Pontault-Combault (DL Real Estate) : prix incohérent (en-tête 320 m² à 608 000 €, texte 650 m² à 1 235 000 €)",
+  "_id": ""
+ },
+ "43450201": {
+  "date": "2026-12-07",
+  "decision": "ecartee",
+  "motif": "Serris (SCAMAC) : programme neuf vente ou location, livraison au 3e trimestre 2028",
+  "_id": ""
+ },
+ "43451044": {
+  "date": "2026-12-07",
+  "decision": "ecartee",
+  "motif": "Paris 13e Place d’Italie (Immprove) : plusieurs surfaces de bureaux en étage, prix par lot (988 000 € pour 1 966 m²)",
+  "_id": ""
+ },
+ "43288539": {
+  "date": "2026-12-07",
+  "decision": "ecartee",
+  "motif": "Flins-sur-Seine (Arthur Loyd) : parc d’activités en construction",
+  "_id": ""
+ },
+ "43289098": {
+  "date": "2026-12-07",
+  "decision": "ecartee",
+  "motif": "Louvres 738 m² (Arthur Loyd) : lot d’un parc d’activités (« chaque lot »), état de livraison non précisé, doublon possible du parc Noyer Malice",
+  "_id": ""
+ },
+ "43310561": {
+  "date": "2026-12-07",
+  "decision": "doublon",
+  "motif": "Bailly-Romainvilliers 851 m² (Evolis, 2 bâtiments 463 + 388 m²) : doublon possible de bailly-romainvilliers-cellule-activite-hsp7-salle-reunion-450 (Evolis)",
+  "_id": ""
+ },
+ "pv-1294113929": {
+  "date": "2026-12-07",
+  "decision": "ecartee",
+  "motif": "ParuVendu Brie-Comte-Robert 463 m² (Tech Park) : VEFA, livraison prévisionnelle 2028 (lots 228 et 459 m² du même programme)",
+  "_id": ""
+ },
+ "pv-1292258548": {
+  "date": "2026-12-07",
+  "decision": "ecartee",
+  "motif": "ParuVendu Aulnay-sous-Bois 152 m² : fonds de commerce de restaurant seul",
+  "_id": ""
+ },
+ "pv-1296025711": {
+  "date": "2026-12-07",
+  "decision": "ecartee",
+  "motif": "ParuVendu Paris 11e 300 m² : deux plateaux de bureaux (100 + 200 m²) loués, niveau non précisé",
+  "_id": ""
+ },
+ "pv-1296236939": {
+  "date": "2026-12-07",
+  "decision": "ecartee",
+  "motif": "ParuVendu Viarmes : murs loués, surface non publiée",
+  "_id": ""
  }
 }
