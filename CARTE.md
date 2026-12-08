@@ -1,6 +1,8 @@
 # Carte interactive (Leaflet + OpenStreetMap)
 
-Bouton **Liste / Carte** au-dessus des annonces. La carte est chargée à la première ouverture (la liste reste l'affichage par défaut).
+Sur ordinateur (≥ 1024 px), la liste et la carte sont affichées côte à côte ; la carte est chargée à l'ouverture de la page.
+Sur téléphone et tablette, un bouton flottant **Liste / Carte** bascule entre les deux vues en conservant les filtres et la position dans la liste ; la carte est chargée à sa première ouverture.
+Synchronisation : « Localiser » sur une fiche ouvre le repère sur la carte ; un clic sur un repère sélectionne la fiche, et « Voir la fiche » dans la bulle y revient.
 
 - **Bibliothèques** : Leaflet 1.9.4 et Leaflet.markercluster 1.5.3, copiées dans `vendor/` (aucun CDN, licences incluses).
 - **Fond de carte** : tuiles OpenStreetMap (gratuites, sans clé ; attribution affichée). Aucune API payante.

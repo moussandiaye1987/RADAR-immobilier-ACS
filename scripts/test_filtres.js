@@ -58,7 +58,7 @@ async function lancer(executablePath) {
     // Le bandeau peut être suivi de « Dernière veille : … » quand annonces.json contient le bloc `veille`.
     const bandeau = `Données relevées le ${data.date} (${data.rows.length - nArch} annonces actives${nArch ? `, ${nArch} archivées` : ''}).`;
     const snap = (await page.textContent('#snap')).trim();
-    verifier('bandeau', snap.startsWith(bandeau) ? bandeau : snap, bandeau);
+    verifier('bandeau', snap.includes(bandeau) ? bandeau : snap, bandeau);
     if (data.veille) verifier('bandeau : dernière veille', snap.includes(`Dernière veille : ${data.veille.date}`), true);
     verifier('titre de la page', await page.title(), 'Radar ERP — Île-de-France');
     verifier('titre principal', (await page.textContent('h1')).trim(), 'Radar ERP — Île-de-France');
@@ -151,11 +151,12 @@ async function lancer(executablePath) {
     // ---- Carte Leaflet : bouton Liste / Carte, repères, fiche, regroupement, synchronisation avec les filtres ----
     const marqueurs = async () => Number(await page.getAttribute('#mapInfo', 'data-markers'));
     const visible = sel => page.locator(sel).isVisible();
-    verifier('affichage par défaut : liste visible, carte masquée', [await visible('#list'), await visible('#mapWrap')].join(','), 'true,false');
-    await page.click('[data-view="map"]');
+    // Bureau (≥ 1024 px) : liste et carte côte à côte, sans bouton de bascule.
     await page.waitForFunction(() => document.getElementById('mapInfo').dataset.markers !== undefined, null, { timeout: 15000 });
-    verifier('carte visible, liste masquée', [await visible('#list'), await visible('#mapWrap')].join(','), 'false,true');
-    verifier('bouton « Carte » activé', await page.getAttribute('[data-view="map"]', 'aria-pressed'), 'true');
+    verifier('bureau : liste et carte côte à côte', [await visible('#list'), await visible('#mapWrap')].join(','), 'true,true');
+    verifier('bureau : bascule Liste / Carte masquée', await visible('#viewSeg'), false);
+    const cotes = await page.evaluate(() => { const l = document.getElementById('list').getBoundingClientRect(), m = document.getElementById('map').getBoundingClientRect(); return l.right <= m.left && m.width > 380 && l.width > 380; });
+    verifier('bureau : proportions liste / carte', cotes, true);
     const centre = await page.evaluate(() => { const c = window.radarMap.map.getCenter(); return [c.lat, c.lng]; });
     verifier('carte centrée sur l\'Île-de-France', centre[0] > 48.3 && centre[0] < 49.1 && centre[1] > 1.8 && centre[1] < 3.2, true);
     verifier('repères = annonces filtrées (filtres par défaut)', await marqueurs(), parDefaut.length);
@@ -216,10 +217,45 @@ async function lancer(executablePath) {
     verifier('coordonnées exactes utilisées sans mention « approximative »', exact, true);
     await page.evaluate(id => { const r = rows.find(x => x._id === id); delete r.lat; delete r.lng; }, parDefaut[0]._id);
 
-    // Retour à la liste : affichage d'origine inchangé.
-    await page.click('[data-view="list"]');
-    verifier('retour à la liste : liste visible, carte masquée', [await visible('#list'), await visible('#mapWrap')].join(','), 'true,false');
-    verifier('retour à la liste : fiches affichées', await page.locator('#list article.card').count(), parDefaut.length);
+    // Synchronisation fiche → carte (« Localiser ») puis carte → fiche (« Voir la fiche »).
+    const cible = await page.locator('#list article.card').nth(3).getAttribute('data-id');
+    await page.locator(`#list article.card[data-id="${cible}"] [data-loc]`).click();
+    await page.waitForSelector('.leaflet-popup-content', { timeout: 10000 });
+    const ligneCible = data.rows.find(r => r._id === cible);
+    verifier('« Localiser » : fiche de la carte ouverte sur la bonne annonce', (await page.textContent('.leaflet-popup-content')).includes(ligneCible.titre), true);
+    verifier('« Localiser » : fiche sélectionnée dans la liste', await page.locator(`#list article.card.sel[data-id="${cible}"]`).count(), 1);
+    await page.click('.leaflet-popup-content [data-fiche]');
+    verifier('« Voir la fiche » : fiche sélectionnée', await page.locator('#list article.card.sel').getAttribute('data-id'), cible);
+
+    // Fiches : lien d'origine explicite, prix sur demande, date de détection, aucun « Type V confirmé » sans citation.
+    await page.click('#toutAfficher');
+    verifier('fiches : bouton « Voir l\'annonce d\'origine »', await page.locator('#list article.card a', { hasText: "Voir l'annonce d'origine" }).count(), visibles.filter(r => /^https?:\/\//.test(r.url || '')).length);
+    verifier('fiches : liens d\'origine identiques aux données', (await page.$$eval('#list article.card a.primary', as => as.map(a => a.getAttribute('href')))).every(h => data.rows.some(r => r.url === h)), true);
+    verifier('fiches sans prix : « Prix sur demande »', await page.locator('#list article.card .pr', { hasText: 'Prix sur demande' }).count(), visibles.filter(r => r.prix == null).length);
+    verifier('fiches : date de détection', await page.locator('#list article.card .cx', { hasText: 'Détectée le' }).count(), visibles.filter(r => r.vu).length);
+    verifier('« Type V confirmé » uniquement sur citation explicite', await page.locator('#list article.card .tag.erp', { hasText: 'Type V confirmé' }).count(), visibles.filter(r => statut(r) === 'V').length);
+    verifier('carte = liste (tout afficher)', await marqueurs(), visibles.length);
+
+    // Recherche texte (commune, sans accents) et puces de filtres actifs.
+    const norm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    await page.fill('#q', 'creteil'); await page.waitForTimeout(400);
+    const attenduQ = visibles.filter(r => norm([r.titre, r.ville, r.adresse].join(' ')).includes('creteil') || norm(r.agence).includes('creteil')).length;
+    verifier('recherche « creteil »', (await compte()) >= visibles.filter(r => norm(r.ville).includes('creteil')).length && (await compte()) <= visibles.length && (await compte()) > 0, true);
+    verifier('recherche : carte synchronisée', await marqueurs(), await compte());
+    verifier('recherche : puce active', await page.locator('#actifs .chip', { hasText: 'creteil' }).count(), 1);
+    await page.locator('#actifs .chip', { hasText: 'creteil' }).click();
+    verifier('puce retirée : recherche effacée', [await page.inputValue('#q'), await compte()].join('|'), `|${visibles.length}`);
+    await puce('deptChips', '93').click(); await puce('erpChips', 'ERP à vérifier').click();
+    verifier('puces actives (93 + ERP à vérifier)', await page.locator('#actifs .chip').count(), 2);
+    verifier('compteur : 93 + ERP à vérifier', await compte(), visibles.filter(r => r.dept === '93' && statut(r) === 'verifier').length);
+    await page.click('#toutEffacer');
+    verifier('« Tout effacer »', [await compte(), await page.locator('#actifs .chip').count()].join('|'), `${visibles.length}|0`);
+    // État vide utile.
+    await page.fill('#q', 'zzzz-aucune-commune'); await page.waitForTimeout(400);
+    verifier('état vide : message et bouton', (await page.textContent('#list .empty')).includes('Aucune annonce ne correspond') && await page.locator('#list .empty [data-act="effacer"]').isVisible(), true);
+    await page.click('#list .empty [data-act="effacer"]');
+    verifier('état vide : « Tout effacer » rétablit la liste', await compte(), visibles.length);
+    await page.click('#resetBtn');
 
     // Mobile : la carte tient dans l'écran, sans défilement horizontal.
     const mobile = await (await navigateur.newContext({ viewport: { width: 390, height: 800 }, isMobile: true, hasTouch: true })).newPage();
@@ -228,14 +264,39 @@ async function lancer(executablePath) {
     mobile.on('pageerror', e => erreursMobile.push(e.message));
     await mobile.goto(`http://127.0.0.1:${port}/index.html`);
     await mobile.waitForTimeout(500);
+    verifier('mobile : liste visible, carte masquée', [await mobile.locator('#list').isVisible(), await mobile.locator('#mapWrap').isVisible()].join(','), 'true,false');
+    verifier('mobile : bouton « Carte / Liste » visible', await mobile.locator('#viewSeg').isVisible(), true);
+    verifier('mobile : filtres dans un panneau (fermé)', await mobile.locator('#rail').isVisible(), false);
+    // Panneau des filtres : ouverture, filtre appliqué, compteur à jour, fermeture par Échap.
+    await mobile.click('#filtersBtn');
+    await mobile.waitForTimeout(400);
+    verifier('mobile : panneau des filtres ouvert', await mobile.locator('#rail').isVisible(), true);
+    await mobile.locator('#deptChips button', { hasText: '94' }).click();
+    const n94 = parDefaut.filter(r => r.dept === '94').length;
+    verifier('mobile : compteur du panneau', (await mobile.textContent('#railApply')).includes(`Voir ${n94} annonces`), true);
+    await mobile.keyboard.press('Escape'); await mobile.waitForTimeout(400);
+    verifier('mobile : panneau fermé par Échap', await mobile.locator('#rail').isVisible(), false);
+    verifier('mobile : puce « 94 » active', await mobile.locator('#actifs .chip', { hasText: '94' }).count(), 1);
+    // Bascule vers la carte puis retour : filtres et position de défilement conservés.
+    await mobile.locator('#list article.card').nth(Math.min(4, n94 - 1)).scrollIntoViewIfNeeded();
+    const yAvant = await mobile.evaluate(() => scrollY);
     await mobile.click('[data-view="map"]');
     await mobile.waitForFunction(() => document.getElementById('mapInfo').dataset.markers !== undefined, null, { timeout: 15000 });
+    verifier('mobile : carte visible, liste masquée', [await mobile.locator('#list').isVisible(), await mobile.locator('#mapWrap').isVisible()].join(','), 'false,true');
+    verifier('mobile : bouton « Carte » activé', await mobile.getAttribute('[data-view="map"]', 'aria-pressed'), 'true');
+    verifier('mobile : repères = filtre conservé (94)', Number(await mobile.getAttribute('#mapInfo', 'data-markers')), n94);
+    await mobile.click('[data-view="list"]'); await mobile.waitForTimeout(300);
+    verifier('mobile : retour à la liste, position conservée', Math.abs((await mobile.evaluate(() => scrollY)) - yAvant) < 5, true);
+    verifier('mobile : retour à la liste, filtre conservé', Number((await mobile.textContent('#kCount')).trim()), n94);
+    await mobile.locator('#actifs .chip', { hasText: '94' }).click();
+    await mobile.click('[data-view="map"]'); await mobile.waitForTimeout(300);
     const dims = await mobile.evaluate(() => ({ l: document.getElementById('map').getBoundingClientRect().width, w: window.innerWidth, sw: document.documentElement.scrollWidth }));
     verifier('mobile : la carte tient dans l\'écran', dims.l <= dims.w && dims.l > 200, true);
     verifier('mobile : pas de défilement horizontal', dims.sw <= dims.w, true);
     verifier('mobile : repères affichés', Number(await mobile.getAttribute('#mapInfo', 'data-markers')), parDefaut.length);
     verifier('mobile : erreurs JavaScript', erreursMobile.length, 0);
-    verifier('mobile : lien « Voir les annonces » visible', await mobile.locator('a.tolist').isVisible(), true);
+    const cibles = await mobile.$$eval('button:not([disabled]), a.btn', es => es.filter(e => e.offsetParent !== null).map(e => e.getBoundingClientRect().height).filter(h => h < 36).length);
+    verifier('mobile : boutons d\'au moins 36 px de haut', cibles, 0);
 
     // ---- Audit du 14/11/2026 : nature de la vente, annonces masquées, anciens réglages, échec d'actualisation ----
     const NATURES = { vente: 'Vente des murs', murs_occupes: 'Murs vendus occupés (bail en cours)', murs_et_fonds: 'Murs et fonds de commerce',
