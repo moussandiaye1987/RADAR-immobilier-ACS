@@ -159,6 +159,21 @@
       "annonce du radar sur SeLoger Bureaux & Commerces non vérifiable (403)"
      ],
      "conclusion": "concordances propres au bien relevées (référence de mandat jumelle OL/OV et description des dessertes identique) : même bien très probable. Statut laissé « probable » car la fiche accessible est l'offre de location, sans prix de vente ni logement, et ce cas sert de référence aux tests du dépôt ; passage en « verifiee » proposé au propriétaire"
+    },
+    "examen_2026-12-08": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--41900855",
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--40845249",
+      "https://www.bureauxlocaux.com/annonce/location-local-dactivites-villeneuve-le-roi-94290--39409530"
+     ],
+     "constat": "les deux fiches de vente redirigent toujours (301) vers la recherche « villeneuve-le-roi-94290/vente-entrepots » ; la fiche de location 39409530 (BNP Paribas Real Estate) répond toujours (200) ; parmi les 39 nouveaux numéros BureauxLocaux du jour, aucune offre à Villeneuve-le-Roi (candidates connues : GHT Immo 37611502, 360 m² ; DL Real Estate 42128959, 600 m²) ; annonce du radar sur SeLoger Bureaux & Commerces toujours non vérifiable",
+     "concordances": [
+      "inchangées depuis le 06/12 : même agence, références de mandat jumelles OLACT2638245 / OVACT2638246V, mêmes distances de desserte, même surface d'activité (1 196 m²) et hauteur (≈ 5 m)"
+     ],
+     "ecarts": [
+      "aucune fiche de vente accessible : prix de 1 215 000 € et logement de 271 m² non vérifiables"
+     ],
+     "conclusion": "statut laissé « probable » ; passage en « verifiee » toujours proposé au propriétaire"
     }
    }
   },

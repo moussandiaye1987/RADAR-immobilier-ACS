@@ -7158,5 +7158,323 @@
   "decision": "ecartee",
   "motif": "ParuVendu Viarmes : murs loués, surface non publiée",
   "_id": ""
+ },
+ "43489002": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "ozoir-la-ferriere-ght-batiment-industriel-entrepot-rdc-hsp-6m-terrain-800-1303"
+ },
+ "43488999": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "joinville-le-pont-ght-local-commercial-rdc-vitrine-25m-220"
+ },
+ "43489447": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "levallois-perret-trebois-bureaux-rdc-terrasse-jardin-104-parking-191"
+ },
+ "43489450": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "neuilly-sur-seine-chateau-batiment-independant-rdc-r1-erp5-possible-loue-483"
+ },
+ "43489488": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "osny-petit-albi-ensemble-bureaux-village-rdc-activite-23-places-1467"
+ },
+ "43489670": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "boulogne-billancourt-evolis-hotel-particulier-bureaux-5-niveaux-cour-222"
+ },
+ "43489675": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "asnieres-sur-seine-immprove-boutique-batiment-sur-cour-hsp-9m-cour-privative-490"
+ },
+ "43489719": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "courbevoie-immprove-local-activite-rdc-centre-ville-acces-livraison-157"
+ },
+ "43489743": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "clichy-immprove-local-activite-verriere-rdc-mezzanine-175"
+ },
+ "43489745": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "colombes-aubenne-bureaux-rdc-locaux-erp-tram-t2-180"
+ },
+ "43489753": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "saint-denis-bles-bureaux-independants-r2-loft-verriere-857"
+ },
+ "43489768": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "lieusaint-evolis-local-activite-neuf-hsp-6m-plain-pied-rer-d-290"
+ },
+ "43489898": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "saint-pierre-du-perray-immprove-batiment-independant-hsp-7m-terrain-1927-575"
+ },
+ "43489919": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "chennevieres-sur-marne-gay-lussac-batiment-independant-terrain-1633-1800"
+ },
+ "43489921": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "Montreuil 480 m² 1 300 000 € (Immprove) = montreuil-croix-de-chavaux-480 (Creno) : même commune, surface et prix, même description ERP 5",
+  "_id": "montreuil-croix-de-chavaux-480"
+ },
+ "43489483": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "Bezons 1 087 m² 2 391 532 € (Immprove) = bezons-zi-ouest-batiment-independant-activite-bureaux-hsp6-1087 (EOL, 2 391 400 €)",
+  "_id": "bezons-zi-ouest-batiment-independant-activite-bureaux-hsp6-1087"
+ },
+ "43490177": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "Chanteloup-en-Brie 1 045 m² 2 246 750 € (EOL) = chanteloup-en-brie-1027 (SCAMAC, 1 027 m², 2 208 050 €) : surface et prix à +1,8 %",
+  "_id": "chanteloup-en-brie-1027"
+ },
+ "43489793": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "Levallois-Perret 308 m² 2 100 000 € (Immprove) = levallois-perret-rdc-307 (Nexim)",
+  "_id": "levallois-perret-rdc-307"
+ },
+ "43488044": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "Paris 18e 585 m² 4 507 965 € (Nexim) : même adresse (122 rue Marcadet) que paris18-marcadet-ancienne-ecole-erp5-585 (Groupe Babylone, 4 680 000 €)",
+  "_id": "paris18-marcadet-ancienne-ecole-erp5-585"
+ },
+ "43486803": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "Dourdan 3 300 m² 2 100 000 € (GHT) : doublon possible de dourdan-poussepin-3326 (Arthur Loyd, 1 950 000 €) — prix +7,7 %",
+  "_id": "dourdan-poussepin-3326"
+ },
+ "43480081": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "Argenteuil 960 m² bd Héloïse 1 500 000 € (MyLocaux) : doublon possible de argenteuil-notre-dame-960 (Invest Conseil, 1 728 000 €), même surface, bords de Seine",
+  "_id": "argenteuil-notre-dame-960"
+ },
+ "43489726": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "Noisy-le-Grand 221 m² 330 000 € (Evolis) : doublon possible de noisy-le-grand-fujy-220 (Immprove, 396 378 €) ; bureaux en étage probable (ascenseur)",
+  "_id": "noisy-le-grand-fujy-220"
+ },
+ "43489439": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Puteaux La Défense 4 375 m² à 704 000 € : surfaces « à la location » dans une tour, prix incohérent",
+  "_id": ""
+ },
+ "43489438": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Gennevilliers 1 861 m² à 310 000 € : prix incohérent (lots), bureaux en immeuble",
+  "_id": ""
+ },
+ "43489780": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Courbevoie 1 851 m² à 953 400 € : lots « selon les lots », vente et location, prix incohérent",
+  "_id": ""
+ },
+ "43489899": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Créteil 1 780 m² : trois plateaux de bureaux d’environ 560 m² dans un immeuble, niveau non précisé",
+  "_id": ""
+ },
+ "43489710": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Saint-Cloud 512 m² : bureaux en étage élevé",
+  "_id": ""
+ },
+ "43489740": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Clichy 235 m² : plateau au R+1 sans ascenseur ni accès PMR, location ou vente",
+  "_id": ""
+ },
+ "43489733": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Clichy 531 m² : plateau de bureaux au 1er étage",
+  "_id": ""
+ },
+ "43489913": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Champigny-sur-Marne 490 m² : bureaux au 1er étage (tableau de la fiche)",
+  "_id": ""
+ },
+ "43489571": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Palaiseau 496 m² : lot de bureaux en immeuble (ascenseur), niveau non précisé",
+  "_id": ""
+ },
+ "43484363": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Saint-Maur-des-Fossés 404 m² (Deloustal) : bureaux en immeuble, niveau non précisé",
+  "_id": ""
+ },
+ "43489448": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Levallois-Perret 161 m² : bureaux en étage avec balcons",
+  "_id": ""
+ },
+ "43489711": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Malakoff 417 m² (2 400 000 €) : immeuble mixte avec 128 m² d’habitation",
+  "_id": ""
+ },
+ "43489392": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Enghien-les-Bains : immeuble de rapport (11 logements, 2 commerces)",
+  "_id": ""
+ },
+ "43489827": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Paris 8e Madeleine 225 m² : plateau de bureaux en immeuble, vente ou location",
+  "_id": ""
+ },
+ "43483857": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Paris 9e 254 m² (Spliit) : même bien que 43380271 écartée (1er étage dont habitation)",
+  "_id": ""
+ },
+ "43488242": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Paris 17e Batignolles 590 m² (Arthur Loyd) : vente par lots (32 à 202 m²), ensemble ≈ 8 M€ (> 6 M€), prix « à partir de 440 396 € » pour un lot de 32 m² au 2e",
+  "_id": ""
+ },
+ "43489891": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "Montreuil 492 m² ERP 5e catégorie (Immprove) : prix « à partir de 790 000 € » par lot, total non publié — à revoir",
+  "_id": ""
+ },
+ "pv-1298385171": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "porcheville-yfimo-batiment-independant-foncier-8990-a13-1700"
+ },
+ "pv-1294157818": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "sarcelles-8-mai-1945-ensemble-commercial-vitrine-2-niveaux-garage-409"
+ },
+ "pv-1298375391": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "montreuil-blg-local-commercial-neuf-brut-rdc-mezzanine-livraison-2027-189"
+ },
+ "pv-1298389918": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "ParuVendu Joinville-le-Pont 220 m² (GHT réf. 940051874) = BL 43488999 ajoutée le même jour",
+  "_id": "joinville-le-pont-ght-local-commercial-rdc-vitrine-25m-220"
+ },
+ "pv-1296060805": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "ParuVendu Montrouge 161 m² (iad) : VEFA, livraison au 2e trimestre 2029",
+  "_id": ""
+ },
+ "pv-1291118569": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "ParuVendu Livry-Gargan 163 m² : fonds de commerce de restaurant seul",
+  "_id": ""
+ },
+ "pv-1298376221": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "ParuVendu Puteaux 44 m² : murs loués, < 150 m²",
+  "_id": ""
+ },
+ "pv-1298389262": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "ParuVendu Paris 15e (notaires) : petite boutique, surface non publiée, 239 400 €",
+  "_id": ""
+ },
+ "pv-1297896906": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "ParuVendu 170 m² : droit au bail seul",
+  "_id": ""
+ },
+ "pv-1287056752": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "ParuVendu 240 m² : droit au bail seul (bureaux meublés)",
+  "_id": ""
+ },
+ "foncia-00791849": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "le-plessis-trevise-foncia-murs-local-restauration-loue-700"
+ },
+ "eol-83165": {
+  "date": "2026-12-08",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "valenton-eol-batiment-activite-entrepot-bureaux-hsp-6m-30-places-loue-1050"
+ },
+ "eol-11837": {
+  "date": "2026-12-08",
+  "decision": "ecartee",
+  "motif": "EOL Meaux 6 831 m² (4 100 000 € HT) : bâtiment industriel multi-locataires (10 locataires), investissement",
+  "_id": ""
+ },
+ "eol-139967": {
+  "date": "2026-12-08",
+  "decision": "doublon",
+  "motif": "EOL Neuilly-Plaisance 930 m² (455 + 475 m², 1 900 000 €, vente ou location) : doublon possible de neuilly-plaisance-evolis-965 (Evolis, 465 + 500 m², 2 000 000 €, zone d’activités)",
+  "_id": "neuilly-plaisance-evolis-965"
  }
 }
