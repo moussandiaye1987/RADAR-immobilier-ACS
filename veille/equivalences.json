@@ -319,6 +319,19 @@
      ],
      "ecarts": [],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-12-09": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774"
+     ],
+     "constat": "la fiche 41482774 répond toujours 301 vers la page de recherche « mareuil-les-meaux-77100/vente-commerces » (annonce retirée) ; l'annonce SeLoger Bureaux & Commerces du radar répond 403 (CAPTCHA, non contourné) ; parmi les 3 686 candidates BureauxLocaux du jour, aucune offre de l'agence Investisseur Immo ni de deux cellules à Mareuil-lès-Meaux",
+     "concordances": [
+      "inchangées : même agence, même prix 2 000 000 €, même surface en titre 1 847 m² (extraits antérieurs)"
+     ],
+     "ecarts": [
+      "surface 1 480 m² dans le texte de l'agence (inchangé)"
+     ],
+     "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
     }
    }
   },
