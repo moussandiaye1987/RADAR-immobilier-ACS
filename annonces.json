@@ -1,5 +1,5 @@
 {
- "date": "09/12/2026",
+ "date": "10/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -24530,7 +24530,7 @@
     "L",
     "W"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "2212086-0V",
@@ -24578,7 +24578,7 @@
     "U",
     "W"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "896536",
@@ -24607,7 +24607,7 @@
    "typesPotentiels": [
     "M"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "9400411883",
@@ -24638,7 +24638,7 @@
     "M",
     "X"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "",
@@ -24669,7 +24669,7 @@
     "W",
     "X"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "",
@@ -24699,7 +24699,7 @@
     "L",
     "W"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "896516",
@@ -24729,7 +24729,7 @@
     "L",
     "X"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "9400411882",
@@ -24760,7 +24760,7 @@
     "W",
     "X"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "",
@@ -24790,7 +24790,7 @@
     "L",
     "X"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "2185651-0V",
@@ -24829,7 +24829,7 @@
     "W",
     "X"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "",
@@ -24859,7 +24859,7 @@
     "L",
     "W"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796191538973,
    "vu": "2026-12-02",
    "ref": "2220023-0V",
@@ -28241,12 +28241,217 @@
     "X"
    ],
    "nature": "vente"
+  },
+  {
+   "_id": "paris03-mapropale-ancien-centre-medical-erp-u-5e-cat-place-des-vosges-220",
+   "titre": "Ancien centre médical ERP type U (5e cat., 99 pers.) de 220 m² en rez-de-chaussée, 4 accès, près de la place des Vosges (Paris 3e)",
+   "ville": "Paris 3e",
+   "adresse": "62 rue des Tournelles, 75003 Paris",
+   "dept": "75",
+   "agence": "Mapropale",
+   "ref": "",
+   "url": "https://www.bureauxlocaux.com/annonce/vente-bureau-paris-75003--43508788",
+   "prix": 2300000,
+   "surface": 220,
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "8",
+     "station": "Chemin Vert",
+     "distance": 200,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "5",
+     "station": "Bréguet-Sabin",
+     "distance": 400,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "8",
+     "station": "Saint-Sébastien - Froissart",
+     "distance": 500,
+     "confirme": true
+    }
+   ],
+   "erpDetail": "« Dernière exploitation en ERP - Établissement Recevant du Public dans le cadre d'une activité de santé (ERP de type U - 5ème catégorie /99 pers maxi) » ; « Bonnes présomptions de classement ERP » ; 4 WC dont PMR ; HSP de 2,95 m à 4,15 m ; deux lots de copropriété (lot 1 + lot 46 annexe de plain-pied sur cour) ; disponibilité 01/01/2027",
+   "erpSource": "« Dernière exploitation en ERP - Établissement Recevant du Public dans le cadre d'une activité de santé (ERP de type U - 5ème catégorie /99 pers maxi) » — https://www.bureauxlocaux.com/annonce/vente-bureau-paris-75003--43508788",
+   "analyseV": "Ancien centre de santé exploité en ERP de type U, 5e catégorie (99 personnes au plus), en rez-de-chaussée d'une copropriété de 1880 : salles de consultation, espaces de réunion, salle de restauration, 4 WC dont un PMR, 4 accès indépendants. Une reprise en soins (U), bureaux recevant du public (W) ou formation (R) est la plus directe ; tout autre usage demande une nouvelle autorisation et l'accord de la copropriété.",
+   "notes": "2 300 000 € pour 220 m² (≈ 10 455 €/m²), Marais, métro Chemin Vert à 200 m. Le même bien a été publié par Immprove (BL 40940020, « centre médical ERP PMR ») et Leaseo (BL 41156347), écartés le 09/10/2026 sous l'ancien périmètre « type V seul ». Disponible au 01/01/2027 : occupation actuelle à confirmer. Ouverte et vérifiée le 10/12/2026 (BureauxLocaux).",
+   "profil": "transformable",
+   "categorie": 5,
+   "occupe": false,
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796882656265,
+   "vu": "2026-12-10",
+   "typesDeclares": [
+    "U"
+   ],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "R",
+    "W"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "gazeran-scamac-batiment-independant-activites-za-bel-air-parcelle-1508-548",
+   "titre": "Bâtiment indépendant d'activités de 548 m² (300 m² au sol + 248 m² de bureaux) sur parcelle de 1 508 m², ZA de Bel Air la Forêt (Gazeran)",
+   "ville": "Gazeran",
+   "adresse": "8 rue Clément Ader, 78125 Gazeran",
+   "dept": "78",
+   "agence": "SCAMAC-IMMO",
+   "ref": "L_2001_78_001_11_V",
+   "url": "https://www.bureauxlocaux.com/annonce/local-dactivites-de-548m2--43504149",
+   "prix": 735000,
+   "surface": 548,
+   "parking": "non_precise",
+   "transports": [],
+   "erpDetail": "Aucun classement ERP cité ; « Bâtiment indépendant d'environ 548m² sur une parcelle de 1508m² environ » ; niveau 0 entrepôt 300 m², niveau 1 bureaux 248 m² ; porte sectionnelle, accès plain-pied, aire de manœuvre",
+   "erpSource": "",
+   "analyseV": "Petit bâtiment indépendant d'activités avec 300 m² de plain-pied : salle (L) ou sport couvert (X) envisageables après changement de destination ; bureaux à l'étage (W). Hauteur et stationnement non précisés.",
+   "notes": "735 000 € (≈ 1 341 €/m²), plus 5 % HT d'honoraires. Zone d'activités à 3 km de Rambouillet, aucun transport cité. Annonce de la vague SCAMAC-IMMO (référence ancienne, 2020) : disponibilité à confirmer. Ouverte et vérifiée le 10/12/2026 (BureauxLocaux).",
+   "profil": "transformable",
+   "occupe": false,
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796882656265,
+   "vu": "2026-12-10",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "noisy-le-sec-ght-cellule-activite-pleine-propriete-proche-rer-270",
+   "titre": "Cellule d'activité de 270 m² en pleine propriété (250 m² d'atelier + 20 m² de bureaux), belle hauteur, près du RER (Noisy-le-Sec)",
+   "ville": "Noisy-le-Sec",
+   "adresse": "Zone industrielle, 93130 Noisy-le-Sec (adresse non communiquée)",
+   "dept": "93",
+   "agence": "GHT Immo",
+   "ref": "9400411934",
+   "url": "https://www.bureauxlocaux.com/annonce/269-m2-entrepot-bureaux-a-vendre-a-noisy-le-sec--43521661",
+   "prix": 590000,
+   "surface": 270,
+   "parking": "non_precise",
+   "transports": [],
+   "erpDetail": "Aucun classement ERP cité ; « une cellule de 269 m² avec une très belle hauteur sous plafond. 20 m² de bureaux et 250 m² d'atelier. Accès semis remorque » ; RDC stockage 250 m², R+1 bureau 20 m² ; disponibilité immédiate",
+   "erpSource": "",
+   "analyseV": "Cellule d'atelier de 250 m² de plain-pied avec grande hauteur en zone industrielle, en pleine propriété : volume adaptable en salle (L) ou sport couvert (X) après changement de destination. Hauteur exacte, stationnement et règlement de zone non précisés.",
+   "notes": "590 000 € (≈ 2 185 €/m²), disponible immédiatement, « à proximité immédiate du RER » (gare non nommée). Distincte de noisy-le-sec-evolis-310 (310 m², 864 000 €). Ouverte et vérifiée le 10/12/2026 (BureauxLocaux).",
+   "profil": "transformable",
+   "occupe": false,
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796882656265,
+   "vu": "2026-12-10",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "eaubonne-ibi-ensemble-2-batiments-bureaux-independants-loues-22-places-873",
+   "titre": "Ensemble de deux bâtiments de bureaux indépendants (444 + 429 m²) sur parcelle de 1 566 m², loué à 95 %, 22 places (Eaubonne)",
+   "ville": "Eaubonne",
+   "adresse": "8 rue Louis Armand, 95600 Eaubonne",
+   "dept": "95",
+   "agence": "IBI Immobilier d'Entreprise",
+   "ref": "",
+   "url": "https://www.bureauxlocaux.com/annonce/a-vendre-bureaux-873-m2-eaubonne--43515699",
+   "prix": 1099000,
+   "surface": 873,
+   "parking": "sur_place",
+   "transports": [
+    {
+     "mode": "Transilien",
+     "ligne": "H",
+     "station": "Ermont - Eaubonne",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Transilien",
+     "ligne": "J",
+     "station": "Ermont - Eaubonne",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "RER",
+     "ligne": "C",
+     "station": "Ermont - Eaubonne",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "erpDetail": "Aucun classement ERP cité ; « ensemble immobilier indépendant à usage de bureaux » de deux bâtiments (A 444 m², B 429 m²) sur RDC et R+1 ; « Actuellement loué à 95 % » ; 22 places extérieures ; fiche cochée « Lot en copropriété »",
+   "erpSource": "",
+   "analyseV": "Bureaux indépendants (W) vendus loués, en investissement : aucun local libre aujourd'hui pour recevoir du public. Un usage d'accueil du public ne serait possible qu'à la libération des lots.",
+   "notes": "Prix du portefeuille : 1 099 000 € hors droits (≈ 1 259 €/m²) + 5 % HT d'honoraires ; chaque bâtiment est aussi vendable seul (A 558 941 €, B 540 058 €). Vendu occupé (loué à 95 %). La mention « lot en copropriété » contredit « ensemble indépendant » : à vérifier. Ouverte et vérifiée le 10/12/2026 (BureauxLocaux).",
+   "profil": "transformable",
+   "occupe": true,
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796882656265,
+   "vu": "2026-12-10",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "W"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "alfortville-progress-immo-local-activites-accueil-stockage-mezzanine-grande-hsp-197",
+   "titre": "Local d'activités de 197 m² avec accueil, bureau, stockage, mezzanine et grande hauteur sous plafond (Alfortville)",
+   "ville": "Alfortville",
+   "adresse": "94140 Alfortville (adresse non communiquée)",
+   "dept": "94",
+   "agence": "Progress Immo (FNAIM)",
+   "ref": "113213",
+   "url": "https://www.fnaim.fr/annonce-immobiliere/53281105/17-acheter-localcommercial-alfortville-94140.htm",
+   "prix": 425000,
+   "surface": 197,
+   "parking": "non_precise",
+   "transports": [],
+   "erpDetail": "Aucun classement ERP cité ; « local d'activités, d'une surface de 197m², composé d'un espace accueil, un wc indépendant, une douche, une cuisine, un grand bureau. Emplacement pour déchargement et chargement véhicule, grand espace de stockage et espace mezzanine » ; « Grande hauteur sous plafond » ; copropriété de 12 lots ; niveau non précisé",
+   "erpSource": "",
+   "analyseV": "Petit local d'activités avec espace d'accueil et grande hauteur : petite salle (L), activité sportive (X) ou bureaux (W) possibles après vérification du niveau, de la destination et du règlement de copropriété.",
+   "notes": "425 000 € honoraires charge vendeur (≈ 2 157 €/m²) ; charges de copropriété 1 560 €/an (12 lots). Niveau non précisé (l'emplacement de chargement suggère un accès de plain-pied, à confirmer). Ouverte et vérifiée le 10/12/2026 (FNAIM).",
+   "profil": "transformable",
+   "occupe": false,
+   "erp": "verifier",
+   "statut": "en_vente",
+   "nouveau": true,
+   "ajoute": 1796882656265,
+   "vu": "2026-12-10",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nature": "vente"
   }
  ],
  "veille": {
-  "date": "09/12/2026",
+  "date": "10/12/2026",
   "statut": "ok",
-  "ajouts": 26,
-  "message": "Veille du 09/12/2026 : 26 nouvelles annonces vérifiées (BureauxLocaux ×25, ParuVendu ×1), 786 → 812 annonces : surtout des bâtiments d'activité et de bureaux indépendants des Yvelines (Trappes ×4, Les Alluets-le-Roi, Coignières, La Verrière, Élancourt, Montigny-le-Bretonneux 3 076 m², Buc 7 000 m² « Locaux E.R.P », Vélizy-Villacoublay, Bois-d'Arcy, Magny-les-Hameaux, Rambouillet) publiés en lot par SCAMAC-IMMO, DL Real Estate et Immprove, ainsi que Croissy-Beaubourg ×2, Nanteuil-lès-Meaux, Nozay, Wissous, Clamart ×2, Malakoff, Villejuif, Bezons, un immeuble de bureaux vendu occupé à Paris 12e et les murs d'un restaurant de 950 m² à Saint-Ouen-l'Aumône (N). Foncia, Laforêt, FNAIM et EOL relus sans nouveauté retenue ; ParuVendu impose désormais un CAPTCHA aux fiches (non contourné). Toutes les nouveautés sont « ERP à vérifier »."
+  "ajouts": 5,
+  "message": "Veille du 10/12/2026 : 5 nouvelles annonces vérifiées (BureauxLocaux ×4, FNAIM ×1), 812 → 817 annonces : un ancien centre médical ERP de type U, 5e catégorie, de 220 m² près de la place des Vosges (Paris 3e), un bâtiment d'activités indépendant à Gazeran, une cellule d'activité à Noisy-le-Sec, un local d'activités à Alfortville et deux bâtiments de bureaux loués à Eaubonne. Foncia, Laforêt et EOL relus sans nouveauté retenue ; 4 lots neufs de Serris (VEFA 2028) écartés ; ParuVendu toujours derrière un CAPTCHA (non contourné). Toutes les nouveautés sont « ERP à vérifier »."
  }
 }

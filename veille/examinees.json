@@ -7802,5 +7802,89 @@
   "date": "2026-12-09",
   "decision": "ecartee",
   "motif": "Ivry-sur-Seine 213 m² : prix non publié"
+ },
+ "43508788": {
+  "date": "2026-12-10",
+  "decision": "retenue",
+  "motif": "Paris 3e 220 m² : ancien centre médical ERP type U 5e cat. (Mapropale)",
+  "_id": "paris03-mapropale-ancien-centre-medical-erp-u-5e-cat-place-des-vosges-220"
+ },
+ "43504149": {
+  "date": "2026-12-10",
+  "decision": "retenue",
+  "motif": "Gazeran 548 m² : bâtiment indépendant d'activités",
+  "_id": "gazeran-scamac-batiment-independant-activites-za-bel-air-parcelle-1508-548"
+ },
+ "43521661": {
+  "date": "2026-12-10",
+  "decision": "retenue",
+  "motif": "Noisy-le-Sec 270 m² : cellule d'activité en pleine propriété",
+  "_id": "noisy-le-sec-ght-cellule-activite-pleine-propriete-proche-rer-270"
+ },
+ "43515699": {
+  "date": "2026-12-10",
+  "decision": "retenue",
+  "motif": "Eaubonne 873 m² : bureaux indépendants loués (murs occupés)",
+  "_id": "eaubonne-ibi-ensemble-2-batiments-bureaux-independants-loues-22-places-873"
+ },
+ "43521662": {
+  "date": "2026-12-10",
+  "decision": "doublon",
+  "motif": "Mantes-la-Jolie 915 m² : même bien (GHT, réf. 940050934, même prix) que mantes-la-jolie-zone-commerciale-915",
+  "_id": "mantes-la-jolie-zone-commerciale-915"
+ },
+ "43508981": {
+  "date": "2026-12-10",
+  "decision": "doublon",
+  "motif": "Rueil-Malmaison 699 m² : même bien (30 bd Belle Rive, réf. 7780, 2,4 M€)",
+  "_id": "rueil-belle-rive-bureaux-rdc-rdj-jardin-terrasse-15-parkings-699"
+ },
+ "43505032": {
+  "date": "2026-12-10",
+  "decision": "doublon",
+  "motif": "Saint-Ouen-l'Aumône 1 534 m² : republication OPE Immo (VP940) du bien vérifié saint-ouen-l-aumone-vert-galant-1500",
+  "_id": "saint-ouen-l-aumone-vert-galant-1500"
+ },
+ "43505027": {
+  "date": "2026-12-10",
+  "decision": "doublon",
+  "motif": "Saint-Ouen-l'Aumône 1 040 m² occupé : même URL que saint-ouen-l-aumone-1040-occupe (archivée)",
+  "_id": "saint-ouen-l-aumone-1040-occupe"
+ },
+ "43504179": {
+  "date": "2026-12-10",
+  "decision": "doublon",
+  "motif": "Voisins-le-Bretonneux 1 850 m² : doublon possible de voisins-le-bretonneux-1850 (même surface, 685 m² d'entrepôt et terrain de 3 500 m² comme Advenis 39177300 ; prix 1,9 M€ contre 2 000 001 €)",
+  "_id": "voisins-le-bretonneux-1850"
+ },
+ "43515885": {
+  "date": "2026-12-10",
+  "decision": "ecartee",
+  "motif": "Serris 393 m² : VEFA, livraison 3e trimestre 2028",
+  "_id": ""
+ },
+ "43515884": {
+  "date": "2026-12-10",
+  "decision": "ecartee",
+  "motif": "Serris 1 391 m² : VEFA, livraison 3e trimestre 2028",
+  "_id": ""
+ },
+ "43515882": {
+  "date": "2026-12-10",
+  "decision": "ecartee",
+  "motif": "Serris 784 m² : VEFA, livraison 3e trimestre 2028",
+  "_id": ""
+ },
+ "43515881": {
+  "date": "2026-12-10",
+  "decision": "ecartee",
+  "motif": "Serris 287 m² : VEFA, livraison 3e trimestre 2028",
+  "_id": ""
+ },
+ "43512411": {
+  "date": "2026-12-10",
+  "decision": "ecartee",
+  "motif": "« Saint-Denis » 324 m² loué à une association (GHT) : commune incohérente (code postal 93380 = Pierrefitte-sur-Seine) — à vérifier auprès de l'agence",
+  "_id": ""
  }
 }
