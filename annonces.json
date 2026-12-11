@@ -1,5 +1,5 @@
 {
- "date": "10/12/2026",
+ "date": "11/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -24904,7 +24904,7 @@
     "U",
     "W"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796277800226,
    "vu": "2026-12-03",
    "_id": "aulnay-sous-bois-may-immeuble-bureaux-independant-r2-libre-211",
@@ -24955,7 +24955,7 @@
    "typesPotentiels": [
     "M"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796277800226,
    "vu": "2026-12-03",
    "_id": "paris09-chaussee-d-antin-murs-commerciaux-libres-boulevard-150",
@@ -24985,7 +24985,7 @@
     "M",
     "N"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796277800226,
    "vu": "2026-12-03",
    "ville": "Magnanville",
@@ -25016,7 +25016,7 @@
     "W",
     "X"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796277800226,
    "vu": "2026-12-03",
    "ville": "Bernes-sur-Oise",
@@ -25047,7 +25047,7 @@
     "W",
     "X"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796277800226,
    "vu": "2026-12-03",
    "ville": "Saint-Mard",
@@ -25087,7 +25087,7 @@
     "N",
     "U"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796277800226,
    "vu": "2026-12-03",
    "ville": "Épinay-sur-Seine",
@@ -25117,7 +25117,7 @@
     "L",
     "W"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796277800226,
    "vu": "2026-12-03",
    "ville": "Paris 11e",
@@ -25146,7 +25146,7 @@
    "typesPotentiels": [
     "W"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796277800226,
    "vu": "2026-12-03",
    "ville": "Paris 12e",
@@ -25185,7 +25185,7 @@
     "M",
     "W"
    ],
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796278097259,
    "vu": "2026-12-03",
    "_id": "romainville-ght-boutique-rdc-rideau-metallique-bureaux-sous-sol-190",
@@ -28446,12 +28446,205 @@
     "X"
    ],
    "nature": "vente"
+  },
+  {
+   "_id": "chaville-evolis-ensemble-commerce-activite-erp-4e-cat-type-m-divisible-1513",
+   "titre": "Ensemble commerce/activité de 1 513 m² classé ERP 4e catégorie type M, RDC de 546 m² avec vitrines, avenue Roger Salengro (Chaville)",
+   "ville": "Chaville",
+   "adresse": "Avenue Roger Salengro, 92370 Chaville",
+   "dept": "92",
+   "agence": "Evolis Première Couronne Sud",
+   "ref": "2222388-0",
+   "url": "https://www.bureauxlocaux.com/annonce/chaville-local-activitecommerce-de-1-513-m2-divisi--43528333",
+   "prix": 3000000,
+   "surface": 1513,
+   "erp": "verifier",
+   "erpDetail": "« Les locaux bénéficient d'un classement ERP de 4e catégorie, type M » ; RDC de 546 m² (espace de vente sur poteaux, vitrines sous porche, bureau, salle de pause, réserves) ; étage de 967 m² (stockage/activités, ateliers) accessible par rampe ; entrée privative et indépendante, accès et porte de livraison ; « proposé à la vente ou à la location » ; vente du RDC seul possible (1 365 000 €)",
+   "erpSource": "« Les locaux bénéficient d'un classement ERP de 4e catégorie, type M, garantissant leur conformité aux normes de sécurité pour l'accueil du public. » — https://www.bureauxlocaux.com/annonce/chaville-local-activitecommerce-de-1-513-m2-divisi--43528333",
+   "analyseV": "Local commercial classé ERP 4e catégorie, type M (magasin), avec un rez-de-chaussée de 546 m² ouvert sur poteaux et des vitrines sur l'artère principale de Chaville. Une reprise en commerce (M) est directe ; un autre usage recevant du public (salle L, culte V, sport X) demanderait une nouvelle autorisation et l'avis de la commission de sécurité.",
+   "categorie": 4,
+   "typesDeclares": [
+    "M"
+   ],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "parking": "proximite",
+   "transports": [
+    {
+     "mode": "Transilien",
+     "ligne": "L, U",
+     "station": "Chaville Rive Droite",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Bus",
+     "ligne": "171",
+     "station": "Guilleminot",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "profil": "transformable",
+   "notes": "3 000 000 € pour l'ensemble RDC + R+1 (≈ 1 983 €/m²) ; RDC seul 1 365 000 € (2 500 €/m²). Le site affiche « à partir de 3 000 006 € » ; je retiens le prix du texte. Offre « à la vente ou à la location » : vente à confirmer. Parking public cité à proximité (parking Mortes Fontaines). Ouverte et vérifiée le 11/12/2026 (BureauxLocaux).",
+   "nouveau": true,
+   "ajoute": 1796969063027,
+   "vu": "2026-12-11",
+   "nature": "vente_ou_location"
+  },
+  {
+   "_id": "juvisy-cowimm-local-commercial-brut-plain-pied-hsp-4m-vitrines-177",
+   "titre": "Local commercial de 177 m² de plain-pied, livré brut, 4 m sous plafond, 10 m de vitrines, deux accès (Juvisy-sur-Orge)",
+   "ville": "Juvisy-sur-Orge",
+   "adresse": "",
+   "dept": "91",
+   "agence": "COWIMM",
+   "ref": "31",
+   "url": "https://www.fnaim.fr/annonce-immobiliere/53286948/17-acheter-localcommercial-juvisy-sur-orge-91260.htm",
+   "prix": 429416,
+   "surface": 177,
+   "erp": "verifier",
+   "erpDetail": "ERP non mentionné ; « Local commercial de 177 m2 de plain-pied livrés brut de béton, fluides en attente et vitrines à poser » ; largeur intérieure jusqu'à 17 m ; près de 10 m linéaires de vitrines ; deux portes d'accès « facilitant la circulation du public » ; hauteur sous plafond 4 m (2,85 m sous poutres, ponctuellement 2,53 m) ; « Murs libres »",
+   "erpSource": "",
+   "analyseV": "Local brut de plain-pied avec vitrines et deux accès, que l'annonce destine à recevoir du public sans citer de classement ERP. Il se prête à un commerce (M), une salle (L) ou un cabinet (U) après aménagement complet. La hauteur sous poutres (2,53 à 2,85 m) et les poteaux limitent une grande salle.",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "profil": "transformable",
+   "notes": "429 416 € honoraires inclus (6 % TTC, 403 651 € hors honoraires), soit ≈ 2 426 €/m². Le texte écrit « 429 416 EUR HT + 85 883,20 EUR de TVA » : TVA en sus à confirmer. Livré brut, fluides en attente, vitrines à poser : tout l'aménagement reste à faire. Adresse et copropriété non publiées. Ouverte et vérifiée le 11/12/2026 (FNAIM).",
+   "nouveau": true,
+   "ajoute": 1796969063027,
+   "vu": "2026-12-11",
+   "nature": "vente"
+  },
+  {
+   "_id": "paris13-cowimm-olympiades-bureaux-vitrine-jardin-plusieurs-acces-500",
+   "titre": "Bureaux de 500 m² avec vitrine sur jardin, plusieurs accès, au pied du métro Olympiades (Paris 13e)",
+   "ville": "Paris 13e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "COWIMM",
+   "ref": "71b",
+   "url": "https://www.fnaim.fr/annonce-immobiliere/53286442/17-acheter-localcommercial-paris-13-75013.htm",
+   "prix": 2756000,
+   "surface": 500,
+   "erp": "verifier",
+   "erpDetail": "ERP non mentionné ; « Bureaux de 500m2 à la vente au pied du métro Olympiades » ; 250 m² « en rectangle donnant sur une vitrine et un jardin », 110 m² en petites pièces (réserves, toilette), 140 m² sur cour ; « Plusieurs toilettes et accès » ; « Idéal école, architecte, expert-comptable, médical » ; copropriété de 496 lots",
+   "erpSource": "",
+   "analyseV": "Grand local de bureaux avec vitrine, jardin et plusieurs accès, que l'annonce juge « idéal école […] médical » sans citer de classement ERP. Usages les plus directs : bureaux recevant du public (W), enseignement ou formation (R), soins (U). Le niveau (rez-de-chaussée ou dalle) et le règlement de la copropriété de 496 lots sont à vérifier.",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M",
+    "R",
+    "U",
+    "W"
+   ],
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "14",
+     "station": "Olympiades",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "profil": "transformable",
+   "notes": "2 756 000 € honoraires inclus (4,9 % TTC, 2 622 334 € hors honoraires), soit ≈ 5 512 €/m². Niveau non précisé (le secteur des Olympiades est sur dalle) ; copropriété de 496 lots. Ouverte et vérifiée le 11/12/2026 (FNAIM).",
+   "nouveau": true,
+   "ajoute": 1796969063027,
+   "vu": "2026-12-11",
+   "nature": "vente"
+  },
+  {
+   "_id": "mitry-mory-ght-bureaux-rdc-r1-entree-independante-6-places-210",
+   "titre": "Bureaux de 210 m² sur deux niveaux, entrée indépendante, 6 places de parking, près de la Francilienne (Mitry-Mory)",
+   "ville": "Mitry-Mory",
+   "adresse": "77290 Mitry-Mory",
+   "dept": "77",
+   "agence": "GHT Immo",
+   "ref": "9400411933",
+   "url": "https://www.bureauxlocaux.com/annonce/bureaux-de-210-m2-a-vendre-a-mitry-mory--43527289",
+   "prix": 336000,
+   "surface": 210,
+   "erp": "verifier",
+   "erpDetail": "ERP non mentionné ; « des bureaux d'environ 210 m² répartis sur deux niveaux, avec 105 m² en rez-de-chaussée et 105 m² au R+1. Entrée indépendante, 6 places de parking » ; disponibilité immédiate ; le tableau des surfaces indique RDC 105 m² et « R-1 » 105 m²",
+   "erpSource": "",
+   "analyseV": "Petits bureaux de 105 m² en rez-de-chaussée et 105 m² au R+1 (ou en sous-sol d'après le tableau), avec entrée indépendante et parking. L'usage direct est le bureau recevant du public (W) ; la surface accessible de plain-pied (105 m²) limite les autres usages.",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "W"
+   ],
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "profil": "transformable",
+   "notes": "336 000 € (honoraires acquéreur 5 % HT), soit 1 600 €/m² ; taxe foncière 6 024 €/an. Le texte dit « R+1 » mais le tableau de la fiche dit « R-1 » : niveau à confirmer. Ouverte et vérifiée le 11/12/2026 (BureauxLocaux).",
+   "nouveau": true,
+   "ajoute": 1796969063027,
+   "vu": "2026-12-11",
+   "nature": "vente"
+  },
+  {
+   "_id": "bussy-saint-georges-eol-leonard-de-vinci-activite-bureaux-hsp-7m-7-places-415",
+   "titre": "Local d'activité avec bureaux de 415 m², 7 à 8 m de hauteur, plain-pied, 7 places, ZAC Léonard de Vinci (Bussy-Saint-Georges)",
+   "ville": "Bussy-Saint-Georges",
+   "adresse": "ZAC Léonard de Vinci, 77600 Bussy-Saint-Georges",
+   "dept": "77",
+   "agence": "EOL",
+   "ref": "77 058 310 L",
+   "url": "https://www.eol.fr/annonce-58310-activites-bureaux-bussy-st-georges-77.html",
+   "prix": 758500,
+   "surface": 415,
+   "erp": "verifier",
+   "erpDetail": "ERP non mentionné ; « activités / bureaux à louer - à vendre » ; RDC : activité/entrepôt 226 m² + bureaux 68 m² ; R+1 : bureaux 121 m² ; hauteur de 7 à 8 m ; 2 accès de plain-pied ; porte sectionnelle 3 × 3,48 m ; construit en 2014 ; disponibilité 15 février 2027 ; site clos ; hall d'entrée, salle de réunion, réfectoire ; 7 places VL",
+   "erpSource": "",
+   "analyseV": "Cellule d'activité récente (2014) avec 294 m² de plain-pied sous 7 à 8 m et bureaux à l'étage, dans une zone d'activités. Elle se prête à une salle (L) ou à un sport couvert (X) après changement de destination ; l'annonce ne cite aucun classement ERP.",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "parking": "sur_place",
+   "transports": [
+    {
+     "mode": "RER",
+     "ligne": "A",
+     "station": "Bussy-Saint-Georges",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "profil": "transformable",
+   "notes": "758 500 € HT/HD, régime TVA (≈ 1 828 €/m² ; la fiche affiche 3 356 €/m², chiffre incohérent avec 415 m²) ; charges de copropriété 5 €/m², taxe foncière 28 €/m². Offre « à louer - à vendre » et disponibilité au 15/02/2027 : vente et occupation actuelle à confirmer. Lot distinct de bussy-saint-georges-leonard-de-vinci-local-activite-bureaux-354 (EOL 51315, 354 m²), dans la même ZAC. Ouverte et vérifiée le 11/12/2026 (EOL).",
+   "nouveau": true,
+   "ajoute": 1796969063027,
+   "vu": "2026-12-11",
+   "nature": "vente_ou_location"
   }
  ],
  "veille": {
-  "date": "10/12/2026",
+  "date": "11/12/2026",
   "statut": "ok",
   "ajouts": 5,
-  "message": "Veille du 10/12/2026 : 5 nouvelles annonces vérifiées (BureauxLocaux ×4, FNAIM ×1), 812 → 817 annonces : un ancien centre médical ERP de type U, 5e catégorie, de 220 m² près de la place des Vosges (Paris 3e), un bâtiment d'activités indépendant à Gazeran, une cellule d'activité à Noisy-le-Sec, un local d'activités à Alfortville et deux bâtiments de bureaux loués à Eaubonne. Foncia, Laforêt et EOL relus sans nouveauté retenue ; 4 lots neufs de Serris (VEFA 2028) écartés ; ParuVendu toujours derrière un CAPTCHA (non contourné). Toutes les nouveautés sont « ERP à vérifier »."
+  "message": "Veille du 11/12/2026 : 5 nouvelles annonces vérifiées (BureauxLocaux ×2, FNAIM ×2, EOL ×1), 817 → 822 annonces : un ensemble commerce/activité de 1 513 m² classé ERP 4e catégorie type M à Chaville (vente ou location), des bureaux de 500 m² avec vitrine sur jardin aux Olympiades (Paris 13e), un local brut de plain-pied de 177 m² à Juvisy-sur-Orge, des bureaux de 210 m² à Mitry-Mory et une cellule d'activité de 415 m² à Bussy-Saint-Georges. Foncia et Laforêt relus sans nouveauté retenue ; fiches ParuVendu toujours derrière un CAPTCHA (non contourné). Toutes les nouveautés sont « ERP à vérifier »."
  }
 }
