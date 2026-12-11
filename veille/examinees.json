@@ -7886,5 +7886,83 @@
   "decision": "ecartee",
   "motif": "« Saint-Denis » 324 m² loué à une association (GHT) : commune incohérente (code postal 93380 = Pierrefitte-sur-Seine) — à vérifier auprès de l'agence",
   "_id": ""
+ },
+ "43528333": {
+  "date": "2026-12-11",
+  "decision": "retenue",
+  "motif": "ERP 4e cat. type M, vente ou location",
+  "_id": "chaville-evolis-ensemble-commerce-activite-erp-4e-cat-type-m-divisible-1513"
+ },
+ "43527289": {
+  "date": "2026-12-11",
+  "decision": "retenue",
+  "motif": "bureaux RDC + R+1, entrée indépendante",
+  "_id": "mitry-mory-ght-bureaux-rdc-r1-entree-independante-6-places-210"
+ },
+ "43532029": {
+  "date": "2026-12-11",
+  "decision": "doublon",
+  "motif": "republication Data Immo (même surface, mêmes hauteurs, même prix) de bagnolet-delescluze-1774",
+  "_id": "bagnolet-delescluze-1774"
+ },
+ "43528943": {
+  "date": "2026-12-11",
+  "decision": "doublon",
+  "motif": "même texte que l'offre Immprove du radar (731 m² divisible dès 223 m², co-exclusivité Evolis) ; prix 423 700 € = lot de 223 m² à 1 900 €/m²",
+  "_id": "croissy-beaubourg-immprove-ensemble-mixte-activite-rdc-bureaux-divisible-731"
+ },
+ "43528295": {
+  "date": "2026-12-11",
+  "decision": "ecartee",
+  "motif": "Villejust 244 m² : 124-127 m² seulement au sol, reste à l'étage, copropriété de parc d'activités",
+  "_id": ""
+ },
+ "43527273": {
+  "date": "2026-12-11",
+  "decision": "ecartee",
+  "motif": "Épinay-sur-Seine 220 m² : immeuble mixte de 4 logements + 2 petits locaux (50 m²) — logement ; même bien que FNAIM 53285404",
+  "_id": ""
+ },
+ "43527025": {
+  "date": "2026-12-11",
+  "decision": "ecartee",
+  "motif": "Pantin 395 m² : plateau de bureaux au 2e étage",
+  "_id": ""
+ },
+ "53286948": {
+  "date": "2026-12-11",
+  "decision": "retenue",
+  "motif": "FNAIM, local brut de plain-pied 177 m²",
+  "_id": "juvisy-cowimm-local-commercial-brut-plain-pied-hsp-4m-vitrines-177"
+ },
+ "53286442": {
+  "date": "2026-12-11",
+  "decision": "retenue",
+  "motif": "FNAIM, bureaux 500 m² vitrine/jardin",
+  "_id": "paris13-cowimm-olympiades-bureaux-vitrine-jardin-plusieurs-acces-500"
+ },
+ "53285404": {
+  "date": "2026-12-11",
+  "decision": "ecartee",
+  "motif": "Épinay-sur-Seine 220 m² : immeuble mixte de 4 logements — logement",
+  "_id": ""
+ },
+ "58310": {
+  "date": "2026-12-11",
+  "decision": "retenue",
+  "motif": "EOL, cellule d'activité 415 m², vente ou location",
+  "_id": "bussy-saint-georges-eol-leonard-de-vinci-activite-bureaux-hsp-7m-7-places-415"
+ },
+ "143765": {
+  "date": "2026-12-11",
+  "decision": "ecartee",
+  "motif": "EOL La Queue-en-Brie 193 m² : 97 m² au RDC (activité 80 m² + hall), bureaux à l'étage ; vente ou location",
+  "_id": ""
+ },
+ "49179": {
+  "date": "2026-12-11",
+  "decision": "ecartee",
+  "motif": "EOL Les Ulis 180 m² : plateau de bureaux en R+1, vente ou location",
+  "_id": ""
  }
 }
