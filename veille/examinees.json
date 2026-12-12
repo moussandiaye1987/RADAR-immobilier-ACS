@@ -7964,5 +7964,137 @@
   "decision": "ecartee",
   "motif": "EOL Les Ulis 180 m² : plateau de bureaux en R+1, vente ou location",
   "_id": ""
+ },
+ "41338530": {
+  "date": "2026-12-12",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 12/12/2026",
+  "_id": "paris10-vellefaux-immprove-locaux-erp-pmr-rdc-227"
+ },
+ "40636668": {
+  "date": "2026-12-12",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 12/12/2026 (murs partiellement loués)",
+  "_id": "quincy-voisins-scamac-batiment-independant-bureaux-rdc-activite-partiellement-loue-630"
+ },
+ "43552711": {
+  "date": "2026-12-12",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 12/12/2026",
+  "_id": "draveil-soppec-carre-saint-remy-local-commercial-restauration-234"
+ },
+ "43552710": {
+  "date": "2026-12-12",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 12/12/2026",
+  "_id": "draveil-soppec-carre-saint-remy-local-commercial-restauration-158"
+ },
+ "10191": {
+  "date": "2026-12-12",
+  "decision": "retenue",
+  "motif": "EOL : ouverte et vérifiée le 12/12/2026",
+  "_id": "fleury-merogis-eol-batiment-independant-activite-terrain-4500-hsp6-3000"
+ },
+ "1298495503": {
+  "date": "2026-12-12",
+  "decision": "retenue",
+  "motif": "ParuVendu : ouverte et vérifiée le 12/12/2026",
+  "_id": "villiers-sur-marne-surface-local-neuf-rdc-plain-pied-jardin-extraction-472"
+ },
+ "1298495521": {
+  "date": "2026-12-12",
+  "decision": "retenue",
+  "motif": "ParuVendu : ouverte et vérifiée le 12/12/2026",
+  "_id": "villiers-sur-marne-surface-local-neuf-rdc-plain-pied-extraction-150"
+ },
+ "1298495498": {
+  "date": "2026-12-12",
+  "decision": "retenue",
+  "motif": "ParuVendu : ouverte et vérifiée le 12/12/2026",
+  "_id": "ivry-surface-local-commercial-neuf-rdc-vitrines-parking-283"
+ },
+ "1298495510": {
+  "date": "2026-12-12",
+  "decision": "retenue",
+  "motif": "ParuVendu : ouverte et vérifiée le 12/12/2026",
+  "_id": "orly-surface-local-commercial-neuf-rdc-plain-pied-metro-14-160"
+ },
+ "43542022": {
+  "date": "2026-12-12",
+  "decision": "doublon",
+  "motif": "Republication Lida Capital (réf. 15-00107) de paris14-ancienne-creche-rdc-172 : même agence, 172 m² RDC, 1 770 000 € net vendeur",
+  "_id": "paris14-ancienne-creche-rdc-172"
+ },
+ "43542020": {
+  "date": "2026-12-12",
+  "decision": "doublon",
+  "motif": "Republication Lida Capital (réf. 15-00108) de paris16-flandrin-ancienne-creche-173 : même agence, 173 m², 1 880 000 € net vendeur",
+  "_id": "paris16-flandrin-ancienne-creche-173"
+ },
+ "43539172": {
+  "date": "2026-12-12",
+  "decision": "doublon",
+  "motif": "BNP Paribas RE, Bezons, lots de 274 + 1 087 m² = 1 361 m² : même ensemble que bezons-immprove-…-1361 et bezons-zi-ouest-…-1087 (autres agences)",
+  "_id": "bezons-immprove-ensemble-3-cellules-activite-hsp-6-30m-cour-580-1361"
+ },
+ "43550191": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "Noisy-le-Sec 1 617 m² : ensemble d'activités entièrement loué (5 lots) ; prix incohérent (2 000 000 € affiché, 2 100 000 € dans le texte)",
+  "_id": ""
+ },
+ "43551296": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "Persan 450 m² (Orpi) : lot neuf livré fin 2026, doublon possible avec persan-creno-cellules-erp5-466 (même parc probable, surface −3,4 %) : à examiner",
+  "_id": ""
+ },
+ "43451030": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "Paris 12e rue Érard 1 220 m² : titre « Ecole - ERP - PMR » mais description sans ERP ; RDC 433 m², sous-sol 500 m² ; contredit 42409763 (« pas d'ERP possible », écartée le 16/11) : à examiner",
+  "_id": ""
+ },
+ "42459993": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "Bussy-Saint-Georges 471 m² (Data Immo) : disponibilité juin 2027, occupation non précisée ; à revoir",
+  "_id": ""
+ },
+ "1298131021": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "ParuVendu Bagnolet 187 m² : plateau de bureaux au 2e étage",
+  "_id": ""
+ },
+ "1292207145": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "ParuVendu Orgeval 350 m² : bureaux au 1er étage",
+  "_id": ""
+ },
+ "1295906877": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "ParuVendu Gournay-sur-Marne : garage de 120 m² loué sur terrain de 755 m²",
+  "_id": ""
+ },
+ "1298505455": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "ParuVendu Paris 19e Flandre 160 m² : plateau au 1er étage",
+  "_id": ""
+ },
+ "1293828479": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "ParuVendu Nanterre 400 m² : fonds de commerce seul (130 000 €)",
+  "_id": ""
+ },
+ "1297089214": {
+  "date": "2026-12-12",
+  "decision": "ecartee",
+  "motif": "ParuVendu Nanterre 300 m² : fonds de commerce seul (315 000 €)",
+  "_id": ""
  }
 }

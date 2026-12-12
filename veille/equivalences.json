@@ -189,6 +189,22 @@
       "aucune fiche de vente accessible ; local d'habitation de 271 m² absent de la fiche de location"
      ],
      "conclusion": "statut laissé « probable » : la fiche de vente reste inaccessible"
+    },
+    "examen_2026-12-12": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--40845249",
+      "https://www.bureauxlocaux.com/annonce/location-local-dactivites-villeneuve-le-roi-94290--39409530",
+      "https://www.seloger-bureaux-commerces.com/annonces/achat/local-d-activites-entrepot/villeneuve-le-roi-94290/260785707"
+     ],
+     "constat": "fiche de vente 40845249 : 301 vers la recherche « villeneuve-le-roi-94290/vente-entrepots » (retirée) ; fiche SeLoger B&C du radar : 403 (CAPTCHA, non contourné) ; fiche 39409530 en ligne (« A LOUER - A VENDRE », BNP Paribas RE, réf. OLACT2638245)",
+     "concordances": [
+      "fiche 39409530 : même agence, 1 196 m² d'activité, hauteur ≈ 5 m, deux accès de plain-pied, cour commune, mêmes distances RER C (Ablon 980 m, Orly-Ville 1,2 km, Villeneuve-le-Roi 1,4 km) que l'annonce du radar"
+     ],
+     "ecarts": [
+      "fiche de location sans prix de vente ni local d'habitation de 271 m²",
+      "aucune fiche de vente accessible ; les 2 autres candidates du jour à Villeneuve-le-Roi (GHT 360 m², DL Real Estate 600 m²) sont des biens différents"
+     ],
+     "conclusion": "statut laissé « probable » : la fiche de vente reste inaccessible"
     }
    }
   },
