@@ -8514,5 +8514,105 @@
   "date": "2026-12-13",
   "decision": "ecartee",
   "motif": "Draveil 266 m² : 3 commerces déjà loués (investissement), surfaces individuelles non publiées"
+ },
+ "43583121": {
+  "date": "2026-12-14",
+  "decision": "retenue",
+  "motif": "Juilly 970 m² : bâtiment indépendant rénové, 13 places",
+  "_id": "juilly-ght-entrepot-independant-renove-salle-reunion-13-places-970"
+ },
+ "43583122": {
+  "date": "2026-12-14",
+  "decision": "retenue",
+  "motif": "Les Pavillons-sous-Bois 240 m² : local mixte entrepôt + bureaux",
+  "_id": "les-pavillons-sous-bois-ght-local-mixte-entrepot-bureaux-rn3-240"
+ },
+ "43566327": {
+  "date": "2026-12-14",
+  "decision": "retenue",
+  "motif": "Ris-Orangis 155 m² RDC « Locaux E.R.P. » (vente ou bail à confirmer)",
+  "_id": "ris-orangis-immprove-local-rdc-professions-liberales-locaux-erp-155"
+ },
+ "43489443": {
+  "date": "2026-12-14",
+  "decision": "retenue",
+  "motif": "Nanterre 305 m² : volume sous verrière, grande HSP",
+  "_id": "nanterre-immprove-local-verriere-grande-hsp-ombraies-305"
+ },
+ "43451051": {
+  "date": "2026-12-14",
+  "decision": "retenue",
+  "motif": "Paris 2e 419 m² : espace commercial / showroom, RDC 258 m² sur rue",
+  "_id": "paris02-immprove-saint-denis-espace-commercial-showroom-rdc-entree-rue-419"
+ },
+ "43567653": {
+  "date": "2026-12-14",
+  "decision": "ecartee",
+  "motif": "Buchelay 1 400 m² : description réduite à une phrase (surface, lots, état non détaillés) ; ressemble à buchelay-zone-commerciale-local-1480"
+ },
+ "43567549": {
+  "date": "2026-12-14",
+  "decision": "ecartee",
+  "motif": "Buchelay : surface incohérente (3 724 m² en données, « 2 724 m² » = parcelle dans le texte), description absente"
+ },
+ "43567543": {
+  "date": "2026-12-14",
+  "decision": "ecartee",
+  "motif": "Les Clayes-sous-Bois 700 m² : comprend une habitation de 250 m² (logement), bâtiment annoncé « aux normes ERP et PMR »"
+ },
+ "43451058": {
+  "date": "2026-12-14",
+  "decision": "doublon",
+  "motif": "Paris 3e 363 m² ERP5 bd Beaumarchais / rue des Arquebusiers : même bien que paris03-beaumarchais-erp5-363 (prix 3 950 000 € au lieu de 4 690 000 €)",
+  "_id": "paris03-beaumarchais-erp5-363"
+ },
+ "43444308": {
+  "date": "2026-12-14",
+  "decision": "doublon",
+  "motif": "Paris 18e 252 m² : republication de paris18-montmartre-252 (déjà signalée le 04/12)",
+  "_id": "paris18-montmartre-252"
+ },
+ "1286890651": {
+  "date": "2026-12-14",
+  "decision": "retenue",
+  "motif": "Dammarie-lès-Lys 250 m² local commercial centre",
+  "_id": "dammarie-les-lys-bsk-local-commercial-centre-sans-copropriete-250"
+ },
+ "1295451049": {
+  "date": "2026-12-14",
+  "decision": "retenue",
+  "motif": "Athis-Mons 260 m² local rénové",
+  "_id": "athis-mons-guy-hoquet-local-renove-volumes-quartier-des-plantes-260"
+ },
+ "1296250925": {
+  "date": "2026-12-14",
+  "decision": "ecartee",
+  "motif": "Avon 360 m² : cession de fonds de restaurant (bail jusqu'en 2029), murs non vendus"
+ },
+ "1298550506": {
+  "date": "2026-12-14",
+  "decision": "ecartee",
+  "motif": "Villebon-sur-Yvette 2 533 m² : descriptif de construction (programme neuf probable, prix au m² HT), doublon possible du programme déjà écarté (BL 43319235)"
+ },
+ "1292607682": {
+  "date": "2026-12-14",
+  "decision": "ecartee",
+  "motif": "Conflans-Sainte-Honorine 202 m² : murs occupés (boulangerie, bail jusqu'en 2031) avec logement"
+ },
+ "1290488965": {
+  "date": "2026-12-14",
+  "decision": "ecartee",
+  "motif": "Chelles 541 m² : 4 commerces loués (investissement), surfaces individuelles non publiées"
+ },
+ "1296219598": {
+  "date": "2026-12-14",
+  "decision": "ecartee",
+  "motif": "Courbevoie 230 m² : sous-sol d'une résidence d'habitation (copropriété de 587 lots), accueil du public peu plausible"
+ },
+ "1297719491": {
+  "date": "2026-12-14",
+  "decision": "doublon",
+  "motif": "Croissy-sur-Seine 164 + 73 m² : republication de croissy-sur-seine-centre-bureaux-commerciaux-reserve-8-places-159 (même agence, même prix 787 000 €)",
+  "_id": "croissy-sur-seine-centre-bureaux-commerciaux-reserve-8-places-159"
  }
 }
