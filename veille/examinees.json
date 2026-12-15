@@ -8614,5 +8614,234 @@
   "decision": "doublon",
   "motif": "Croissy-sur-Seine 164 + 73 m² : republication de croissy-sur-seine-centre-bureaux-commerciaux-reserve-8-places-159 (même agence, même prix 787 000 €)",
   "_id": "croissy-sur-seine-centre-bureaux-commerciaux-reserve-8-places-159"
+ },
+ "43594597": {
+  "date": "2026-12-15",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 15/12/2026",
+  "_id": "le-raincy-agences-de-france-murs-restauration-rapide-loues-rdc-193"
+ },
+ "43592788": {
+  "date": "2026-12-15",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 15/12/2026",
+  "_id": "saint-denis-ght-local-commercial-rdc-hsp-3m30-axe-passant-ligne-13-475"
+ },
+ "43589517": {
+  "date": "2026-12-15",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 15/12/2026",
+  "_id": "paris12-harbour-daumesnil-local-commercial-plain-pied-vitrine-11m-576"
+ },
+ "43587090": {
+  "date": "2026-12-15",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 15/12/2026",
+  "_id": "paris15-newmark-castagnary-rdc-erp-acces-independant-cour-terrasse-860"
+ },
+ "43593510": {
+  "date": "2026-12-15",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 15/12/2026",
+  "_id": "paris11-wellstone-loft-verriere-rdc-mezzanine-cour-vendu-occupe-333"
+ },
+ "43590648": {
+  "date": "2026-12-15",
+  "decision": "retenue",
+  "motif": "ouverte et vérifiée le 15/12/2026",
+  "_id": "valenton-orpi-pro-atelier-hsp-8m50-cour-230"
+ },
+ "43592787": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Saint-Denis 475 m² : même annonce GHT Immo (réf. 940051952) que n° 43592788",
+  "_id": "saint-denis-ght-local-commercial-rdc-hsp-3m30-axe-passant-ligne-13-475"
+ },
+ "1298648717": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "ParuVendu Saint-Denis 475 m² 1 070 000 € GHT : même bien que BL 43592788",
+  "_id": "saint-denis-ght-local-commercial-rdc-hsp-3m30-axe-passant-ligne-13-475"
+ },
+ "1298648496": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "ParuVendu Le Raincy 193 m² 483 000 € : même bien que BL 43594597",
+  "_id": "le-raincy-agences-de-france-murs-restauration-rapide-loues-rdc-193"
+ },
+ "42561693": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Kalstone Paris 12e 574 m² (prix non publié) : même local avenue Daumesnil que BL 43589517 (probable)",
+  "_id": "paris12-harbour-daumesnil-local-commercial-plain-pied-vitrine-11m-576"
+ },
+ "43594588": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Saint-Cloud 315 m², 1 900 000 €, Arthur Loyd : déjà sur le radar",
+  "_id": "saint-cloud-bureaux-plain-pied-jardin-normes-creche-315"
+ },
+ "43594586": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Neuilly île de la Jatte 327 m² (305 m² Carrez), 2 310 001 € : même cour-terrasse 18,41 m², jardin 48 m², appentis 2,20 m², même prix que la fiche C&W du radar",
+  "_id": "neuilly-ile-de-la-jatte-immeuble-atypique-vue-seine-254"
+ },
+ "43594576": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Nanterre 765 m², rue de l'Abbé Hazard : déjà sur le radar (nanterre-767)",
+  "_id": "nanterre-767"
+ },
+ "43594571": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Courbevoie loft 577 m², 3 690 000 € : déjà sur le radar",
+  "_id": "courbevoie-loft-industriel-independant-rdc-353-577"
+ },
+ "43594515": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Paris 11e 192 m², 1 450 000 € (Hestia) : même bien que paris11-faidherbe-…-192",
+  "_id": "paris11-faidherbe-local-commercial-rdc-vitre-7-parkings-192"
+ },
+ "43593730": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Montrouge 473 m², 1 750 000 €, Groupe Babylone : déjà sur le radar",
+  "_id": "montrouge-batiment-independant-r1-bureaux-activites-legeres-472"
+ },
+ "43591800": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Cormeilles-en-Vexin 2 446 m², 2 200 000 € : déjà sur le radar",
+  "_id": "cormeilles-en-vexin-terres-rouges-2446"
+ },
+ "43589582": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Paris 15e Javel 283 m², 2 500 000 €, Harbour : déjà sur le radar",
+  "_id": "paris15-javel-bureaux-erp-pmr-commercialite-290"
+ },
+ "43585704": {
+  "date": "2026-12-15",
+  "decision": "doublon",
+  "motif": "Paris 9e Rochechouart 201 m², 1 100 000 €, Harbour : déjà sur le radar",
+  "_id": "paris09-rochechouart-bureaux-rdc-sur-cour-verrieres-entree-independante-202"
+ },
+ "43594581": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Levallois 1 477 m² : prix non publié"
+ },
+ "43594573": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Suresnes 4 854 m² : prix non publié"
+ },
+ "43586013": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Paris 16e 261 m² : prix et description absents"
+ },
+ "43585641": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Paris 10e 199 m² : prix non publié, plateaux en étages, en partie occupé"
+ },
+ "43594580": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Levallois 233 m² : R+1/R+2 en vente ou location, immeuble entier loué à 4,5 M€ : données incohérentes"
+ },
+ "43594578": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Neuilly 243/285 m² : plateau de bureaux dans un immeuble mixte d'habitation"
+ },
+ "43594566": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Gennevilliers 240 m² : bureaux en parc tertiaire avec ascenseur (plateau)"
+ },
+ "43593761": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Courbevoie 991 / 390 m² en location et vente : surface incohérente, lot en sous-sol déjà vu (39962062)"
+ },
+ "43593755": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Courbevoie : même annonce que 43593761"
+ },
+ "43593759": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Boulogne 187 m² : bureaux cloisonnés, déjà vus sous 41212927 / 43256261"
+ },
+ "43593749": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Boulogne : même annonce que 43593759"
+ },
+ "43593746": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Levallois 2 128 m² à 813 700 € : plateaux de bureaux, prix/surface incohérents"
+ },
+ "43593745": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Levallois 723 m² : plateau en R+1, cession de parts de SCI"
+ },
+ "43593741": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Levallois 1 847 m² : plateaux de bureaux (même bien que 40182382 / 43444283)"
+ },
+ "43593738": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Levallois 503 m² : plateaux de bureaux en étages"
+ },
+ "43593734": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Boulogne 381 m² : étages d'un immeuble R+5"
+ },
+ "43593728": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Puteaux La Défense 810 m² : plateau de bureaux en tour"
+ },
+ "43589710": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Levallois 377 m² : plateau au 2e étage"
+ },
+ "43592786": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Bailly-Romainvilliers : programme neuf d'activités 17 276 m², prix par lot"
+ },
+ "43592782": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Bailly-Romainvilliers : programme neuf d'activités"
+ },
+ "43591785": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Marines : programme neuf de locaux d'activité"
+ },
+ "43591769": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Nanterre 343 m² d'activité + bureaux en étage, copropriété : prix « à partir de 686 800 € » incohérent avec 343 m² × 3 000 €/m²"
+ },
+ "43588330": {
+  "date": "2026-12-15",
+  "decision": "ecartee",
+  "motif": "Saint-Soupplets : lots de stockage, surfaces incohérentes (884 / 854 / 1 442 m²), proche de 43308608 (Sistom, vente ou location)"
  }
 }
