@@ -1,5 +1,5 @@
 {
- "date": "14/12/2026",
+ "date": "15/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -26664,7 +26664,7 @@
    "notes": "1 300 000 € murs et fonds (≈ 4 060 €/m² de salles), Licence IV ; la vente comprend aussi un loft indépendant de 160 m² (logement) et 160 m² de terrasses, terrain de 500 m², permis accordé pour une véranda. Part des murs et du fonds dans le prix non précisée ; stationnement non cité. Ouverte et vérifiée le 07/12/2026 (ParuVendu, mise à jour du 04/12/2026).",
    "profil": "salle",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796623628247,
    "vu": "2026-12-07",
    "typesPotentiels": [],
@@ -26690,7 +26690,7 @@
    "profil": "transformable",
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796623628247,
    "vu": "2026-12-07",
    "typesDeclares": [],
@@ -26720,7 +26720,7 @@
    "profil": "transformable",
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796623628247,
    "vu": "2026-12-07",
    "typesDeclares": [],
@@ -26764,7 +26764,7 @@
    "profil": "transformable",
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796623628247,
    "vu": "2026-12-07",
    "typesDeclares": [],
@@ -26795,7 +26795,7 @@
    "profil": "transformable",
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796623628247,
    "vu": "2026-12-07",
    "typesDeclares": [],
@@ -26825,7 +26825,7 @@
    "profil": "transformable",
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796623628247,
    "vu": "2026-12-07",
    "typesDeclares": [],
@@ -29633,12 +29633,258 @@
    "nouveau": true,
    "ajoute": 1797228259550,
    "vu": "2026-12-14"
+  },
+  {
+   "_id": "le-raincy-agences-de-france-murs-restauration-rapide-loues-rdc-193",
+   "titre": "Murs d'un local commercial de 193 m² en rez-de-chaussée loué à une restauration rapide, centre-ville (Le Raincy)",
+   "ville": "Le Raincy",
+   "adresse": "",
+   "dept": "93",
+   "agence": "Agences de France",
+   "ref": "getkey_12677",
+   "url": "https://www.bureauxlocaux.com/annonce/local-commercial-le-raincy-193m2--43594597",
+   "prix": 483000,
+   "surface": 193,
+   "erpDetail": "Annonce : « local commercial loué d'une surface de 193 m2 en RDC » ; « Le locataire est un franchisé d'une activité de restauration rapide » ; « une salle de restaurant de 42 m2, une cuisine de 40 m2 » ; murs vendus occupés (loyer 2 700 €/mois charges comprises, rendement brut 6,5 %) ; catégorie ERP non citée",
+   "parking": "non_precise",
+   "transports": [],
+   "notes": "483 000 €, soit ≈ 2 503 €/m². Murs vendus loués à un restaurant rapide (bail en cours) : pas d'usage direct possible avant la fin du bail. Avenue passante du centre-ville, près de la mairie et d'écoles. Même bien publié sur ParuVendu (n° 1298648496, fiche bloquée par CAPTCHA). Ouverte et vérifiée le 15/12/2026 (BureauxLocaux).",
+   "analyseV": "Murs d'un restaurant rapide en exploitation (type N déclaré par l'activité), vendus occupés. Aucun classement ERP ni catégorie cités ; usage par l'acquéreur subordonné à la fin du bail.",
+   "erp": "verifier",
+   "erpSource": "« Le locataire est un franchisé d'une activité de restauration rapide » ; « La surface commerciale comprend une salle de restaurant de 42 m2, une cuisine de 40 m2 » — https://www.bureauxlocaux.com/annonce/local-commercial-le-raincy-193m2--43594597",
+   "profil": "transformable",
+   "statut": "en_vente",
+   "occupe": true,
+   "typesDeclares": [
+    "N"
+   ],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "R",
+    "U",
+    "W",
+    "X"
+   ],
+   "nature": "murs_occupes",
+   "nouveau": true,
+   "ajoute": 1797314656094,
+   "vu": "2026-12-15"
+  },
+  {
+   "_id": "saint-denis-ght-local-commercial-rdc-hsp-3m30-axe-passant-ligne-13-475",
+   "titre": "Local commercial de 475 m² en rez-de-chaussée, hauteur 3,30 m, sur axe passant près de la ligne 13 (Saint-Denis)",
+   "ville": "Saint-Denis",
+   "adresse": "",
+   "dept": "93",
+   "agence": "GHT Immo",
+   "ref": "940051952",
+   "url": "https://www.bureauxlocaux.com/annonce/local-commercial-a-vendre-saint-denis--43592788",
+   "prix": 1070000,
+   "surface": 475,
+   "erpDetail": "Annonce : « local commercial d'une surface totale de 475 m², avec une hauteur sous plafond d'environ 3,30 m » ; tableau : RDC, stockage 475 m² ; « disponible fin Mars » ; type et catégorie ERP non cités",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "13",
+     "station": "Carrefour Pleyel",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "13",
+     "station": "Saint-Denis – Porte de Paris",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "14",
+     "station": "Saint-Denis Pleyel",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "RER",
+     "ligne": "D",
+     "station": "Stade de France – Saint-Denis",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "notes": "1 070 000 €, soit ≈ 2 253 €/m² ; taxe foncière 20 000 €/an. Grand volume de rez-de-chaussée sur un axe très passant ; usage actuel (stockage) et occupation jusqu'à fin mars à préciser. Même annonce publiée sous les n° 43592787 (BureauxLocaux) et 1298648717 (ParuVendu). Ouverte et vérifiée le 15/12/2026.",
+   "analyseV": "Local de 475 m² de plain-pied avec 3,30 m sous plafond, bien desservi (ligne 13, ligne 14, RER D cités). Aucun classement ERP cité : accueil du public, destination d'urbanisme et isolement acoustique à instruire.",
+   "erp": "verifier",
+   "erpSource": "",
+   "profil": "transformable",
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "R",
+    "U",
+    "X"
+   ],
+   "nature": "vente",
+   "nouveau": true,
+   "ajoute": 1797314656094,
+   "vu": "2026-12-15"
+  },
+  {
+   "_id": "paris12-harbour-daumesnil-local-commercial-plain-pied-vitrine-11m-576",
+   "titre": "Local commercial de 576 m² de plain-pied avec vitrine de 11 m sur l'avenue Daumesnil (Paris 12e)",
+   "ville": "Paris 12e",
+   "adresse": "Avenue Daumesnil, 75012 Paris",
+   "dept": "75",
+   "agence": "Harbour Real Estate",
+   "ref": "",
+   "url": "https://www.bureauxlocaux.com/annonce/vente-commerce-paris-75012--43589517",
+   "prix": 3500000,
+   "surface": 576,
+   "erpDetail": "Annonce : « local commercial de 576m² de plain pied avec accès direct sur rue + quai de livraison sur rue annexe » ; « Surface traversante équipée de skydomes » ; « Linéaire de vitrine de 11 mètres sur rue » ; type et catégorie ERP non cités",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "8",
+     "station": "Ledru-Rollin",
+     "distance": 500,
+     "confirme": false
+    }
+   ],
+   "notes": "3 500 000 €, soit ≈ 6 076 €/m². Grande surface commerciale traversante de plain-pied, éclairée par skydomes, quai de livraison : rare à Paris. Le même bien semble aussi publié par Kalstone (BureauxLocaux n° 42561693, 574 m², prix non publié). Pied d'immeuble : voisinage et copropriété à vérifier. Ouverte et vérifiée le 15/12/2026 (BureauxLocaux).",
+   "analyseV": "Commerce de 576 m² de plain-pied avec peu de contraintes porteuses et accès direct sur rue. Aucun classement ERP cité : type, catégorie et capacité à vérifier.",
+   "erp": "verifier",
+   "erpSource": "",
+   "profil": "transformable",
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "U",
+    "X"
+   ],
+   "nature": "vente",
+   "nouveau": true,
+   "ajoute": 1797314656094,
+   "vu": "2026-12-15"
+  },
+  {
+   "_id": "paris15-newmark-castagnary-rdc-erp-acces-independant-cour-terrasse-860",
+   "titre": "Locaux de 860 m² « ERP » en rez-de-chaussée sur deux niveaux, accès indépendant, cour et terrasse (Paris 15e, rue Castagnary)",
+   "ville": "Paris 15e",
+   "adresse": "50 rue Castagnary, 75015 Paris",
+   "dept": "75",
+   "agence": "Newmark",
+   "ref": "",
+   "url": "https://www.bureauxlocaux.com/annonce/vente-bureau-paris-75015--43587090",
+   "prix": 5160000,
+   "surface": 860,
+   "erpDetail": "Annonce : « Établissement recevant du public (ERP) » ; « Il est accessible aux PMR et est ERP » ; « accès indépendant à la rue », « 2 espaces extérieurs (cour privée et terrasse) », « Un escalier intérieur relie les 2 niveaux » ; type et catégorie ERP non cités ; copropriété ; « Cession : Locaux vides »",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "13",
+     "station": "Plaisance",
+     "distance": 500,
+     "confirme": false
+    }
+   ],
+   "notes": "5 160 000 € HD, soit 6 000 €/m² ; taxe foncière 18 896 €/an, taxe bureaux 21 801 €/an. Locaux vides, décloisonnés, hauts plafonds, en copropriété (immeuble de 1975). Le statut ERP est affirmé sans type ni catégorie : à obtenir (procès-verbal de la commission de sécurité). Ouverte et vérifiée le 15/12/2026 (BureauxLocaux).",
+   "analyseV": "Plateau de 860 m² sur deux niveaux avec accès direct sur rue, annoncé « ERP » et accessible PMR. Type et catégorie non cités : le classement reste à vérifier.",
+   "erp": "verifier",
+   "erpSource": "",
+   "profil": "transformable",
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "W"
+   ],
+   "nature": "vente",
+   "nouveau": true,
+   "ajoute": 1797314656094,
+   "vu": "2026-12-15"
+  },
+  {
+   "_id": "paris11-wellstone-loft-verriere-rdc-mezzanine-cour-vendu-occupe-333",
+   "titre": "Loft indépendant de 333 m² sous verrière, rez-de-chaussée et mezzanine sur cour, vendu occupé (Paris 11e)",
+   "ville": "Paris 11e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "Wellstone",
+   "ref": "2223475-0V",
+   "url": "https://www.bureauxlocaux.com/annonce/rare-paris-11e-loft-independant-de-333-m2-sous-ver--43593510",
+   "prix": 3000000,
+   "surface": 333,
+   "erpDetail": "Annonce : « 243 m² en RDC + 90 m² en mezzanine : volumes XXL, poutres apparentes, béton ciré, verrière zénithale, climatisation et accès PMR » ; « bien vendu occupé avec un bail courant jusqu'en novembre 2031 » ; type et catégorie ERP non cités",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "2",
+     "station": "Philippe Auguste",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "notes": "3 000 000 €, soit ≈ 9 009 €/m². Vendu occupé (bail jusqu'en novembre 2031) : pas d'usage direct avant cette date. Loft sur cour pavée : accès des secours, voisinage et copropriété à vérifier. Ouverte et vérifiée le 15/12/2026 (BureauxLocaux).",
+   "analyseV": "Loft de plain-pied sous verrière avec accès PMR, aujourd'hui loué en bureaux. Aucun classement ERP cité ; occupation jusqu'en 2031.",
+   "erp": "verifier",
+   "erpSource": "",
+   "profil": "transformable",
+   "statut": "en_vente",
+   "occupe": true,
+   "typesDeclares": [],
+   "typesPotentiels": [],
+   "nature": "murs_occupes",
+   "nouveau": true,
+   "ajoute": 1797314656094,
+   "vu": "2026-12-15"
+  },
+  {
+   "_id": "valenton-orpi-pro-atelier-hsp-8m50-cour-230",
+   "titre": "Local d'activité de 230 m² avec atelier de 181 m² sous 8,50 m de hauteur et cour (Valenton)",
+   "ville": "Valenton",
+   "adresse": "",
+   "dept": "94",
+   "agence": "Orpi Pro / Immo Entre Pro",
+   "ref": "94_0130",
+   "url": "https://www.bureauxlocaux.com/annonce/local-dactivite-a-vendre--43590648",
+   "prix": 330000,
+   "surface": 230,
+   "erpDetail": "Annonce : « un atelier d'environ 181 m² ; une mezzanine / plancher d'environ 21 m² ; un appentis d'environ 26 m² ; sanitaires ; cour » ; « Hauteur sous plafond : 8,50m », « Accès plain-pied » ; type et catégorie ERP non cités",
+   "parking": "non_precise",
+   "transports": [],
+   "notes": "330 000 € net vendeur, soit ≈ 1 435 €/m² ; taxe foncière ≈ 1 718 €/an. Atelier de plain-pied très haut sous plafond, disponible fin décembre 2026 / janvier 2027. La mention « sous réserve de l'accord du bailleur » est surprenante pour une vente : nature de l'offre à confirmer auprès de l'agence. Ouverte et vérifiée le 15/12/2026 (BureauxLocaux).",
+   "analyseV": "Atelier de 181 m² de plain-pied sous 8,50 m, avec cour. Aucun classement ERP cité : changement de destination et accueil du public à instruire.",
+   "erp": "verifier",
+   "erpSource": "",
+   "profil": "transformable",
+   "statut": "en_vente",
+   "occupe": false,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "X"
+   ],
+   "nature": "vente",
+   "nouveau": true,
+   "ajoute": 1797314656094,
+   "vu": "2026-12-15"
   }
  ],
  "veille": {
-  "date": "14/12/2026",
+  "date": "15/12/2026",
   "statut": "ok",
-  "ajouts": 7,
-  "message": "Veille du 14/12/2026 : 7 nouvelles annonces vérifiées, 843 → 850 annonces : bâtiment indépendant rénové de 970 m² à Juilly, local mixte de 240 m² aux Pavillons-sous-Bois, local « E.R.P. » de 155 m² en rez-de-chaussée à Ris-Orangis (vente ou bail à confirmer), volume sous verrière de 305 m² à Nanterre, espace commercial de 419 m² sur rue à Paris 2e (rue Saint-Denis), local commercial de 250 m² à Dammarie-lès-Lys et local rénové de 260 m² à Athis-Mons (BureauxLocaux et ParuVendu, de nouveau lisible). Foncia, Laforêt, FNAIM et EOL relus sans nouveauté retenue. Toutes les nouveautés sont « ERP à vérifier »."
+  "ajouts": 6,
+  "message": "Veille du 15/12/2026 : 6 nouvelles annonces vérifiées, 850 → 856 annonces : murs loués d'un restaurant rapide de 193 m² au Raincy, local de 475 m² en rez-de-chaussée à Saint-Denis (ligne 13), commerce de 576 m² de plain-pied avenue Daumesnil (Paris 12e), locaux « ERP » de 860 m² rue Castagnary (Paris 15e), loft de 333 m² sous verrière vendu occupé (Paris 11e) et atelier de 230 m² à Valenton (BureauxLocaux). Foncia, Laforêt, FNAIM et EOL relus sans nouveauté retenue ; fiches ParuVendu bloquées par CAPTCHA. Toutes les nouveautés sont « ERP à vérifier » (restaurant du Raincy : type N déclaré par l'activité)."
  }
 }
