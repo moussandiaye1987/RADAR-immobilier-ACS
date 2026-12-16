@@ -421,6 +421,15 @@
       "surface 1 480 m² dans le texte de l'agence (inchangé)"
      ],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-12-16": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774"
+     ],
+     "constat": "BureauxLocaux redirige désormais toutes ses pages vers loopnet.fr, refusé par le réseau de l'environnement : fiche illisible. Fiche du radar (SeLoger Bureaux & Commerces) : 403 avec CAPTCHA, non contourné. Aucune offre de Mareuil-lès-Meaux ≥ 150 m² ce jour sur Laforêt (seul lot 52453470, < 150 m²), Foncia, FNAIM ni EOL.",
+     "concordances": [],
+     "ecarts": [],
+     "conclusion": "comparaison impossible ; statut laissé « probable »"
     }
    }
   },
