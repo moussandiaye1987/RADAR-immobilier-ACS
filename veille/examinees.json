@@ -8843,5 +8843,58 @@
   "date": "2026-12-15",
   "decision": "ecartee",
   "motif": "Saint-Soupplets : lots de stockage, surfaces incohérentes (884 / 854 / 1 442 m²), proche de 43308608 (Sistom, vente ou location)"
+ },
+ "1298735482": {
+  "date": "2026-12-17",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 17/12/2026",
+  "_id": "evry-courcouronnes-123-commerce-immeuble-bureaux-independant-occupe-15-places-639"
+ },
+ "1298735483": {
+  "date": "2026-12-17",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 17/12/2026",
+  "_id": "evry-courcouronnes-123-commerce-immeuble-bureaux-independant-occupe-parking-460"
+ },
+ "1298645783": {
+  "date": "2026-12-17",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 17/12/2026 (murs 1 072 000 €, fonds 175 000 € en option)",
+  "_id": "lisses-123-commerce-ferme-salles-reception-300-places-chambres-terrain-22000-500"
+ },
+ "1298650262": {
+  "date": "2026-12-17",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 17/12/2026",
+  "_id": "saint-germain-laval-iad-merlange-grand-local-quai-dechargement-920"
+ },
+ "1298743804": {
+  "date": "2026-12-17",
+  "decision": "doublon",
+  "motif": "Paris 11e Evolis 320 m² 2 800 000 € : même description que paris11-richard-lenoir-murs-libres-verrieres-pmr-320",
+  "_id": "paris11-richard-lenoir-murs-libres-verrieres-pmr-320"
+ },
+ "1298699743": {
+  "date": "2026-12-17",
+  "decision": "doublon",
+  "motif": "Montreuil Evolis 250 m² 1 100 000 €, bâtiment indépendant près de Croix de Chavaux = montreuil-carnot-250",
+  "_id": "montreuil-carnot-250"
+ },
+ "1298691798": {
+  "date": "2026-12-17",
+  "decision": "doublon",
+  "motif": "Croissy-sur-Seine, Agence des Sablons, 159 m² Carrez, 787 000 €, même texte : republication de l'annonce du radar (ancien lien 1294764679 retiré)",
+  "_id": "croissy-sur-seine-centre-bureaux-commerciaux-reserve-8-places-159"
+ },
+ "1298649925": {
+  "date": "2026-12-17",
+  "decision": "doublon",
+  "motif": "iad Boissy-Saint-Léger 630 m² 620 000 € : même local (monte-charge, porte sectionnelle de plain-pied, étage de stockage) que l'annonce EOL 143753 du radar",
+  "_id": "boissy-saint-leger-eol-local-activite-rdc-330-mezzanine-stockage-630"
+ },
+ "1296286768": {
+  "date": "2026-12-17",
+  "decision": "ecartee",
+  "motif": "doublon possible : Saint-Ouen-l'Aumône 287 m² 469 000 € (iad, 6 lots en copropriété de 100 lots, ZA des Béthunes) proche de st-ouen-l-aumone-chateau-265 (265 m², 480 000 €) ; non ajouté, signalé"
  }
 }

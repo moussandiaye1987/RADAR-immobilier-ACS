@@ -222,6 +222,15 @@
       "les 2 candidates BureauxLocaux du jour à Villeneuve-le-Roi (GHT 360 m², DL Real Estate 600 m²) sont des biens différents"
      ],
      "conclusion": "statut laissé « probable » : aucune fiche de vente accessible"
+    },
+    "examen_2026-12-17": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--41900855 (HTTP 403, illisible)"
+     ],
+     "constat": "BureauxLocaux répond désormais HTTP 403 (serveur Akamai ; la veille il redirigeait vers loopnet.fr, refusé par le réseau) ; fiche du radar (SeLoger B&C) non consultée (CAPTCHA, non contourné). Aucune offre à Villeneuve-le-Roi ce jour sur Foncia, Laforêt, FNAIM, EOL ni ParuVendu. Recherche web : titres BureauxLocaux « Vente Local d'activités 1 467 m² » (41900855, 40845249, 971-1706771) et LoopNet 40845249 ; extraits seulement (1 196 m² d'activité + 271 m² de logement, prix 1 215 000 €, Ablon 980 m), aucune fiche ouverte.",
+     "concordances": [],
+     "ecarts": [],
+     "conclusion": "comparaison impossible sans fiche ouverte ; statut laissé « probable »"
     }
    }
   },
