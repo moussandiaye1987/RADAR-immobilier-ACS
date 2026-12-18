@@ -439,6 +439,17 @@
      "concordances": [],
      "ecarts": [],
      "conclusion": "comparaison impossible ; statut laissé « probable »"
+    },
+    "examen_2026-12-18": {
+     "fiches_ouvertes": [
+      "https://www.orpi.com/commerces-entreprises/annonce-vente-local-commercial-mareuil-les-meaux-77100-cdaec2c1-6c24-4591-94b2-a3613eba04b5/"
+     ],
+     "constat": "BureauxLocaux répond HTTP 403 (fiche 41482774 illisible) ; la recherche web du 18/12/2026 ne renvoie que l'extrait de la fiche BureauxLocaux retirée (Investisseur-Immo.fr, 1 847 m², 2 000 000 €). La seule fiche accessible trouvée à Mareuil-lès-Meaux (Orpi, ZAE La Hayette, 908 m², 795 000 €) est un autre bien, déjà sur le radar (mareuil-les-meaux-hayette-reception-908). Ventes ParuVendu, Foncia, Laforêt, FNAIM et EOL du jour : aucune offre Investisseur Immo à Mareuil-lès-Meaux.",
+     "concordances": [
+      "extrait du moteur de recherche seulement : même agence, même prix 2 000 000 €, même surface en titre 1 847 m² et même mention « deux cellules commerciales de 1 480 m² »"
+     ],
+     "ecarts": [],
+     "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
     }
    }
   },
