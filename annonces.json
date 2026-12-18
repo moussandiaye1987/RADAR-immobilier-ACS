@@ -1,5 +1,5 @@
 {
- "date": "17/12/2026",
+ "date": "18/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -28235,7 +28235,7 @@
    "occupe": false,
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796882656265,
    "vu": "2026-12-10",
    "typesDeclares": [
@@ -28270,7 +28270,7 @@
    "occupe": false,
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796882656265,
    "vu": "2026-12-10",
    "typesDeclares": [],
@@ -28302,7 +28302,7 @@
    "occupe": false,
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796882656265,
    "vu": "2026-12-10",
    "typesDeclares": [],
@@ -28355,7 +28355,7 @@
    "occupe": true,
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796882656265,
    "vu": "2026-12-10",
    "typesDeclares": [],
@@ -28385,7 +28385,7 @@
    "occupe": false,
    "erp": "verifier",
    "statut": "en_vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1796882656265,
    "vu": "2026-12-10",
    "typesDeclares": [],
@@ -30049,12 +30049,42 @@
    "ajoute": 1797487419749,
    "vu": "2026-12-17",
    "nature": "vente"
+  },
+  {
+   "_id": "chanteloup-en-brie-evolis-deux-locaux-commerciaux-angle-vitrines-477",
+   "titre": "Deux locaux commerciaux d'angle en pied d'immeuble, vitrines sur deux façades, 477 m² (Chanteloup-en-Brie)",
+   "ville": "Chanteloup-en-Brie",
+   "adresse": "",
+   "dept": "77",
+   "agence": "Evolis (Evolis Capital Markets)",
+   "ref": "2224506-0V",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1298782178A1KIIPVELCO",
+   "prix": 1300000,
+   "surface": 477,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « deux locaux commerciaux en pied d'immeuble » de 266 m² et 211 m² « proposées ensemble », « situation en angle et les vitrines sur deux façades » ; « 477 m² non divisibles » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "1 300 000 € (≈ 2 725 €/m²). Deux cellules commerciales en rez-de-chaussée d'immeuble, vendues ensemble, annoncées « Disponibilité : Immédiate » (aucune occupation citée). Copropriété probable (pied d'immeuble) : règlement, voisinage, stationnement et accessibilité à vérifier ; adresse et état (brut ou aménagé) non publiés. Ouverte et vérifiée le 18/12/2026 (ParuVendu, mise à jour du 18/12/2026).",
+   "analyseV": "Locaux commerciaux en pied d'immeuble, en angle avec vitrines (« vitrines sur deux façades »). Aucun classement ERP cité ; usage commercial (type M) probable, tout autre accueil du public (salle, culte) demanderait l'accord de la copropriété et un dossier ERP.",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nouveau": true,
+   "ajoute": 1797573796161,
+   "vu": "2026-12-18",
+   "nature": "vente"
   }
  ],
  "veille": {
-  "date": "17/12/2026",
+  "date": "18/12/2026",
   "statut": "ok",
-  "ajouts": 4,
-  "message": "Veille du 17/12/2026 : 4 nouvelles annonces vérifiées, 858 → 862 annonces : ancienne ferme avec 2 salles de réception (300 places) et 10 chambres à Lisses (types L et O déclarés), grand local d'activité de 920 m² à Saint-Germain-Laval, et deux immeubles de bureaux indépendants vendus occupés à Évry-Courcouronnes (639 et 460 m²). Fiches ParuVendu de nouveau lisibles. BureauxLocaux reste inaccessible (403, redirection vers LoopNet). Foncia, Laforêt, FNAIM et EOL relus sans nouveauté retenue."
+  "ajouts": 1,
+  "message": "Veille du 18/12/2026 : 1 nouvelle annonce vérifiée, 862 → 863 annonces : deux locaux commerciaux d'angle avec vitrines (477 m², 1,3 M€) à Chanteloup-en-Brie. BureauxLocaux reste inaccessible (HTTP 403, 3e jour) et la plupart des fiches ParuVendu sont de nouveau bloquées par un CAPTCHA (non contourné). Foncia, Laforêt, FNAIM et EOL relus sans autre nouveauté retenue."
  }
 }

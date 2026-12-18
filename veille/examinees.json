@@ -8896,5 +8896,37 @@
   "date": "2026-12-17",
   "decision": "ecartee",
   "motif": "doublon possible : Saint-Ouen-l'Aumône 287 m² 469 000 € (iad, 6 lots en copropriété de 100 lots, ZA des Béthunes) proche de st-ouen-l-aumone-chateau-265 (265 m², 480 000 €) ; non ajouté, signalé"
+ },
+ "1298782178": {
+  "date": "2026-12-18",
+  "decision": "retenue",
+  "motif": "ParuVendu Evolis : deux locaux commerciaux d'angle 266 + 211 m² vendus ensemble, 1 300 000 €, disponibilité immédiate",
+  "_id": "chanteloup-en-brie-evolis-deux-locaux-commerciaux-angle-vitrines-477"
+ },
+ "1296386845": {
+  "date": "2026-12-18",
+  "decision": "ecartee",
+  "motif": "Courtry (iad) : espace professionnel d'environ 100 m² + maison de 100 m² (logement) ; partie recevant du public < 150 m²"
+ },
+ "1298780510": {
+  "date": "2026-12-18",
+  "decision": "ecartee",
+  "motif": "Ozoir-la-Ferrière (SAFTI) : murs vendus occupés (bail jusqu'en 2032), surface non publiée, 198 000 €"
+ },
+ "108127": {
+  "date": "2026-12-18",
+  "decision": "doublon",
+  "motif": "EOL 77 108 127 L Serris 954 m², location ou vente 1 920 000 € HT : même bien que serris-activite-954 (BureauxLocaux, 954 m², 1 890 000 €, prix à 1,6 %)",
+  "_id": "serris-activite-954"
+ },
+ "13282": {
+  "date": "2026-12-18",
+  "decision": "ecartee",
+  "motif": "EOL 95 013 282 L Louvres 3 959 m² : bâtiment à construire (« PC non déposé », disponibilité 18 mois après accord), 7 423 125 € HT > 6 M€"
+ },
+ "52829739": {
+  "date": "2026-12-18",
+  "decision": "ecartee",
+  "motif": "FNAIM local professionnel Paris 1 372 m² à 7 900 000 € : prix > 6 M€"
  }
 }
