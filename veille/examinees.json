@@ -8928,5 +8928,92 @@
   "date": "2026-12-18",
   "decision": "ecartee",
   "motif": "FNAIM local professionnel Paris 1 372 m² à 7 900 000 € : prix > 6 M€"
+ },
+ "53297045": {
+  "date": "2026-12-19",
+  "decision": "retenue",
+  "motif": "FNAIM Melun 214 m², 636 000 € : murs loués à un cabinet dentaire (murs occupés)",
+  "_id": "melun-proprietes-privees-murs-cabinet-dentaire-occupe-garages-214"
+ },
+ "53297014": {
+  "date": "2026-12-19",
+  "decision": "retenue",
+  "motif": "FNAIM Savigny-le-Temple 240 m², 710 200 € : murs occupés par un cabinet dentaire",
+  "_id": "savigny-le-temple-proprietes-privees-murs-cabinet-dentaire-occupe-240"
+ },
+ "80089": {
+  "date": "2026-12-19",
+  "decision": "retenue",
+  "motif": "EOL 77 080 089 L Nanteuil-lès-Meaux 1 100 m², 1 220 000 € HT : bâtiment indépendant vendu occupé (bail 3/6/9)",
+  "_id": "nanteuil-les-meaux-eol-batiment-independant-activite-bureaux-occupe-1100"
+ },
+ "1298820626": {
+  "date": "2026-12-19",
+  "decision": "retenue",
+  "motif": "ParuVendu Lizy-sur-Ourcq 392 m², 275 000 € : murs d'une pharmacie louée (prix affiché inférieur à l'estimation du texte)",
+  "_id": "lizy-sur-ourcq-jauly-murs-pharmacie-loues-place-du-marche-392"
+ },
+ "1298789847": {
+  "date": "2026-12-19",
+  "decision": "retenue",
+  "motif": "ParuVendu Dourdan 250 m², 265 000 € : local professionnel polyvalent",
+  "_id": "dourdan-iad-local-professionnel-polyvalent-2-places-250"
+ },
+ "1298818669": {
+  "date": "2026-12-19",
+  "decision": "doublon",
+  "motif": "ParuVendu Serris Evolis 360 m² divisibles, 1 064 596 € : même bien que serris-parc-international-locaux-commerciaux-361 (même agence, même prix, même parc)",
+  "_id": "serris-parc-international-locaux-commerciaux-361"
+ },
+ "1298820625": {
+  "date": "2026-12-19",
+  "decision": "doublon",
+  "motif": "ParuVendu Coulommiers-Mouroux 790 m² (bâtiment de 700 m² au sol, 3 vitrines), 449 900 €, Jauly : doublon possible de mouroux-magasin-700-terrain-750 (FNAIM Cobel Immo, 750 m², 450 000 €) ; non ajouté, à confirmer",
+  "_id": "mouroux-magasin-700-terrain-750"
+ },
+ "1298789998": {
+  "date": "2026-12-19",
+  "decision": "ecartee",
+  "motif": "ParuVendu Paris 17e 220 m², 1 095 000 € : ensemble avec studio (logement), RDC d'environ 84 m², le reste en sous-sol"
+ },
+ "1298805987": {
+  "date": "2026-12-19",
+  "decision": "ecartee",
+  "motif": "ParuVendu Vincennes murs bar-brasserie 151 m² : prix incohérent (755 524 € affiché, 839 895 € FAI / 700 000 € HH dans le texte), loyer en cours ; à confirmer avant ajout"
+ },
+ "1298747024": {
+  "date": "2026-12-19",
+  "decision": "ecartee",
+  "motif": "ParuVendu Bagnolet 187 m² : plateau de bureaux au 2e étage"
+ },
+ "1298805985": {
+  "date": "2026-12-19",
+  "decision": "ecartee",
+  "motif": "ParuVendu Seine-Saint-Denis murs café-restaurant loués : surface et commune non publiées"
+ },
+ "1298805986": {
+  "date": "2026-12-19",
+  "decision": "ecartee",
+  "motif": "ParuVendu Paris murs commerciaux 120 m² < 150 m²"
+ },
+ "1295784190": {
+  "date": "2026-12-19",
+  "decision": "ecartee",
+  "motif": "ParuVendu Saint-Ouen marché Vernaison 136,5 m² au sol < 150 m²"
+ },
+ "1296416372": {
+  "date": "2026-12-19",
+  "decision": "ecartee",
+  "motif": "ParuVendu Émerainville restaurant buffet 960 m² : fonds de commerce seul"
+ },
+ "1297424156": {
+  "date": "2026-12-19",
+  "decision": "ecartee",
+  "motif": "ParuVendu Vaires-sur-Marne bar-brasserie 160 m² : cession de fonds de commerce"
+ },
+ "00636611": {
+  "date": "2026-12-19",
+  "decision": "ecartee",
+  "motif": "Foncia Pontoise immeuble 245 m², 699 000 € : immeuble d'habitation (5 logements, garage)"
  }
 }

@@ -231,6 +231,18 @@
      "concordances": [],
      "ecarts": [],
      "conclusion": "comparaison impossible sans fiche ouverte ; statut laissé « probable »"
+    },
+    "examen_2026-12-19": {
+     "fiches_ouvertes": [],
+     "recherche": "recherche web « Villeneuve-le-Roi local d'activités 1 196 m² vente 1 215 000 € BNP Paribas Real Estate »",
+     "constat": "seuls des extraits du moteur de recherche (BureauxLocaux 40845249 / 41900855, LoopNet 40845249) ; BureauxLocaux répond HTTP 403 (Akamai) et LoopNet est refusé par le réseau : aucune fiche lisible",
+     "concordances": [
+      "extraits : même agence (BNP Paribas Real Estate), 1 467 m² = 1 196 m² d'activité + 271 m² d'habitation, 1 215 000 €, hauteur environ 5 m"
+     ],
+     "ecarts": [
+      "même lot de 1 196 m² proposé aussi à la location (BureauxLocaux 39409530)"
+     ],
+     "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
     }
    }
   },
