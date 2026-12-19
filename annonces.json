@@ -1,5 +1,5 @@
 {
- "date": "18/12/2026",
+ "date": "19/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -28441,7 +28441,6 @@
    "occupe": false,
    "profil": "transformable",
    "notes": "3 000 000 € pour l'ensemble RDC + R+1 (≈ 1 983 €/m²) ; RDC seul 1 365 000 € (2 500 €/m²). Le site affiche « à partir de 3 000 006 € » ; je retiens le prix du texte. Offre « à la vente ou à la location » : vente à confirmer. Parking public cité à proximité (parking Mortes Fontaines). Ouverte et vérifiée le 11/12/2026 (BureauxLocaux).",
-   "nouveau": true,
    "ajoute": 1796969063027,
    "vu": "2026-12-11",
    "nature": "vente_ou_location"
@@ -28473,7 +28472,6 @@
    "occupe": false,
    "profil": "transformable",
    "notes": "429 416 € honoraires inclus (6 % TTC, 403 651 € hors honoraires), soit ≈ 2 426 €/m². Le texte écrit « 429 416 EUR HT + 85 883,20 EUR de TVA » : TVA en sus à confirmer. Livré brut, fluides en attente, vitrines à poser : tout l'aménagement reste à faire. Adresse et copropriété non publiées. Ouverte et vérifiée le 11/12/2026 (FNAIM).",
-   "nouveau": true,
    "ajoute": 1796969063027,
    "vu": "2026-12-11",
    "nature": "vente"
@@ -28514,7 +28512,6 @@
    "occupe": false,
    "profil": "transformable",
    "notes": "2 756 000 € honoraires inclus (4,9 % TTC, 2 622 334 € hors honoraires), soit ≈ 5 512 €/m². Niveau non précisé (le secteur des Olympiades est sur dalle) ; copropriété de 496 lots. Ouverte et vérifiée le 11/12/2026 (FNAIM).",
-   "nouveau": true,
    "ajoute": 1796969063027,
    "vu": "2026-12-11",
    "nature": "vente"
@@ -28544,7 +28541,6 @@
    "occupe": false,
    "profil": "transformable",
    "notes": "336 000 € (honoraires acquéreur 5 % HT), soit 1 600 €/m² ; taxe foncière 6 024 €/an. Le texte dit « R+1 » mais le tableau de la fiche dit « R-1 » : niveau à confirmer. Ouverte et vérifiée le 11/12/2026 (BureauxLocaux).",
-   "nouveau": true,
    "ajoute": 1796969063027,
    "vu": "2026-12-11",
    "nature": "vente"
@@ -28584,7 +28580,6 @@
    "occupe": false,
    "profil": "transformable",
    "notes": "758 500 € HT/HD, régime TVA (≈ 1 828 €/m² ; la fiche affiche 3 356 €/m², chiffre incohérent avec 415 m²) ; charges de copropriété 5 €/m², taxe foncière 28 €/m². Offre « à louer - à vendre » et disponibilité au 15/02/2027 : vente et occupation actuelle à confirmer. Lot distinct de bussy-saint-georges-leonard-de-vinci-local-activite-bureaux-354 (EOL 51315, 354 m²), dans la même ZAC. Ouverte et vérifiée le 11/12/2026 (EOL).",
-   "nouveau": true,
    "ajoute": 1796969063027,
    "vu": "2026-12-11",
    "nature": "vente_ou_location"
@@ -30079,12 +30074,179 @@
    "ajoute": 1797573796161,
    "vu": "2026-12-18",
    "nature": "vente"
+  },
+  {
+   "_id": "melun-proprietes-privees-murs-cabinet-dentaire-occupe-garages-214",
+   "titre": "Murs professionnels de 214 m² loués à un cabinet dentaire, avec deux garages et un box (Melun)",
+   "ville": "Melun",
+   "adresse": "",
+   "dept": "77",
+   "agence": "Propriétés Privées (Guy Mani) via FNAIM",
+   "ref": "53297045 (mandat 473284)",
+   "url": "https://www.fnaim.fr/annonce-immobiliere/53297045/17-acheter-localcommercial-melun-77000.htm",
+   "prix": 636000,
+   "surface": 214,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « murs professionnels loués à un cabinet dentaire bien établi à MELUN » ; « Le bâtiment fait 214 m² avec également deux garages et un box » ; type et catégorie ERP non cités",
+   "erpSource": "« ces murs professionnels loués à un cabinet dentaire bien établi à MELUN » — https://www.fnaim.fr/annonce-immobiliere/53297045/17-acheter-localcommercial-melun-77000.htm",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "636 000 € (≈ 2 970 €/m²), honoraires à la charge du vendeur ; loyer annuel perçu 42 000 € HT, charges 4 800 €/an : murs vendus occupés, aucun usage possible avant la fin du bail. Adresse non publiée ; « aucun travaux à prévoir ». Ouverte et vérifiée le 19/12/2026 (FNAIM, Propriétés Privées).",
+   "analyseV": "Bâtiment de 214 m² occupé par un cabinet dentaire en activité (établissement de soins, type U déclaré par l'activité). Aucun classement ERP cité ; un autre accueil du public supposerait la fin du bail et un dossier ERP.",
+   "nouveau": true,
+   "ajoute": 1797660466768,
+   "vu": "2026-12-19",
+   "typesDeclares": [
+    "U"
+   ],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "savigny-le-temple-proprietes-privees-murs-cabinet-dentaire-occupe-240",
+   "titre": "Murs professionnels de 240 m² occupés par un cabinet dentaire (Savigny-le-Temple)",
+   "ville": "Savigny-le-Temple",
+   "adresse": "",
+   "dept": "77",
+   "agence": "Propriétés Privées (Guy Mani) via FNAIM",
+   "ref": "53297014 (mandat 473283)",
+   "url": "https://www.fnaim.fr/annonce-immobiliere/53297014/17-acheter-localcommercial-savigny-le-temple-77176.htm",
+   "prix": 710200,
+   "surface": 240,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « murs professionnels occupés par un cabinet dentaire de bonne réputation » ; « Le bâtiment fait 240 m² » ; type et catégorie ERP non cités",
+   "erpSource": "« ces murs professionnels occupés par un cabinet dentaire de bonne réputation » — https://www.fnaim.fr/annonce-immobiliere/53297014/17-acheter-localcommercial-savigny-le-temple-77176.htm",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "710 200 € (≈ 2 960 €/m²), honoraires à la charge du vendeur ; loyer annuel perçu 43 200 € HT, charges 4 800 €/an : murs vendus occupés. Adresse non publiée. Même mandataire que les murs de Melun (214 m²), biens distincts. Ouverte et vérifiée le 19/12/2026 (FNAIM, Propriétés Privées).",
+   "analyseV": "Bâtiment de 240 m² occupé par un cabinet dentaire en activité (type U déclaré par l'activité). Aucun classement ERP cité ; usage par l'acquéreur subordonné à la fin du bail.",
+   "nouveau": true,
+   "ajoute": 1797660466768,
+   "vu": "2026-12-19",
+   "typesDeclares": [
+    "U"
+   ],
+   "typesPotentiels": [],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "nanteuil-les-meaux-eol-batiment-independant-activite-bureaux-occupe-1100",
+   "titre": "Bâtiment indépendant d'activité et bureaux de 1 100 m², vendu occupé, ZAC de la Foulée (Nanteuil-lès-Meaux)",
+   "ville": "Nanteuil-lès-Meaux",
+   "adresse": "ZAC de la Foulée",
+   "dept": "77",
+   "agence": "EOL (DILS)",
+   "ref": "77 080 089 L",
+   "url": "https://www.eol.fr/annonce-80089-activites-bureaux-nanteuil-les-meaux-77.html",
+   "prix": 1220000,
+   "surface": 1100,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « bâtiment indépendant de 1 100 m² avec bureaux d'accompagnement » ; activité/entrepôt 810 m² en rez-de-chaussée, bureaux 290 m² ; hauteur « de 5,60 à 6,50 m », accès de plain-pied, hall d'accueil, salle de réunion ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "1 220 000 € HT/HD (≈ 1 109 €/m²), « VENTE INVESTISSEUR » : « Locataire en place avec un bail commercial 3/6/9 », prise d'effet août 2025, activité industrie alimentaire, loyer 99 963 € HT/HC (rentabilité brute 8,2 %), taxe foncière 13 865 €. Parkings VL et PL, site clos. Usage par l'acquéreur impossible avant la fin du bail ; zone d'activités (PLU) à vérifier pour tout accueil du public. Ouverte et vérifiée le 19/12/2026 (EOL).",
+   "analyseV": "Bâtiment d'activité indépendant vendu occupé (bail 3/6/9 depuis 2025). Aucun classement ERP cité ; grand volume de plain-pied avec hauteur, mais tout accueil du public demanderait la libération des locaux, un changement d'usage et un dossier ERP.",
+   "nouveau": true,
+   "ajoute": 1797660466768,
+   "vu": "2026-12-19",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "lizy-sur-ourcq-jauly-murs-pharmacie-loues-place-du-marche-392",
+   "titre": "Murs d'une pharmacie louée sur la place du marché, bâtiment de 392 m² dont 140 m² vacants (Lizy-sur-Ourcq)",
+   "ville": "Lizy-sur-Ourcq",
+   "adresse": "69 rue Jean Jaurès, 77440 Lizy-sur-Ourcq",
+   "dept": "77",
+   "agence": "Jauly Immobilier Pro",
+   "ref": "VP446-JAULY (mandat ParuVendu 1298820626)",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1298820626A1KIIPVELCO",
+   "prix": 275000,
+   "surface": 392,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « murs d'une pharmacie installée depuis 2009 » ; « La boutique est de plain-pied, avec 11 m de vitrine. Elle est conforme ERP et PMR » ; « Bâtiment de 392 m² au total, dont 258 m² exploités » ; type et catégorie ERP non cités",
+   "erpSource": "« Murs commerciaux loués à une pharmacie » ; « Elle est conforme ERP et PMR » — https://www.paruvendu.fr/t/vente-local-commercial/1298820626A1KIIPVELCO",
+   "profil": "transformable",
+   "parking": "proximite",
+   "transports": [
+    {
+     "mode": "Transilien",
+     "ligne": "P",
+     "station": "Lizy-sur-Ourcq",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "275 000 € (≈ 700 €/m²) affichés, alors que le texte estime la valeur « entre 320 000 € et 350 000 € » : prix à confirmer. Loyer 32 378 € HT/an (rentabilité nette annoncée 9 %) ; un local d'environ 134-140 m² avec cour, réservé au bailleur et non loué, peut être exploité. Étage : cabinet de toilette et « chambre de garde » ; parking municipal commun. Ouverte et vérifiée le 19/12/2026 (ParuVendu, mise à jour du 19/12/2026).",
+   "analyseV": "Murs d'une pharmacie en activité (commerce, type M déclaré par l'activité), boutique de plain-pied « conforme ERP et PMR » selon l'annonce (catégorie non citée). Murs vendus occupés ; seul le local vacant d'environ 140 m² serait disponible, sous réserve d'un dossier ERP propre.",
+   "nouveau": true,
+   "ajoute": 1797660466768,
+   "vu": "2026-12-19",
+   "typesDeclares": [
+    "M"
+   ],
+   "typesPotentiels": [
+    "L",
+    "X"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "dourdan-iad-local-professionnel-polyvalent-2-places-250",
+   "titre": "Local professionnel polyvalent de 250 m² dans un ensemble rénové, 2 places privatives (Dourdan)",
+   "ville": "Dourdan",
+   "adresse": "",
+   "dept": "91",
+   "agence": "iad France (Natalia Chitanu)",
+   "ref": "2181044 (ParuVendu 1298789847)",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1298789847A1KIIPVELCO",
+   "prix": 265000,
+   "surface": 250,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « local professionnel de 250 m² » « au cœur d'un ensemble immobilier rénové, accueillant déjà plusieurs entreprises » ; « Activité artisanale, commerciale, industrielle, stockage professionnel » ; triphasé, « WC à installer » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "265 000 € (≈ 1 060 €/m²), honoraires à la charge du vendeur. Lot en copropriété (règlement à consulter), deux places de stationnement extérieures privatives, WC à installer. Adresse, niveau et hauteur non publiés : accessibilité et destination à vérifier. Ouverte et vérifiée le 19/12/2026 (ParuVendu, mise à jour du 19/12/2026).",
+   "analyseV": "Local professionnel à aménager, sans classement ERP cité. Volume polyvalent annoncé ; tout accueil du public demanderait sanitaires, accessibilité et accord de la copropriété.",
+   "nouveau": true,
+   "ajoute": 1797660466768,
+   "vu": "2026-12-19",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "vente"
   }
  ],
  "veille": {
-  "date": "18/12/2026",
+  "date": "19/12/2026",
   "statut": "ok",
-  "ajouts": 1,
-  "message": "Veille du 18/12/2026 : 1 nouvelle annonce vérifiée, 862 → 863 annonces : deux locaux commerciaux d'angle avec vitrines (477 m², 1,3 M€) à Chanteloup-en-Brie. BureauxLocaux reste inaccessible (HTTP 403, 3e jour) et la plupart des fiches ParuVendu sont de nouveau bloquées par un CAPTCHA (non contourné). Foncia, Laforêt, FNAIM et EOL relus sans autre nouveauté retenue."
+  "ajouts": 5,
+  "message": "Veille du 19/12/2026 : 5 nouvelles annonces vérifiées, 863 → 868 annonces : murs occupés de deux cabinets dentaires (Melun 214 m², Savigny-le-Temple 240 m²), d'une pharmacie à Lizy-sur-Ourcq (392 m²) et d'un bâtiment d'activité à Nanteuil-lès-Meaux (1 100 m²), et un local professionnel à Dourdan (250 m²). BureauxLocaux reste inaccessible (HTTP 403, 4e jour) ; ParuVendu de nouveau lisible. Foncia, Laforêt, FNAIM et EOL relus."
  }
 }
