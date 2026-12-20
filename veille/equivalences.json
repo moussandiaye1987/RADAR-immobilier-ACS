@@ -462,6 +462,17 @@
      ],
      "ecarts": [],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-12-20": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774"
+     ],
+     "constat": "la fiche 41482774 répond HTTP 403 (BureauxLocaux bloqué depuis le 16/12) ; recherche web du 20/12/2026 : seuls l'extrait de cette fiche (1 847 m², 2 000 000 €, honoraires 5 % HT) et un texte de l'agence (« deux cellules commerciales de 1480 m² ») ; aucune autre fiche accessible",
+     "concordances": [
+      "extrait du moteur de recherche seulement : même agence (Investisseur Immo), même prix 2 000 000 €, même surface en titre 1 847 m² et même incohérence « 1480 m² »"
+     ],
+     "ecarts": [],
+     "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
     }
    }
   },
