@@ -9015,5 +9015,72 @@
   "date": "2026-12-19",
   "decision": "ecartee",
   "motif": "Foncia Pontoise immeuble 245 m², 699 000 € : immeuble d'habitation (5 logements, garage)"
+ },
+ "1296518566": {
+  "date": "2026-12-20",
+  "decision": "retenue",
+  "motif": "ParuVendu Maurepas Yfimo bâtiment tertiaire indépendant 6 000 m², 4 650 000 € HT",
+  "_id": "maurepas-yfimo-batiment-independant-tertiaire-activite-pariwest-6000"
+ },
+ "1298828487": {
+  "date": "2026-12-20",
+  "decision": "retenue",
+  "motif": "ParuVendu Paris 11e iad loft/atelier 207 m² avec commercialité, 1 460 000 €",
+  "_id": "paris11-iad-loft-atelier-commercialite-verriere-3-niveaux-207"
+ },
+ "1297586080": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "ParuVendu Rosny-sous-Bois entrepôt 410 m² : fonds de commerce seul (bail 3/6/9)"
+ },
+ "1298855217": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "ParuVendu Paris 5e local 27 m² Carrez < 150 m²"
+ },
+ "1285899316": {
+  "date": "2026-12-20",
+  "decision": "doublon",
+  "motif": "ParuVendu Flins-sur-Seine Yfimo programme neuf cellules 914 m², 1 508 100 € HT : doublon possible de flins-sur-seine-chevries-886 (même commune, programme neuf, surface à 3,2 %), parc en construction"
+ },
+ "1298828583": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "ParuVendu Villemomble tabac-bar 233 m² : fonds de commerce avec logement"
+ },
+ "1296483233": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "ParuVendu Paris 20e notaires : deux lots de 74,15 et 140,09 m² (< 150 m² chacun), prix affiché 810 420 € incohérent avec 500 000 + 780 000 €"
+ },
+ "1295784149": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "ParuVendu Saint-Ouen marché Vernaison 108,77 m² au sol < 150 m²"
+ },
+ "1294482462": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "ParuVendu Gennevilliers restaurant 210 m² : fonds de commerce (avec 3 logements au bail)"
+ },
+ "00851786": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "Foncia Melun immeuble 241 m² : immeuble de rapport loué (logements)"
+ },
+ "00840696": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "Foncia Épinay-sur-Seine immeuble 260 m² : immeuble de rapport 6 lots"
+ },
+ "00671455": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "Foncia Corbeil-Essonnes immeuble 336 m² : 4 appartements + 1 local, loué"
+ },
+ "00783713": {
+  "date": "2026-12-20",
+  "decision": "ecartee",
+  "motif": "Foncia Viry-Châtillon immeuble 247 m² : immeuble d'habitation"
  }
 }
