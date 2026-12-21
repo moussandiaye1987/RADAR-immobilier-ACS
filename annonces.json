@@ -1,5 +1,5 @@
 {
- "date": "20/12/2026",
+ "date": "21/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -28952,7 +28952,6 @@
     "N",
     "U"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -28984,7 +28983,6 @@
    "typesPotentiels": [
     "L"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29039,7 +29037,6 @@
     "T",
     "X"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29078,7 +29075,6 @@
     "L",
     "X"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29125,7 +29121,6 @@
     "W",
     "X"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29158,7 +29153,6 @@
     "W",
     "X"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29189,7 +29183,6 @@
     "M",
     "N"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29221,7 +29214,6 @@
     "W",
     "X"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29260,7 +29252,6 @@
     "U",
     "W"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29300,7 +29291,6 @@
     "W",
     "X"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29332,7 +29322,6 @@
     "W",
     "X"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -29363,7 +29352,6 @@
     "L",
     "X"
    ],
-   "nouveau": true,
    "ajoute": 1797141957777,
    "vu": "2026-12-13",
    "profil": "transformable",
@@ -30307,12 +30295,116 @@
     "X"
    ],
    "nature": "vente"
+  },
+  {
+   "_id": "courbevoie-fk-murs-commerciaux-loues-acces-independant-1078",
+   "titre": "Murs commerciaux loués : surface commerciale utile de 1 078 m² avec accès indépendant sur rue (Courbevoie)",
+   "ville": "Courbevoie",
+   "adresse": "",
+   "dept": "92",
+   "agence": "F.K. Immobilier (FNAIM)",
+   "ref": "FNAIM 52010391",
+   "url": "https://www.fnaim.fr/annonce-immobiliere/52010391/17-acheter-localcommercial-courbevoie-92400.htm",
+   "prix": null,
+   "surface": 1078,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « surface commerciale utile de 1078m2 développée à la vente » ; « accès indépendant sur rue » ; « Vitrine de 2.5 mètre linéaire » ; « Locataire en place depuis octobre 2013 » ; activité du locataire, type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Transilien",
+     "ligne": "L",
+     "station": "Courbevoie",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "Prix non publié sur la fiche FNAIM (à demander à l'agence) ; murs vendus loués : « Loyer brut HT annuel : 126 000 EUR », « Locataire en place depuis octobre 2013 à jour de ses loyers ». Placement, pas une occupation directe : l'usage recevant du public dépend du bail en cours. DPE C. Bus 167, 175 et 275 (arrêt Place Mermoz) cités. Ouverte et vérifiée le 21/12/2026 (FNAIM).",
+   "analyseV": "Grande surface commerciale avec accès indépendant sur rue, vendue occupée. Activité du locataire et classement ERP non cités : à demander, de même que la répartition des niveaux et la fin du bail.",
+   "nouveau": true,
+   "ajoute": 1797833119748,
+   "vu": "2026-12-21",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "maisons-alfort-citya-grand-local-avenue-passante-2-niveaux-273",
+   "titre": "Grand local de 273 m² sur 2 niveaux (195,68 m² au RDC) sur une avenue passante (Maisons-Alfort)",
+   "ville": "Maisons-Alfort",
+   "adresse": "",
+   "dept": "94",
+   "agence": "Citya Laxe Immobilier",
+   "ref": "mandat 855 (ParuVendu 1298466457)",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1298466457A1KIIPVELCO",
+   "prix": 999000,
+   "surface": 273,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un grand local dans l'une des avenues les plus passantes de la ville » ; « 195.68 m² au rez de chaussée et 77,75 m² à l'étage » ; « une belle hauteur sous plafond pour le rez de chaussée » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "999 000 € (≈ 3 660 €/m²), honoraires non précisés sur la fiche ; en exclusivité. 195,68 m² au rez-de-chaussée avec belle hauteur sous plafond, plus 77,75 m² à l'étage. Occupation, destination, copropriété et accessibilité non précisées : à vérifier. Annonce mise à jour le 10/12/2026 ; ouverte et vérifiée le 21/12/2026 (ParuVendu). Distinct des biens du radar à Maisons-Alfort (340, 480 et 1 000 m²).",
+   "analyseV": "Local commercial en pied d'immeuble sur une avenue passante, avec un rez-de-chaussée de près de 196 m² sous belle hauteur. Classement ERP non cité : accès du public, dégagements et règlement de copropriété à vérifier.",
+   "nouveau": true,
+   "ajoute": 1797833119748,
+   "vu": "2026-12-21",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "U",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "buc-yfimo-batiment-independant-bureaux-activite-30-places-1232",
+   "titre": "Bâtiment indépendant mixte bureaux / activité de 1 232 m² sur 2 200 m² de terrain, 30 places (Buc)",
+   "ville": "Buc",
+   "adresse": "",
+   "dept": "78",
+   "agence": "Yfimo",
+   "ref": "78_1616 (ParuVendu 1296518552)",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1296518552A1KIIPVELCO",
+   "prix": 1700000,
+   "surface": 1232,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « bâtiment indépendant de 1 232 m² » ; « 636 m² de bureaux, répartis entre espaces cloisonnés et open-space » ; « 361 m² de surfaces d'activité en rez-de-chaussée » ; « Le bien comprend également un appartement » ; « 30 places de stationnement extérieures » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "1 700 000 € net vendeur (≈ 1 380 €/m²). Bâtiment indépendant rénové entre 2016 et 2022 (toitures isolées, électricité, plomberie, climatisation, chaudières gaz), désamianté en 2016, site clos et sécurisé, divisible en plusieurs lots. Comprend un appartement : un usage recevant du public suppose de séparer ce logement. Occupation non précisée. Bien distinct de buc-fourny-1203 (Arthur Loyd, locaux en copropriété) et de buc-rue-audemars-1470. Annonce mise à jour le 21/12/2026 ; ouverte et vérifiée le 21/12/2026 (ParuVendu).",
+   "analyseV": "Bâtiment indépendant avec parking sur site et surfaces d'activité au rez-de-chaussée : configuration favorable à l'accueil du public. Classement ERP non cité ; destination des bureaux, logement intégré et accessibilité à vérifier.",
+   "nouveau": true,
+   "ajoute": 1797833119748,
+   "vu": "2026-12-21",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nature": "vente"
   }
  ],
  "veille": {
-  "date": "20/12/2026",
+  "date": "21/12/2026",
   "statut": "ok",
-  "ajouts": 2,
-  "message": "Veille du 20/12/2026 : 2 nouvelles annonces vérifiées, 868 → 870 annonces : bâtiment tertiaire et d'activité indépendant de 6 000 m² à Maurepas (zone Pariwest) et loft / atelier avec commercialité de 207 m² à Paris 11e. BureauxLocaux reste inaccessible (HTTP 403, 5e jour) ; ParuVendu affiche de nouveau un CAPTCHA sur une partie des fiches. Foncia, Laforêt, FNAIM et EOL relus sans nouveauté retenue."
+  "ajouts": 3,
+  "message": "Veille du 21/12/2026 : 3 nouvelles annonces vérifiées, 870 → 873 annonces : murs commerciaux loués de 1 078 m² à Courbevoie (prix non publié), grand local de 273 m² à Maisons-Alfort et bâtiment indépendant bureaux/activité de 1 232 m² à Buc. BureauxLocaux reste inaccessible (HTTP 403, 6e jour) ; ParuVendu renvoie de nombreux liens du radar vers un CAPTCHA. Foncia, Laforêt, FNAIM et EOL relus."
  }
 }

@@ -243,6 +243,20 @@
       "même lot de 1 196 m² proposé aussi à la location (BureauxLocaux 39409530)"
      ],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-12-21": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--971-1706771 (HTTP 403)",
+      "https://www.loopnet.com/Listing/Villeneuve-le-Roi/40845249/ (refusé par le réseau)"
+     ],
+     "constat": "fiches accessibles introuvables : BureauxLocaux répond HTTP 403 et LoopNet est refusé par le réseau ; seul l'extrait du moteur de recherche est lisible",
+     "concordances": [
+      "d'après l'extrait : même agence (BNP Paribas Real Estate), même prix 1 215 000 €, même surface 1 467 m² = 1 196 m² d'activité + 271 m² de logement, hauteur ≈ 5 m"
+     ],
+     "ecarts": [
+      "aucun visible ; une annonce GHT Immo au même prix concerne un entrepôt de 360 m² (autre bien)"
+     ],
+     "conclusion": "fiche non ouverte : statut laissé « probable »"
     }
    }
   },

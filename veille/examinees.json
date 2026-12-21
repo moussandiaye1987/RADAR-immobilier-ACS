@@ -9082,5 +9082,248 @@
   "date": "2026-12-20",
   "decision": "ecartee",
   "motif": "Foncia Viry-Châtillon immeuble 247 m² : immeuble d'habitation"
+ },
+ "fnaim-52010391": {
+  "date": "2026-12-21",
+  "decision": "retenue",
+  "motif": "ajoutée au radar (FNAIM Courbevoie 1 078 m², murs loués, prix non publié)",
+  "_id": "courbevoie-fk-murs-commerciaux-loues-acces-independant-1078"
+ },
+ "1298466457": {
+  "date": "2026-12-21",
+  "decision": "retenue",
+  "motif": "ajoutée au radar (ParuVendu Maisons-Alfort 273 m², Citya)",
+  "_id": "maisons-alfort-citya-grand-local-avenue-passante-2-niveaux-273"
+ },
+ "1296518552": {
+  "date": "2026-12-21",
+  "decision": "retenue",
+  "motif": "ajoutée au radar (ParuVendu Buc 1 232 m², Yfimo 78_1616)",
+  "_id": "buc-yfimo-batiment-independant-bureaux-activite-30-places-1232"
+ },
+ "fnaim-53251719": {
+  "date": "2026-12-21",
+  "decision": "doublon",
+  "motif": "FNAIM Montreuil 310 m² (Vesta, 898 000 €) : republication de montreuil-ancienne-tannerie-atelier-plain-pied-310 (même agence, même atelier de plain-pied de 310 m², même permis 590 m² ; prix 990 000 → 898 000 €)",
+  "_id": "montreuil-ancienne-tannerie-atelier-plain-pied-310"
+ },
+ "1298783714": {
+  "date": "2026-12-21",
+  "decision": "doublon",
+  "motif": "ParuVendu Neuilly-sur-Seine murs loués boulangerie 270 m² (Century 21, 1 482 161 €) : même bien que neuilly-sur-seine-murs-commerciaux-loues-boutique-angle-labo-260 (prix hors honoraires 1 400 000 €, boulangerie, angle, hors copropriété)",
+  "_id": "neuilly-sur-seine-murs-commerciaux-loues-boutique-angle-labo-260"
+ },
+ "1298811482": {
+  "date": "2026-12-21",
+  "decision": "doublon",
+  "motif": "doublon possible : ParuVendu SAFTI « proche Pontoise » murs bar-tabac-brasserie loués 260 m², loyer 4 100 €/mois, 674 000 € ; pontoise-centre-murs-brasserie-restaurant-extraction-3-garages-250 a le même loyer (4 100 €/mois) et un prix voisin ; non ajouté",
+  "_id": "pontoise-centre-murs-brasserie-restaurant-extraction-3-garages-250"
+ },
+ "eol-146123": {
+  "date": "2026-12-21",
+  "decision": "doublon",
+  "motif": "doublon possible : EOL Maurepas Pariwest 5 400 m² sur 12 000 m² de terrain, 4 800 000 € HT, vente ou location, 2 000 m² loués à Lenôtre ; même zone, même terrain de 12 000 m², HSP 7-7,5 m, sprinklers que maurepas-yfimo-batiment-independant-tertiaire-activite-pariwest-6000 (6 000 m², 4 650 000 €) ; non ajouté",
+  "_id": "maurepas-yfimo-batiment-independant-tertiaire-activite-pariwest-6000"
+ },
+ "eol-151079": {
+  "date": "2026-12-21",
+  "decision": "doublon",
+  "motif": "EOL Villepinte 1 160 m² (« A louer » / « à la vente ») = lot RDC de 610 m² déjà sur le radar (villepinte-paris-nord-2-eol-batiment-independant-bureaux-rdc-610) + 550 m² à l'étage",
+  "_id": "villepinte-paris-nord-2-eol-batiment-independant-bureaux-rdc-610"
+ },
+ "eol-89569": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Villepinte 550 m² : activité/entrepôt au 1er étage, copropriété"
+ },
+ "eol-152027": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Collégien messagerie 7 050 m², 14 000 000 € (> 6 M€), location ou vente"
+ },
+ "eol-12361": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Tremblay-en-France 5 284 m², 7 400 000 € (> 6 M€), location ou vente"
+ },
+ "eol-148855": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Saint-Ouen-l'Aumône entrepôt 4 225 m², 7 500 000 € (> 6 M€)"
+ },
+ "eol-97176": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Évry-Courcouronnes 388 m² : plateau de bureaux au 4e étage"
+ },
+ "eol-18808": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Servon 3 317 m² : « à la location, dans le cadre d'une offre pour investisseur », nature ambiguë"
+ },
+ "eol-119047": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Ris-Orangis 925 m² : local congélation à quais, non indépendant"
+ },
+ "eol-107859": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Limeil-Brévannes 594 m² : locaux neufs en VEFA, bureaux à l'étage"
+ },
+ "eol-106138": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Saint-Pierre-du-Perray : programme neuf de 4 cellules dès 457 m² (déjà écarté : à construire)"
+ },
+ "eol-146045": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Trappes 261 m² : programme proposé à la location, prix au m²"
+ },
+ "eol-142931": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Bondoufle 474 m² : VEFA"
+ },
+ "eol-135203": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Fontenay-Trésigny 522 m² : location ou vente, prix au m²"
+ },
+ "eol-128639": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Gentilly 179 m² : plateau de bureaux en R+2"
+ },
+ "eol-107277": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Serris food court 176 m² : « A louer », programme"
+ },
+ "eol-132527": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Moissy-Cramayel 439 m² : programme neuf en VEFA (déjà écarté)"
+ },
+ "eol-112073": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Buchelay 683 m² : lot d'un bâtiment de 1 989 m² divisible (déjà écarté)"
+ },
+ "eol-143203": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Ivry-sur-Seine parc d'activités, lots dès 666 m² « proposés à la location »"
+ },
+ "eol-106035": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Persan 1 480 m² : entrepôt neuf de stockage à quai (déjà écarté)"
+ },
+ "eol-103333": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Tremblay-en-France 3 537 m² : cellule logistique non indépendante à quais (déjà écartée)"
+ },
+ "eol-145243": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Pontault-Combault 609 m² : lot d'un programme de cellules ; lot de 305 m² déjà sur le radar"
+ },
+ "eol-106179": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "EOL Malakoff 787 m² : même bâtiment que malakoff-voltaire-796 (vente des parts de SCI)"
+ },
+ "laforet-52550810": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Laforêt Morsang-sur-Orge 267 m² : bureaux au 1er étage"
+ },
+ "laforet-52621863": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Laforêt Noisy-le-Grand 200 m² : maison bourgeoise (5 chambres)"
+ },
+ "laforet-53012498": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Laforêt Corbeil-Essonnes 203 m² : restaurant de 80 m² + logement 71 m² + combles"
+ },
+ "laforet-52605959": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Laforêt Châtenay-Malabry : parcelle de 739 m² avec local d'activité à conserver ou démolir, surface bâtie non publiée"
+ },
+ "laforet-52481666": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Laforêt Issy-les-Moulineaux 201 m² : local d'activité au 1er étage"
+ },
+ "laforet-21586891": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Laforêt Fontenay-aux-Roses : 4 locaux occupés de 52 à 104 m² (< 150 m² chacun)"
+ },
+ "laforet-53027829": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Laforêt Les Lilas 300 m² : boutique + 2 étages et combles d'habitation"
+ },
+ "fnaim-53254111": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "FNAIM Paris 12e 450 m² : location (15 000 € HT HC/mois)"
+ },
+ "fnaim-51792740": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "FNAIM Villiers-sur-Marne : fonds de commerce (120 m²)"
+ },
+ "fnaim-52960890": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "FNAIM Saint-Maur 264 m² : reprise d'une entreprise de miroiterie (fonds), 110 000 €"
+ },
+ "fnaim-51680610": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "FNAIM Seine-Saint-Denis 389 m² : commune non publiée, garage automobile loué + maison louée"
+ },
+ "foncia-00768586": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Foncia Paris 19e atelier d'artiste : 132,06 m² (151,27 m² au sol), occupé"
+ },
+ "foncia-00793085": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Foncia Les Pavillons-sous-Bois : micro-immeuble mixte (3 logements), surface du local non publiée"
+ },
+ "foncia-immeubles-2026-12-21": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "Foncia immeubles de rapport ou d'habitation : Champigny 00895400, Groslay 00877949, Chevilly-Larue 00867566, Houilles 00837051, Gonesse 00867712, Noisy-le-Grand 00835691, Champs-sur-Marne 00835690, Ivry 00816281, Sainte-Geneviève 00771069, Le Port-Marly 00787593, Jouars-Pontchartrain 00617771, Le Pecq 00492092, Louveciennes 00406405, Pierrefitte 00808365, Corbeil 00765982, Épinay 00878335"
+ },
+ "1296518567": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "ParuVendu Achères (Yfimo 78_1678) : 3 cellules de 60 m² + 30 m² de mezzanine en copropriété"
+ },
+ "1292565290": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "ParuVendu Méry-sur-Oise 300 m² : murs indissociables du fonds, restaurant 149 m² + logement 150 m²"
+ },
+ "1288611475": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "ParuVendu Viry-Châtillon entrepôt : surfaces incohérentes (225 + 210 m² contre 740 m²), vente ou location par cellule"
+ },
+ "1292565388": {
+  "date": "2026-12-21",
+  "decision": "ecartee",
+  "motif": "ParuVendu Provins restaurant 718 m² : fonds de commerce"
  }
 }
