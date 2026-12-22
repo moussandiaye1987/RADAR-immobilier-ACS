@@ -487,6 +487,17 @@
      ],
      "ecarts": [],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-12-22": {
+     "fiches_ouvertes": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774"
+     ],
+     "constat": "la fiche 41482774 répond toujours HTTP 403 ; aucune annonce de Mareuil-lès-Meaux sur Geolocaux (page de la commune : seulement deux biens de Meaux) ; recherche web du 22/12/2026 : extrait de la même fiche seulement",
+     "concordances": [
+      "extrait du moteur de recherche seulement : même agence (Investisseur Immo), même prix 2 000 000 €, même surface en titre 1 847 m², même incohérence « 1 480 m² »"
+     ],
+     "ecarts": [],
+     "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
     }
    }
   },

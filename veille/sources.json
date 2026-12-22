@@ -51,7 +51,7 @@
    "94": "val-de-marne-94",
    "95": "val-d-oise-95"
   },
-  "remarque": "La page « ile-de-france » répond en erreur 500 : chercher par département."
+  "remarque": "La page « ile-de-france » répond en erreur 500. Au 22/12/2026, seule la page de Paris (pagination /page-N/) affiche ses annonces ; les pages des 7 autres départements n'affichent que des liens. Lire alors les pages de communes, dont les liens /vente/local-commercial/{commune}-{cp}/ figurent sur la page du département et sur sa page /villes. Les fiches /annonce/…-<numero>.html donnent agence, référence, surfaces par niveau et ancienneté de la mise à jour."
  },
  "paruvendu": {
   "acces": "ok",

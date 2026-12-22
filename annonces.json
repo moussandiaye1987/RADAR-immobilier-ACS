@@ -1,5 +1,5 @@
 {
- "date": "21/12/2026",
+ "date": "22/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -29386,7 +29386,6 @@
     "X"
    ],
    "nature": "vente",
-   "nouveau": true,
    "ajoute": 1797228259550,
    "vu": "2026-12-14"
   },
@@ -29426,7 +29425,6 @@
     "X"
    ],
    "nature": "vente",
-   "nouveau": true,
    "ajoute": 1797228259550,
    "vu": "2026-12-14"
   },
@@ -29458,7 +29456,6 @@
     "W"
    ],
    "nature": "vente_ou_location",
-   "nouveau": true,
    "ajoute": 1797228259550,
    "vu": "2026-12-14"
   },
@@ -29491,7 +29488,6 @@
     "X"
    ],
    "nature": "vente",
-   "nouveau": true,
    "ajoute": 1797228259550,
    "vu": "2026-12-14"
   },
@@ -29524,7 +29520,6 @@
     "X"
    ],
    "nature": "vente",
-   "nouveau": true,
    "ajoute": 1797228259550,
    "vu": "2026-12-14"
   },
@@ -29555,7 +29550,6 @@
     "U"
    ],
    "nature": "vente",
-   "nouveau": true,
    "ajoute": 1797228259550,
    "vu": "2026-12-14"
   },
@@ -29587,7 +29581,6 @@
     "X"
    ],
    "nature": "vente",
-   "nouveau": true,
    "ajoute": 1797228259550,
    "vu": "2026-12-14"
   },
@@ -30399,12 +30392,958 @@
     "X"
    ],
    "nature": "vente"
+  },
+  {
+   "_id": "montreuil-evolis-ancien-centre-medical-rdc-vente-ou-location-1335",
+   "titre": "Ancien centre médical de 1 335 m² entièrement en rez-de-chaussée, à vendre ou à louer (Montreuil)",
+   "ville": "Montreuil",
+   "adresse": "",
+   "dept": "93",
+   "agence": "Evolis Siège",
+   "ref": "2223272-0",
+   "url": "https://www.geolocaux.com/annonce/vente-ou-location-centre-medical-montreuil-acces-metro-tram-753536.html",
+   "prix": 4672500,
+   "surface": 1335,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « local commercial de 1 335 m² entièrement en rez-de-chaussée » ; « Cet ancien centre médical comprend un accueil, plusieurs salles de consultation et de soins ainsi que des espaces aménagés pour les activités dentaires, la radiologie et la mammographie » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "9",
+     "station": "Robespierre",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Tram",
+     "ligne": "T3b",
+     "station": "Porte de Montreuil",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "4 672 500 € (3 500 €/m²), hors honoraires de 5 %. Offre à la vente ou à la location : à confirmer. Surfaces : 460 m² en rez-de-chaussée haut et 875 m² en rez-de-chaussée bas ; matériel médical rachetable en supplément. Taxe foncière 34,46 €/m²/an. Publiée il y a 6 jours. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Grand plateau en rez-de-chaussée déjà aménagé pour les soins. L'activité médicale a cessé : aucun type ERP déclaré, classement antérieur à demander.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "U",
+    "X"
+   ],
+   "nature": "vente_ou_location"
+  },
+  {
+   "_id": "bagnolet-evolis-murs-centre-medical-occupe-centre-commercial-456",
+   "titre": "Murs occupés par un centre médical, 456 m² au centre commercial Bel Est (Bagnolet)",
+   "ville": "Bagnolet",
+   "adresse": "",
+   "dept": "93",
+   "agence": "Evolis Siège",
+   "ref": "2215657-0V",
+   "url": "https://www.geolocaux.com/annonce/vente-murs-centre-medical-bagnolet-porte-de-bagnolet-748194.html",
+   "prix": 1150000,
+   "surface": 456,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « les murs d'un local commercial occupé par un centre médical » ; « 381 m² de surface en RDC et 75 m² de mezzanine à usage de bureaux / locaux sociaux » ; « ERP / PMR » ; type et catégorie ERP non cités",
+   "erpSource": "« les murs d'un local commercial occupé par un centre médical » ; « ERP / PMR » — https://www.geolocaux.com/annonce/vente-murs-centre-medical-bagnolet-porte-de-bagnolet-748194.html",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "3",
+     "station": "Gallieni",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Tram",
+     "ligne": "T3b",
+     "station": "Porte de Bagnolet",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "1 150 000 € (≈ 2 522 €/m²). Honoraires en sus à la charge de l'acquéreur. Bail commercial à effet du 01/02/2024, loyer de 7 482 €/mois HC HT. Local dans un centre commercial : règles de sécurité et de copropriété du centre à demander. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Centre médical en activité : type U déclaré par l'activité, ERP et PMR cités. Placement : l'usage dépend du bail en cours. Catégorie à vérifier.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [
+    "U"
+   ],
+   "typesPotentiels": [
+    "M",
+    "W"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "chatillon-immprove-murs-et-fonds-bar-restaurant-patio-appartement-549",
+   "titre": "Bar-restaurant, murs et fonds, avec terrasse, patio et appartement (Châtillon)",
+   "ville": "Châtillon",
+   "adresse": "",
+   "dept": "92",
+   "agence": "Immprove Paris IDF",
+   "ref": "13002370G",
+   "url": "https://www.geolocaux.com/annonce/vente-bar-restaurant-chatillon-licence-iv-tram-t6-x2-695843.html",
+   "prix": 2200000,
+   "surface": 549,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « MURS ET FONDS 92230 CHATILLON BAR RESTAURANT Licence IV » ; « Cuisine de plain-pied avec extraction externe » ; « Grande terrasse / patio / jardin » ; 313 m² Carrez de locaux commerciaux (227 m² en RDC, 86 m² au 1er) ; catégorie ERP non citée",
+   "erpSource": "« MURS ET FONDS 92230 CHATILLON BAR RESTAURANT Licence IV » ; « Chiffre d'affaires 2024 : 563 000 euros HT » — https://www.geolocaux.com/annonce/vente-bar-restaurant-chatillon-licence-iv-tram-t6-x2-695843.html",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Tram",
+     "ligne": "T6",
+     "station": "Centre de Châtillon",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "2 200 000 € net vendeur pour les murs et le fonds, honoraires de 125 000 € HT en sus. La surface publiée de 549 m² comprend 236 m² d'habitation (appartement avec 4 chambres) ; partie commerciale : 313 m² Carrez, 637 m² au sol. Fiche mise à jour il y a 8 mois : disponibilité à confirmer. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Restaurant en exploitation (chiffre d'affaires publié jusqu'en 2024) : type N déclaré par l'activité. Catégorie, capacité et accessibilité à vérifier.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [
+    "N"
+   ],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "murs_et_fonds"
+  },
+  {
+   "_id": "le-raincy-immprove-local-brut-rdc-sous-sol-exterieur-gare-rer-e-498",
+   "titre": "Local brut de 498 m² (206 m² au RDC) avec extérieur privatif, près de la gare RER E (Le Raincy)",
+   "ville": "Le Raincy",
+   "adresse": "",
+   "dept": "93",
+   "agence": "Immprove Paris IDF",
+   "ref": "12728620G",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-au-raincy-proche-gare-rer-e-707114.html",
+   "prix": 750000,
+   "surface": 498,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Locaux Commerciaux » ; « des locaux de 498 m² avec un espace extérieur privatif de 148 m² » ; « Accès indépendant » ; « Brut de béton », « Fluides en attente » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "RER",
+     "ligne": "E",
+     "station": "Le Raincy - Villemomble - Montfermeil",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "750 000 € (≈ 1 506 €/m²). Honoraires en sus à la charge de l'acquéreur. 206 m² en rez-de-chaussée et 292 m² en sous-sol : dégagements et accessibilité du sous-sol à étudier. Fiche mise à jour il y a 6 mois : disponibilité à confirmer. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Local commercial brut avec accès indépendant : l'aménagement et le classement ERP restent entièrement à faire.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "marly-le-roi-immprove-local-renove-rdc-pmr-cour-possibilite-erp-250",
+   "titre": "Local rénové de 250 m² en RDC avec cour de 200 m², possibilité ERP (Marly-le-Roi)",
+   "ville": "Marly-le-Roi",
+   "adresse": "",
+   "dept": "78",
+   "agence": "Immprove Paris IDF",
+   "ref": "21868850G",
+   "url": "https://www.geolocaux.com/annonce/vente-locaux-commerciaux-marly-le-roi-proche-gare-723656.html",
+   "prix": 1200000,
+   "surface": 250,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Locaux Commerciaux » ; « Possibilité de normes E.R.P. » ; « Accès PMR » ; « Hauteur sous faux plafond : 3m, possibilité d'avoir 3,50m » ; « Accès livraison dans la surface, avec cour à l'arrière du bâtiment de 200 m² » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Transilien",
+     "ligne": "L",
+     "station": "Marly-le-Roi",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "1 200 000 € (4 800 €/m²). Honoraires en sus à la charge de l'acquéreur. Offre à la location ou à la vente : à confirmer. Local commercial climatisé, disponible depuis octobre 2026 selon la fiche ; « Pas de mécanique ». Taxe foncière 11 €/m²/an. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Surface de plain-pied ouverte et rénovée, accès PMR. L'ERP n'est qu'une possibilité : aucun classement existant cité.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "vente_ou_location"
+  },
+  {
+   "_id": "choisy-le-roi-korn-local-traversant-deux-entrees-acces-camion-1498",
+   "titre": "Local traversant de 1 498 m² avec 2 entrées et accès camion (Choisy-le-Roi)",
+   "ville": "Choisy-le-Roi",
+   "adresse": "",
+   "dept": "94",
+   "agence": "Korn Immobilier Commercial",
+   "ref": "KI1-3573",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-choisy-le-roi-1-500-m-735453.html",
+   "prix": 2544000,
+   "surface": 1498,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Local de 1 500 m² » ; « Actif traversant et bénéficiant de 2 entrées » ; « Accès camion à l'arrière du batiment » ; « adapté aux activités de bureaux et logistique » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "2 544 000 € (≈ 1 698 €/m²). Niveau(x), hauteur, occupation et stationnement non précisés. Fiche mise à jour il y a 2 mois. Distinct des biens du radar à Choisy-le-Roi (463 à 906 m²). Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Grand local commercial à deux entrées. La fiche ne dit rien du niveau, de la hauteur ni de l'ERP : à demander.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "vitry-sur-seine-scamac-surface-commerciale-axe-passant-30-places-erp-possible-760",
+   "titre": "Surface commerciale de 760 m² (580 m² au RDC) avec 30 places, ERP possible (Vitry-sur-Seine)",
+   "ville": "Vitry-sur-Seine",
+   "adresse": "",
+   "dept": "94",
+   "agence": "Scamac Immo",
+   "ref": "L 1811 94 008 1 V",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-vitry-sur-seine-axe-principal-752357.html",
+   "prix": 2345000,
+   "surface": 760,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « ERP possible » ; « Une surface commerciale », « Sur un axe principal, fort passage » ; RDC 580 m² et R-1 180 m² ; « Hauteur sous plafond: 3 mètres » ; « 30 places de stationnement » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "2 345 000 € (≈ 3 086 €/m²). La fiche donne aussi un loyer (144 000 € HT/HC par an) : vente ou location à confirmer. Accès livraison de plain-pied. Publiée il y a 13 jours. Distinct des biens du radar à Vitry (265 à 1 103 m²). Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Rez-de-chaussée de 580 m² avec parking sur un axe passant. ERP annoncé seulement comme possible : autorisation à obtenir.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "vente_ou_location"
+  },
+  {
+   "_id": "fleury-merogis-scamac-local-commercial-double-norme-erp-30-places-690",
+   "titre": "Local commercial double de 690 m², « norme ERP », sur 2 884 m² de terrain (Fleury-Mérogis)",
+   "ville": "Fleury-Mérogis",
+   "adresse": "",
+   "dept": "91",
+   "agence": "Scamac Immo",
+   "ref": "L 2103 91 012 12 V",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-fleury-merogis-proche-a6-588438.html",
+   "prix": 990000,
+   "surface": 690,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Un local commercial double d'une superficie de 690 m2 sur un terrain de 2 884 m² » ; « Norme ERP » ; « 1 porte de plain-pied (3*3) » ; « Parking VL : 30 » ; hauteur 5 m ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "990 000 € hors droits et hors honoraires (≈ 1 435 €/m²). Proposé « pour investisseur » avec disponibilité immédiate : occupation à confirmer. Ressemble à une fiche Immprove (14294610G, 2 lots de commerces occupés, 708 m², 900 000 €) : peut-être le même bien. Fiche mise à jour il y a 6 mois. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Local commercial de plain-pied avec parking, aux normes ERP selon l'annonce. Type et catégorie à demander.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "noisy-le-grand-immprove-batiment-commercial-neuf-independant-47-places-1765",
+   "titre": "Bâtiment commercial indépendant neuf de 1 765 m² avec 47 places (Noisy-le-Grand)",
+   "ville": "Noisy-le-Grand",
+   "adresse": "Avenue Jean Monnet",
+   "dept": "93",
+   "agence": "Immprove Paris IDF",
+   "ref": "13772120G",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-noisy-le-grand-avenue-jean-monnet-x2-632474.html",
+   "prix": 4800000,
+   "surface": 1765,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « BÂTIMENT COMMERCIAL INDÉPENDANT » ; « Immeuble neuf de 1 765 m² » ; « Toute activité possible », « y compris restauration » ; « 37 parkings en sous-sol + 10 en RDC » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "4 800 000 € HT (≈ 2 720 €/m²), honoraires de 5 % en sus. À vendre ou à louer (351 000 € HT/an) : à confirmer. Livraison annoncée au 3e trimestre 2026 : état d'avancement à vérifier. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Bâtiment indépendant neuf en zone commerciale : 735 m² en RDC et 1 030 m² à l'étage. Aucun classement ERP cité.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "N",
+    "X"
+   ],
+   "nature": "vente_ou_location"
+  },
+  {
+   "_id": "charenton-le-pont-immprove-batiment-commercial-independant-showroom-hsp-5m-3190",
+   "titre": "Bâtiment commercial indépendant de 3 190 m² avec showroom, stockage et bureaux (Charenton-le-Pont)",
+   "ville": "Charenton-le-Pont",
+   "adresse": "",
+   "dept": "94",
+   "agence": "Immprove Paris IDF",
+   "ref": "21472960G",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-charenton-le-pont-proche-metro-691181.html",
+   "prix": 5500000,
+   "surface": 3190,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Bâtiment commercial de 3 190 m²avec showroom, stockage et bureaux » ; RDC 1 380 m² « avec vitrine », « 2 entrées piétons sur rue + rampe d'accès livraison » ; « HSP RDC : 5m HSP 1er : 4m » ; « Immeuble indépendant » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "8",
+     "station": "Charenton - Écoles",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "5 500 000 € affichés en tête de fiche (≈ 1 724 €/m²), alors que le texte indique « Prix : nous consulter » : prix à confirmer. Bâtiment au sein d'une ASL. 1er étage de 1 400 m² et sous-sol de 410 m². Fiche mise à jour il y a 6 mois. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Très grand volume sur rue, showroom existant avec vitrine et 5 m sous plafond au RDC. Classement ERP non cité.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "W",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "plaisir-immprove-murs-loues-supermarche-carrefour-proximite-399",
+   "titre": "Murs loués à un supermarché Carrefour Proximité, 399 m² en RDC (Plaisir)",
+   "ville": "Plaisir",
+   "adresse": "",
+   "dept": "78",
+   "agence": "Immprove Paris IDF",
+   "ref": "20905720G",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-plaisir-route-departementale-d11-677284.html",
+   "prix": 1360000,
+   "surface": 399,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « les murs d'un local commercial loué à l'enseigne nationale CARREFOUR PROXIMITÉ » ; « Local en rez-de-chaussée de 399 m² » ; catégorie ERP non citée",
+   "erpSource": "« les murs d'un local commercial loué à l'enseigne nationale CARREFOUR PROXIMITÉ » — https://www.geolocaux.com/annonce/local-commercial-a-vendre-plaisir-route-departementale-d11-677284.html",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "1 360 000 € HT (≈ 3 409 €/m²), honoraires de 5 % en sus. Bail commercial de 9 ans à effet du 20/11/2025, loyer de 80 000 € HT/an. Fiche mise à jour il y a 6 mois. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Magasin alimentaire en activité : type M déclaré par l'activité. Placement : l'usage dépend du bail en cours.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [
+    "M"
+   ],
+   "typesPotentiels": [],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "herblay-murs-loues-batiment-plain-pied-conforme-erp-restaurant-terrain-3174-836",
+   "titre": "Bâtiment commercial de plain-pied « conforme ERP », loué à plusieurs commerces dont un restaurant (Herblay-sur-Seine)",
+   "ville": "Herblay",
+   "adresse": "",
+   "dept": "95",
+   "agence": "La Bonne Pierre (Jordan Lopez)",
+   "ref": "vp2339",
+   "url": "https://www.geolocaux.com/annonce/vente-murs-commerciaux-herblay-sur-seine-zone-d-activites-x2-733253.html",
+   "prix": 2450000,
+   "surface": 836,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Le bâtiment est conforme ERP » ; « bâtiment unique de plain-pied » ; 700 m², « portés à 836 m² en intégrant les mezzanines du contrôle technique et du restaurant » ; type et catégorie ERP non cités",
+   "erpSource": "« Le bâtiment est conforme ERP. » ; « L'immeuble accueille plusieurs locataires aux activités complémentaires — contrôle technique automobile, restauration […] » — https://www.geolocaux.com/annonce/vente-murs-commerciaux-herblay-sur-seine-zone-d-activites-x2-733253.html",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "2 450 000 € (≈ 2 931 €/m²). Entièrement loué (contrôle technique, restauration, services automobiles, lavage) : 231 795 € HT/an. Terrain de 3 174 m² avec stationnement. La fiche cite deux taux de rentabilité (8,27 % et 8,80 %) : à vérifier. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Bâtiment indépendant annoncé conforme ERP, avec un restaurant en activité (type N déclaré par l'activité). Placement multi-locataires : l'usage dépend des baux.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [
+    "N"
+   ],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "louvres-sistom-local-commercial-neuf-terrasse-restauration-491",
+   "titre": "Local commercial neuf de 491 m² avec terrasse pour la restauration (Louvres)",
+   "ville": "Louvres",
+   "adresse": "",
+   "dept": "95",
+   "agence": "Sistom",
+   "ref": "95_0779",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-neuf-louvres-rer-accessible-x4-709162.html",
+   "prix": 982000,
+   "surface": 491,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un bâtiment à usage commercial dans le nouveau éco-quartier de Louvres 1500 m² divisible en 3 lots. Lot de 491 m² avec une terrasse pour de la restauration » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "982 000 € (2 000 €/m²). Lot d'un bâtiment de 1 500 m² divisible en 3 : les autres lots sont peut-être disponibles. Fiche mise à jour il y a 22 jours. Distinct des biens du radar à Louvres (537, 883, 932 et 1 954 m²). Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Local neuf prévu pour la restauration. Classement ERP, livraison et état des lieux à demander.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "N"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "paris12-korn-murs-libres-commerce-rdc-vitrine-6m-daumesnil-340",
+   "titre": "Murs libres d'un commerce de 340 m² en rez-de-chaussée, vitrine de 6 m (Paris 12e)",
+   "ville": "Paris 12e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "Korn Immobilier Commercial",
+   "ref": "KI1-3651",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-paris-12e-proche-place-daumesnil-747144.html",
+   "prix": 1886400,
+   "surface": 340,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « des murs libres à proximité immédiate de la place Daumesnil » ; « commerce dune surface de 340 m² entièrement en rez-de-chaussée » ; « belle vitrine de 6 mètres » ; « partie sous skydome » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "6",
+     "station": "Bel-Air",
+     "distance": 211,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "8",
+     "station": "Michel Bizot",
+     "distance": 289,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "1 886 400 € (≈ 5 548 €/m²). Une place de parking incluse. Fiche mise à jour il y a 1 mois. Copropriété et destination à vérifier. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Commerce de plain-pied avec vitrine et volume éclairé par un skydome. Classement ERP non cité.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "paris18-immprove-local-commercial-renove-vitrine-13m-pmr-deux-acces-378",
+   "titre": "Local commercial rénové de 378 m², vitrine de 13 m, accès PMR (Paris 18e)",
+   "ville": "Paris 18e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "Immprove Paris IDF",
+   "ref": "13619020G",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-paris-18-metro-porte-de-clignancourt-x2-620061.html",
+   "prix": 2950000,
+   "surface": 378,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un local commercial à la vente, entièrement rénové » ; « Vitrine : 13m » ; « Belle hauteur sous plafond au RDC (3.2m) » ; « Accès PMR / Rampe d'accès » ; « Deux accès sur rue » ; « Pas d'extraction possible » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "4",
+     "station": "Porte de Clignancourt",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "12",
+     "station": "Jules Joffrin",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "2 950 000 € (≈ 7 804 €/m²), honoraires de 4 % HT en sus. RDC 251 m² et sous-sol 127 m² (dont un dégagement en indivision). Disponibilité « après accord » : occupation à confirmer. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "251 m² en rez-de-chaussée accessible PMR avec deux accès sur rue. Classement ERP non cité ; cuisson exclue faute d'extraction.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "clichy-consultim-murs-boutique-immeuble-neuf-vendu-occupe-pmr-189",
+   "titre": "Boutique de 189 m² dans un immeuble neuf, vendue occupée, accès PMR (Clichy)",
+   "ville": "Clichy",
+   "adresse": "",
+   "dept": "92",
+   "agence": "Consult'Im",
+   "ref": "10322415",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-clichy-metro-mairie-de-clichy-709228.html",
+   "prix": 994800,
+   "surface": 189,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un local commercial de 189 m², vendu occupé » ; « Belle vitrine avec 3 accès » ; « Une grande cuisine avec un sanitaire » ; « Accès PMR » ; activité du locataire et ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "13",
+     "station": "Mairie de Clichy",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "994 800 € net vendeur (≈ 5 264 €/m²), honoraires de 2 % HT en sus. Bail 3-6-9 du 10/11/2025, loyer de 45 600 € HT HC/an. Fiche mise à jour il y a 6 mois. Distinct des biens du radar à Clichy (175, 315 et 560 m²). Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Boutique accessible PMR en pied d'immeuble neuf, louée. Activité du locataire et classement ERP à demander.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "N",
+    "X"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "paris20-immprove-local-rdc-salles-de-formation-pmr-erp5-possible-217",
+   "titre": "Local en RDC aménagé en salles de formation, accès PMR, 217 m² (Paris 20e)",
+   "ville": "Paris 20e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "Immprove Paris IDF",
+   "ref": "13176520G",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-paris-20-proche-metro-porte-de-bagnolet-669392.html",
+   "prix": 1175000,
+   "surface": 217,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Les locaux sont aménagés en salles de formation cependant la surface reste modulable » ; « Accès PMR » ; « ERP 5 possible » ; « entrées indépendantes sur rue »",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "3bis",
+     "station": "Saint-Fargeau",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Tram",
+     "ligne": "T3b",
+     "station": "Séverine",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "1 175 000 € (≈ 5 415 €/m²), honoraires de 5 % HT en sus. Divisible (120 et 97 m²). Climatisation, fibre, 2 caves ; 3 places de parking à 15 000 € l'une. Copropriété gardiennée. Distinct de paris20-gambetta-local-commercial-2-niveaux-223 (Foncia, 2 niveaux). Fiche mise à jour il y a 22 jours. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Plateau en rez-de-chaussée déjà organisé en salles de formation. ERP 5 annoncé seulement comme possible : aucun type déclaré.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "R"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "montereau-cbre-commerce-batiment-independant-4-portes-sectionnelles-530",
+   "titre": "Commerce dans un bâtiment indépendant de 530 m², site clos (Montereau-Fault-Yonne)",
+   "ville": "Montereau-Fault-Yonne",
+   "adresse": "",
+   "dept": "77",
+   "agence": "CBRE Activité IDF",
+   "ref": "174305-0",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-montereau-fault-yonne-proche-a5-633641.html",
+   "prix": 550000,
+   "surface": 530,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un commerce dans un bâtiment indépendant » ; « quatre portes sectionnelle, d'une grande hauteur » ; « Parcelle clôturée de 1 255m² » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "550 000 € (≈ 1 038 €/m²), honoraires de 7 % HT en sus. À vendre ou à louer avec option d'achat : à confirmer. Stationnement : 30 places selon le texte, 15 selon les prestations. Fiche mise à jour il y a 6 mois. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Bâtiment indépendant de grande hauteur en rez-de-chaussée. Classement ERP non cité ; destination (commerce ou activité) à vérifier.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "vente_ou_location"
+  },
+  {
+   "_id": "melun-arthur-loyd-surface-plain-pied-bureaux-gare-rer-terrasse-4-places-237",
+   "titre": "Surface de plain-pied de 237 m² pour bureaux, près de la gare RER (Melun)",
+   "ville": "Melun",
+   "adresse": "",
+   "dept": "77",
+   "agence": "Arthur Loyd Seine et Marne - Essonne",
+   "ref": "77_001245",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-melun-proximite-gare-rer-666839.html",
+   "prix": 788000,
+   "surface": 237,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « cette surface de plain-pied d'environ 237 m² » pour des bureaux, avec locaux sociaux de 31 m², « terrasse privative, jardinet et 4 places de parking en sous-sol » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "788 000 € (≈ 3 325 €/m²), honoraires de 5,55 % HT en sus. Accès, PMR et copropriété à vérifier. Fiche mise à jour il y a 6 mois. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Bureaux de plain-pied avec entrée proche de la gare. Accueil du public et classement ERP à vérifier.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "W",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "nogent-sur-marne-immprove-local-neuf-rdc-erp-5e-categorie-hsp-200",
+   "titre": "Local commercial neuf de 200 m² en RDC, ERP 5e catégorie, 2 parkings (Nogent-sur-Marne)",
+   "ville": "Nogent-sur-Marne",
+   "adresse": "",
+   "dept": "94",
+   "agence": "Immprove Paris IDF",
+   "ref": "11286950G",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-nogent-sur-marne-proche-transports-x2-624994.html",
+   "prix": 820000,
+   "surface": 200,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « ERP 5 (Etablissement Recevant du Public, catégorie 5) en RDC » ; « Belle HSP : 3,35m - 4,21m » ; « Accessibilité PMR » ; « Trémies pour gaine d'extraction » ; type ERP non cité",
+   "erpSource": "« ERP 5 (Etablissement Recevant du Public, catégorie 5) en RDC » — https://www.geolocaux.com/annonce/local-commercial-a-vendre-nogent-sur-marne-proche-transports-x2-624994.html",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [
+    {
+     "mode": "RER",
+     "ligne": "E",
+     "station": "Nogent - Le Perreux",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "RER",
+     "ligne": "A",
+     "station": "Nogent-sur-Marne",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "820 000 € (4 100 €/m²), honoraires de 5 % HT en sus. Local commercial livré brut de béton, vitrine non posée ; livraison annoncée en 2024. 2 parkings. Immeuble mixte (commerces et logements). Fiche mise à jour il y a 2 mois. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Rez-de-chaussée neuf annoncé ERP de 5e catégorie et accessible PMR. Le type n'est pas cité : à demander.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "categorie": 5,
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "saint-ouen-puces-consultim-boutique-pleine-propriete-double-acces-cour-367",
+   "titre": "Boutique en pleine propriété de 367 m² avec double accès et cour, aux Puces (Saint-Ouen-sur-Seine)",
+   "ville": "Saint-Ouen-sur-Seine",
+   "adresse": "",
+   "dept": "93",
+   "agence": "Consult'Im",
+   "ref": "10316227",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-saint-ouen-puces-de-clignancourt-579270.html",
+   "prix": 2000000,
+   "surface": 367,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « en pleine propriété, une boutique avec double acces d'une surface de 367m² » ; « Surface de vente de 115 m² en RDC 1er étage de 152 m² RDC bas de 100m² » ; « Cour privative de 150m² » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "2 000 000 € (≈ 5 450 €/m²), 2 120 000 € honoraires inclus. Trois niveaux : accessibilité et dégagements à étudier. Fiche mise à jour il y a 6 mois. Distinct du bien du radar aux Puces Vernaison (225 m²). Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Boutique sur trois niveaux au cœur des Puces, sans copropriété annoncée. Classement ERP non cité.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "noisy-le-sec-immprove-batiment-independant-activite-axes-routiers-1000",
+   "titre": "Bâtiment d'activité indépendant de 1 000 m² près des axes routiers (Noisy-le-Sec)",
+   "ville": "Noisy-le-Sec",
+   "adresse": "",
+   "dept": "93",
+   "agence": "Immprove Paris IDF",
+   "ref": "21633790G",
+   "url": "https://www.geolocaux.com/annonce/vente-batiment-d-activite-noisy-le-sec-proche-axes-routiers-707209.html",
+   "prix": 2550000,
+   "surface": 1000,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un bâtiment d'activité indépendant » ; « 880 m² au sol (pour une surface totale exploitable de 1 400 m²) » ; « Flux passant », « PLU favorable » ; ERP non cité",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "2 550 000 € (2 550 €/m²), honoraires de 5 % HT en sus. Surface publiée 1 000 m² (880 m² en RDC et 120 m² à l'étage), « exploitable » 1 400 m². Hauteur et stationnement non précisés. Fiche mise à jour il y a 6 mois. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Bâtiment indépendant avec 880 m² en rez-de-chaussée, présenté pour la production : un usage recevant du public demanderait un changement de destination ou une autorisation.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "fontenay-sous-bois-bnp-murs-libres-ancienne-agence-bancaire-rer-293",
+   "titre": "Murs libres d'une ancienne agence bancaire de 293 m², près du RER Val de Fontenay (Fontenay-sous-Bois)",
+   "ville": "Fontenay-sous-Bois",
+   "adresse": "",
+   "dept": "94",
+   "agence": "BNP Paribas Real Estate Transaction Commerce",
+   "ref": "OVCOM2647659",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-fontenay-sous-bois-val-de-fontenay-749597.html",
+   "prix": 500000,
+   "surface": 293,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Murs libres ex agence BNP PARIBAS à vendre Val de Fontenay » (local commercial, anciens bureaux de banque) ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "RER",
+     "ligne": "A",
+     "station": "Val de Fontenay",
+     "distance": 160,
+     "confirme": true
+    },
+    {
+     "mode": "RER",
+     "ligne": "E",
+     "station": "Val de Fontenay",
+     "distance": 160,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "500 000 € (≈ 1 707 €/m²). Murs libres, disponibilité immédiate. Fiche très courte : répartition des niveaux, copropriété et état à demander. Fiche mise à jour il y a 28 jours. Ouverte et vérifiée le 22/12/2026 (Geolocaux).",
+   "analyseV": "Ancienne agence bancaire, libre : usage antérieur recevant du public (type W), non repris comme type déclaré car l'activité a cessé.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M",
+    "W"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "argenteuil-efficity-hotel-50-chambres-murs-et-fonds-4-commerces-1007",
+   "titre": "Hôtel de 50 chambres, murs et fonds, avec 4 commerces (Argenteuil)",
+   "ville": "Argenteuil",
+   "adresse": "",
+   "dept": "95",
+   "agence": "EffiCity (Ruslana Fedoriv)",
+   "ref": "ParuVendu 1295860967",
+   "url": "https://www.paruvendu.fr/t/vente-autres/1295860967A1KIIPVEZZZ",
+   "prix": 5500000,
+   "surface": 1007,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « ARGENTEUIL - HOTEL - 50 CHAMBRES » ; « TRES BEL ENSEMBLE MURS ET FONDS d'Hôtel-Commerces » ; « 50 chambres, appartement de gardien, 4 Commerces » ; catégorie ERP non citée",
+   "erpSource": "« HOTEL - 50 CHAMBRES » ; « ENSEMBLE MURS ET FONDS d'Hôtel-Commerces » ; « CA 400 000 euros par an. 50 chambres, appartement de gardien, 4 Commerces » — https://www.paruvendu.fr/t/vente-autres/1295860967A1KIIPVEZZZ",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "5 500 000 € pour les murs et le fonds (≈ 5 462 €/m²). « A besoin de travaux 600 000 euros environ » ; chiffre d'affaires de 400 000 €/an. Occupation des 4 commerces à préciser. Annonce mise à jour le 01/12/2026. Ouverte et vérifiée le 22/12/2026 (ParuVendu).",
+   "analyseV": "Hôtel en exploitation (chiffre d'affaires publié) : type O déclaré par l'activité. Catégorie et avis de la commission de sécurité à demander.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [
+    "O"
+   ],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "murs_et_fonds"
+  },
+  {
+   "_id": "argenteuil-iad-hotel-social-21-chambres-restaurant-72-places-murs-et-fonds-550",
+   "titre": "Hôtel social de 21 chambres avec restaurant de 72 places, murs et fonds (secteur Argenteuil)",
+   "ville": "Argenteuil",
+   "adresse": "",
+   "dept": "95",
+   "agence": "iad France (Claude Hugon)",
+   "ref": "ParuVendu 1292655400",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1292655400A1KIIPVELCO",
+   "prix": 2600000,
+   "surface": 550,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « HOTEL Social. 21 chambres. L'hôtel accueille 69 personnes » ; « RESTAURANT de 72 places et la salle de réception de plus de 50 M² environ » ; « Avis favorable aux normes de sécurité » ; catégorie ERP non citée",
+   "erpSource": "« HOTEL Social. 21 chambres. L'hôtel accueille 69 personnes. Taux d'occupation 100 %. » — https://www.paruvendu.fr/t/vente-local-commercial/1292655400A1KIIPVELCO",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "Prix retenu : 2 600 000 € pour les murs et le fonds, car « LES MURS en vente liée avec le fonds » ; ParuVendu affiche 1 300 000 € pour les murs seuls. L'annonce dit « Proche de ARGENTEUIL » : commune exacte à confirmer (publiée sous 95100 Argenteuil). Terrain d'environ 340 m², logement de fonction. Annonce mise à jour le 22/12/2026. Ouverte et vérifiée le 22/12/2026 (ParuVendu).",
+   "analyseV": "Hôtel en exploitation, complet : type O déclaré par l'activité. Restaurant et salle à ouvrir ou à louer. Catégorie ERP à demander.",
+   "nouveau": true,
+   "ajoute": 1797919840409,
+   "vu": "2026-12-22",
+   "typesDeclares": [
+    "O"
+   ],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "N"
+   ],
+   "nature": "murs_et_fonds"
   }
  ],
  "veille": {
-  "date": "21/12/2026",
+  "date": "22/12/2026",
   "statut": "ok",
-  "ajouts": 3,
-  "message": "Veille du 21/12/2026 : 3 nouvelles annonces vérifiées, 870 → 873 annonces : murs commerciaux loués de 1 078 m² à Courbevoie (prix non publié), grand local de 273 m² à Maisons-Alfort et bâtiment indépendant bureaux/activité de 1 232 m² à Buc. BureauxLocaux reste inaccessible (HTTP 403, 6e jour) ; ParuVendu renvoie de nombreux liens du radar vers un CAPTCHA. Foncia, Laforêt, FNAIM et EOL relus."
+  "ajouts": 25,
+  "message": "Veille du 22/12/2026 : 25 nouvelles annonces vérifiées, 873 → 898 annonces, dont 23 trouvées sur Geolocaux (relu dans les 8 départements) et 2 hôtels à Argenteuil. BureauxLocaux reste inaccessible (HTTP 403, 7e jour) ; ParuVendu bloque une partie des fiches par CAPTCHA. Foncia, Laforêt, FNAIM et EOL relus."
  }
 }

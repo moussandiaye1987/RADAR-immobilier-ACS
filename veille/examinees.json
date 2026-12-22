@@ -9325,5 +9325,288 @@
   "date": "2026-12-21",
   "decision": "ecartee",
   "motif": "ParuVendu Provins restaurant 718 m² : fonds de commerce"
+ },
+ "geolocaux-753536": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Evolis Siège Montreuil 1335 m²",
+  "_id": "montreuil-evolis-ancien-centre-medical-rdc-vente-ou-location-1335"
+ },
+ "geolocaux-748194": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Evolis Siège Bagnolet 456 m²",
+  "_id": "bagnolet-evolis-murs-centre-medical-occupe-centre-commercial-456"
+ },
+ "geolocaux-695843": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Châtillon 549 m²",
+  "_id": "chatillon-immprove-murs-et-fonds-bar-restaurant-patio-appartement-549"
+ },
+ "geolocaux-707114": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Le Raincy 498 m²",
+  "_id": "le-raincy-immprove-local-brut-rdc-sous-sol-exterieur-gare-rer-e-498"
+ },
+ "geolocaux-723656": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Marly-le-Roi 250 m²",
+  "_id": "marly-le-roi-immprove-local-renove-rdc-pmr-cour-possibilite-erp-250"
+ },
+ "geolocaux-735453": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Korn Immobilier Commercial Choisy-le-Roi 1498 m²",
+  "_id": "choisy-le-roi-korn-local-traversant-deux-entrees-acces-camion-1498"
+ },
+ "geolocaux-752357": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Scamac Immo Vitry-sur-Seine 760 m²",
+  "_id": "vitry-sur-seine-scamac-surface-commerciale-axe-passant-30-places-erp-possible-760"
+ },
+ "geolocaux-588438": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Scamac Immo Fleury-Mérogis 690 m²",
+  "_id": "fleury-merogis-scamac-local-commercial-double-norme-erp-30-places-690"
+ },
+ "geolocaux-632474": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Noisy-le-Grand 1765 m²",
+  "_id": "noisy-le-grand-immprove-batiment-commercial-neuf-independant-47-places-1765"
+ },
+ "geolocaux-691181": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Charenton-le-Pont 3190 m²",
+  "_id": "charenton-le-pont-immprove-batiment-commercial-independant-showroom-hsp-5m-3190"
+ },
+ "geolocaux-677284": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Plaisir 399 m²",
+  "_id": "plaisir-immprove-murs-loues-supermarche-carrefour-proximite-399"
+ },
+ "geolocaux-733253": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "La Bonne Pierre (Jordan Lopez) Herblay-sur-Seine 836 m²",
+  "_id": "herblay-murs-loues-batiment-plain-pied-conforme-erp-restaurant-terrain-3174-836"
+ },
+ "geolocaux-709162": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Sistom Louvres 491 m²",
+  "_id": "louvres-sistom-local-commercial-neuf-terrasse-restauration-491"
+ },
+ "geolocaux-747144": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Korn Immobilier Commercial Paris 12e 340 m²",
+  "_id": "paris12-korn-murs-libres-commerce-rdc-vitrine-6m-daumesnil-340"
+ },
+ "geolocaux-620061": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Paris 18e 378 m²",
+  "_id": "paris18-immprove-local-commercial-renove-vitrine-13m-pmr-deux-acces-378"
+ },
+ "geolocaux-709228": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Consult'Im Clichy 189 m²",
+  "_id": "clichy-consultim-murs-boutique-immeuble-neuf-vendu-occupe-pmr-189"
+ },
+ "geolocaux-669392": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Paris 20e 217 m²",
+  "_id": "paris20-immprove-local-rdc-salles-de-formation-pmr-erp5-possible-217"
+ },
+ "geolocaux-633641": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "CBRE Activité IDF Montereau-Fault-Yonne 530 m²",
+  "_id": "montereau-cbre-commerce-batiment-independant-4-portes-sectionnelles-530"
+ },
+ "geolocaux-666839": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Arthur Loyd Seine et Marne - Essonne Melun 237 m²",
+  "_id": "melun-arthur-loyd-surface-plain-pied-bureaux-gare-rer-terrasse-4-places-237"
+ },
+ "geolocaux-624994": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Nogent-sur-Marne 200 m²",
+  "_id": "nogent-sur-marne-immprove-local-neuf-rdc-erp-5e-categorie-hsp-200"
+ },
+ "geolocaux-579270": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Consult'Im Saint-Ouen-sur-Seine 367 m²",
+  "_id": "saint-ouen-puces-consultim-boutique-pleine-propriete-double-acces-cour-367"
+ },
+ "geolocaux-707209": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "Immprove Paris IDF Noisy-le-Sec 1000 m²",
+  "_id": "noisy-le-sec-immprove-batiment-independant-activite-axes-routiers-1000"
+ },
+ "geolocaux-749597": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "BNP Paribas Real Estate Transaction Commerce Fontenay-sous-Bois 293 m²",
+  "_id": "fontenay-sous-bois-bnp-murs-libres-ancienne-agence-bancaire-rer-293"
+ },
+ "1295860967": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "EffiCity (Ruslana Fedoriv) Argenteuil 1007 m²",
+  "_id": "argenteuil-efficity-hotel-50-chambres-murs-et-fonds-4-commerces-1007"
+ },
+ "1292655400": {
+  "date": "2026-12-22",
+  "decision": "retenue",
+  "motif": "iad France (Claude Hugon) Argenteuil 550 m²",
+  "_id": "argenteuil-iad-hotel-social-21-chambres-restaurant-72-places-murs-et-fonds-550"
+ },
+ "1292655399": {
+  "date": "2026-12-22",
+  "decision": "doublon",
+  "motif": "ParuVendu Argenteuil hôtel social : deuxième annonce (fonds) du même bien iad 1292655400",
+  "_id": "argenteuil-iad-hotel-social-21-chambres-restaurant-72-places-murs-et-fonds-550"
+ },
+ "geolocaux-656833": {
+  "date": "2026-12-22",
+  "decision": "doublon",
+  "motif": "Evolis Montreuil 1 335 m² : même bien que Geolocaux 753536",
+  "_id": "montreuil-evolis-ancien-centre-medical-rdc-vente-ou-location-1335"
+ },
+ "geolocaux-741635": {
+  "date": "2026-12-22",
+  "decision": "doublon",
+  "motif": "Consult'Im Le Pré-Saint-Gervais 374 m² : même atelier de 244 m² que le radar (126 + 118 m²), plus une boutique louée de 130 m²",
+  "_id": "pre-saint-gervais-atelier-244"
+ },
+ "geolocaux-742900": {
+  "date": "2026-12-22",
+  "decision": "doublon",
+  "motif": "Scamac Louvres 932 m² (2 x), même programme",
+  "_id": "louvres-noyer-malice-932"
+ },
+ "geolocaux-740210": {
+  "date": "2026-12-22",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : Immprove Boulogne Porte de Saint-Cloud 276 m² / 216 m² du radar, même prix au m², références différentes",
+  "_id": "boulogne-porte-saint-cloud-locaux-rdc-vitrine-issue-secours-pmr-216"
+ },
+ "geolocaux-685816": {
+  "date": "2026-12-22",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : Immprove Fleury-Mérogis 708 m² (2 lots occupés, 900 000 €) / Scamac 690 m²",
+  "_id": "fleury-merogis-scamac-local-commercial-double-norme-erp-30-places-690"
+ },
+ "geolocaux-521118": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Immprove Nanterre restaurant murs et fonds 167 m² : 45 m² d'habitation, partie commerciale 122 m²"
+ },
+ "geolocaux-643806": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Immprove Saint-Maur 1 566 m² : occupation partielle non précisée (La Vie Claire) et surface contradictoire (1 066 m² au RDC) ; déjà écarté le 20/11 sous BureauxLocaux 42421367"
+ },
+ "geolocaux-632083": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "WIT Chelles 541 m² : 4 commerces loués, dont 3 de moins de 150 m² ; déjà écarté le 14/12 (ParuVendu 1290488965)"
+ },
+ "1298944288": {
+  "date": "2026-12-22",
+  "decision": "doublon",
+  "motif": "iad Évry 639 m² : même immeuble de bureaux loué, bail de janvier 2025 ; 986 000 €",
+  "_id": "evry-courcouronnes-123-commerce-immeuble-bureaux-independant-occupe-15-places-639"
+ },
+ "1298944149": {
+  "date": "2026-12-22",
+  "decision": "doublon",
+  "motif": "iad Évry 460 m² ; 763 140 €",
+  "_id": "evry-courcouronnes-123-commerce-immeuble-bureaux-independant-occupe-parking-460"
+ },
+ "1296545271": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "GHT Saint-Mandé murs commerciaux 100 m²"
+ },
+ "1298495528": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Surface Montreuil 458 m² : VEFA, disponible au 1er trimestre 2029"
+ },
+ "1293828483": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Nanterre 966 m² : prix incohérent (990 000 € / 954 000 €), composition non décrite ; déjà écarté (FNAIM 53273100)"
+ },
+ "1281346825": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Cergy hôtel-restaurant 3 603 m² : 9 800 000 €, au-delà de 6 M€"
+ },
+ "1293211510": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Issy-les-Moulineaux 123 m²"
+ },
+ "1289538238": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Asnières-sur-Seine 87 m²"
+ },
+ "foncia-00793908": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Foncia Pontoise : immeuble mixte (local loué + 2 logements), surface non publiée"
+ },
+ "fnaim-53298682": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "FNAIM Gif-sur-Yvette : bureau d'environ 40 m²"
+ },
+ "1296453568": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Meaux restaurant 186 m² : fonds de commerce"
+ },
+ "1294482496": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Sartrouville bar 162 m² : fonds de commerce"
+ },
+ "1294288307": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Mitry-Mory boucherie : location"
+ },
+ "1296527812": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Paris 18e 180 m² : fonds de commerce"
+ },
+ "1296527811": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Paris 18e 200 m² : fonds de commerce"
+ },
+ "1294987478": {
+  "date": "2026-12-22",
+  "decision": "ecartee",
+  "motif": "Paris 12e 150 m² : fonds de commerce"
  }
 }
