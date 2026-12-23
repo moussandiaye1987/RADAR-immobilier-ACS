@@ -498,6 +498,17 @@
      ],
      "ecarts": [],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-12-23": {
+     "fiches_ouvertes": [],
+     "constat": "la fiche BureauxLocaux 41482774 répond HTTP 403 (site inaccessible depuis le 16/12/2026) ; la page Geolocaux de la commune n'existe plus (HTTP 410) ; recherche web du 23/12/2026 : seul l'extrait de la fiche 41482774",
+     "concordances": [
+      "extrait du moteur de recherche seulement : même agence (Investisseur-Immo.fr, Noisiel), même prix 2 000 000 €, même surface en titre 1 847 m²"
+     ],
+     "ecarts": [
+      "un autre extrait de la même agence cite 1 480 m²"
+     ],
+     "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
     }
    }
   },

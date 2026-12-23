@@ -1,5 +1,5 @@
 {
- "date": "22/12/2026",
+ "date": "23/12/2026",
  "rows": [
   {
    "adresse": "",
@@ -29617,7 +29617,7 @@
     "X"
    ],
    "nature": "murs_occupes",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1797314656094,
    "vu": "2026-12-15"
   },
@@ -29680,7 +29680,7 @@
     "X"
    ],
    "nature": "vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1797314656094,
    "vu": "2026-12-15"
   },
@@ -29721,7 +29721,7 @@
     "X"
    ],
    "nature": "vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1797314656094,
    "vu": "2026-12-15"
   },
@@ -29759,7 +29759,7 @@
     "W"
    ],
    "nature": "vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1797314656094,
    "vu": "2026-12-15"
   },
@@ -29795,7 +29795,7 @@
    "typesDeclares": [],
    "typesPotentiels": [],
    "nature": "murs_occupes",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1797314656094,
    "vu": "2026-12-15"
   },
@@ -29826,7 +29826,7 @@
     "X"
    ],
    "nature": "vente",
-   "nouveau": true,
+   "nouveau": false,
    "ajoute": 1797314656094,
    "vu": "2026-12-15"
   },
@@ -31338,12 +31338,588 @@
     "N"
    ],
    "nature": "murs_et_fonds"
+  },
+  {
+   "_id": "epone-expertimo-ancienne-ecole-chateau-domaine-13-hectares-4000",
+   "titre": "Ancienne école : château et bâtiments indépendants de 4 000 m² sur 13 hectares (Épône)",
+   "ville": "Épône",
+   "adresse": "",
+   "dept": "78",
+   "agence": "Expertimo (Yoann Delcourt)",
+   "ref": "septeuil immo-291742",
+   "url": "https://www.paruvendu.fr/immobilier/vente/propriete-chateau/1291859859A1KIVHPR000",
+   "prix": 2600000,
+   "surface": 4000,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Anciennement exploité par une école » ; « Château de caractère, plusieurs bâtiments indépendants, nombreuses dépendances » ; projets cités : « maison médicale », « EHPAD », « école privée », « centre de formation », « hôtellerie », « événementiel » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "2 600 000 € (650 €/m²), honoraires à la charge du vendeur. L'annonce parle de « plus de 4 000 m² habitables », répartis entre plusieurs bâtiments, dont des maisons : surfaces par bâtiment à demander. Terrain d'environ 130 000 m². DPE F. État, zonage et changement de destination à vérifier. Annonce mise à jour le 05/12/2026. Ouverte et vérifiée le 23/12/2026 (ParuVendu).",
+   "analyseV": "Ensemble qui a servi d'école : l'usage a cessé, donc aucun type n'est déclaré. Classement ERP à reprendre pour tout nouveau projet.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "O",
+    "R",
+    "U",
+    "J"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "corbeil-essonnes-3gimmo-ancien-restaurant-brasserie-jardin-cave-224",
+   "titre": "Ancien restaurant-brasserie de 224 m² avec terrasse, jardin et cave (Corbeil-Essonnes)",
+   "ville": "Corbeil-Essonnes",
+   "adresse": "",
+   "dept": "91",
+   "agence": "3G Immo (Arminda Miranda)",
+   "ref": "223868AM",
+   "url": "https://www.paruvendu.fr/t/vente-local-commercial/1293480347A1KIIPVELCO",
+   "prix": 349000,
+   "surface": 224,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Anciennement exploité en restaurant-brasserie » ; « rez-de-chaussée de 136 m² » avec « un vaste espace ouvert de près de 93 m² » ; « commerce de proximité ou activité recevant du public » cité parmi les usages ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "349 000 € (≈ 1 558 €/m²), honoraires inclus. 136 m² au rez-de-chaussée ; les 6 pièces des étages peuvent servir de bureaux, de salles de consultation ou de logement : usage actuel à vérifier. Cave d'environ 150 m² non comptée, terrain de 364 m². Annonce mise à jour le 22/12/2026. Ouverte et vérifiée le 23/12/2026 (ParuVendu).",
+   "analyseV": "Immeuble ancien, ex-restaurant : l'exploitation a cessé, donc aucun type n'est déclaré. Accès aux étages et conformité ERP à vérifier.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "N",
+    "R",
+    "U",
+    "W",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "chatenay-malabry-bnp-ancienne-agence-bancaire-plain-pied-vitrine-217",
+   "titre": "Ancienne agence bancaire de 217 m² de plain-pied, grande vitrine (Châtenay-Malabry)",
+   "ville": "Châtenay-Malabry",
+   "adresse": "Avenue de la Division Leclerc",
+   "dept": "92",
+   "agence": "BNP Paribas Real Estate Capital Markets",
+   "ref": "OVCOM2534952",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-chatenay-malabry-proche-transports-652194.html",
+   "prix": 600000,
+   "surface": 217,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « commerce d'environ 220 m², de plain-pied, précédemment occupé par une agence bancaire » ; « Linéaire de vitrine important depuis l'avenue » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "proximite",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "600 000 € (≈ 2 765 €/m²), honoraires non précisés. Avenue de la Division-Leclerc, disponible immédiatement ; stationnement sur la contre-allée. Fiche mise à jour il y a 5 mois : disponibilité à confirmer. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Ancienne agence bancaire de plain-pied : l'activité a cessé, donc le type W n'est pas déclaré. Accessibilité et classement à vérifier.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "W",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "louvres-bnp-local-commercial-rdc-residence-du-parc-5-places-196",
+   "titre": "Local commercial de 196 m² en rez-de-chaussée avec 5 places (Louvres)",
+   "ville": "Louvres",
+   "adresse": "",
+   "dept": "95",
+   "agence": "BNP Paribas Real Estate Transaction Commerce",
+   "ref": "OVCOM2537577",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-louvres-proche-transports-670185.html",
+   "prix": 300000,
+   "surface": 196,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « local commercial de 196 m² carrez implanté au rez-de-chaussée de la copropriété » avec « cinq emplacements de stationnement extérieurs » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "300 000 € (≈ 1 531 €/m²), honoraires non précisés. Copropriété La Résidence du Parc, disponible de suite. Règlement de copropriété, état et accessibilité à demander. Fiche mise à jour il y a 5 mois : disponibilité à confirmer. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Rez-de-chaussée commercial avec stationnement. Classement ERP à demander.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "paris16-foncia-local-commercial-facade-12m-rdc-sous-sol-180",
+   "titre": "Local commercial de 180 m² sur deux niveaux, façade de 12 m (Paris 16e)",
+   "ville": "Paris 16e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "Foncia Paris",
+   "ref": "CLAGACHE98",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-louer-paris-16eme-proche-metro-687990.html",
+   "prix": 1365000,
+   "surface": 180,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Façade d'environ 12 ml » ; « Rez-de-chaussée d'une superficie de 127,30 m² environ, décloisonnable » ; « Sous-sol d'une superficie de 52,80 m² environ en accès direct » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "1 365 000 € honoraires inclus (≈ 7 583 €/m²). L'adresse de la page contient « à louer », mais la fiche ne propose que la vente. Occupation non précisée, étiquette « Investisseur » : à vérifier. Fiche mise à jour il y a 8 jours. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Boutique avec 127 m² en rez-de-chaussée. Le sous-sol ne peut recevoir du public qu'avec des dégagements conformes.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "ile-saint-denis-scamac-murs-commerciaux-loues-173",
+   "titre": "Murs commerciaux loués de 173 m² (L'Île-Saint-Denis)",
+   "ville": "L'Île-Saint-Denis",
+   "adresse": "",
+   "dept": "93",
+   "agence": "Scamac Immo",
+   "ref": "L 2601 93 002 11 V",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-ile-saint-denis-proche-paris-691022.html",
+   "prix": 640000,
+   "surface": 173,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un local commercial occupé à vendre » ; « revenu locatif annuel de 44 574 € HT HC » ; rez-de-chaussée ; locataire, type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "640 000 € (≈ 3 699 €/m²), honoraires de 5 % en sus. Vendu occupé, rentabilité annoncée de 7 % : placement, pas une occupation directe. Durée du bail et activité du locataire à demander. Fiche mise à jour il y a 6 mois : disponibilité à confirmer. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Local commercial occupé. Classement ERP à demander au locataire ou à la mairie.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "paris15-data-immo-commerce-rue-de-la-convention-vitrine-15m-170",
+   "titre": "Commerce de 170 m² avec 15 m de vitrine, rue de la Convention (Paris 15e)",
+   "ville": "Paris 15e",
+   "adresse": "Rue de la Convention",
+   "dept": "75",
+   "agence": "Data Immo",
+   "ref": "20932",
+   "url": "https://www.geolocaux.com/annonce/location-local-commercial-paris-15-rue-de-la-convention-x2-700632.html",
+   "prix": 1050000,
+   "surface": 170,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « 170,03 m2 de commerce » ; « Linéaire de vitrine de 15m » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "RER",
+     "ligne": "C",
+     "station": "",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "10",
+     "station": "",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "1 050 000 € (≈ 6 176 €/m²), honoraires non précisés. Disponible immédiatement. L'adresse de la page contient « location », mais la fiche affiche un prix de vente. Répartition par niveau non précisée. Fiche mise à jour il y a 3 mois. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Commerce à grande vitrine sur une rue commerçante. Classement ERP et accessibilité à vérifier.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "paris12-evolis-local-gare-de-lyon-rdc-entresol-sous-sol-188",
+   "titre": "Local commercial de 188 m² sur trois niveaux près de la gare de Lyon (Paris 12e)",
+   "ville": "Paris 12e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "Evolis Siège",
+   "ref": "2223270-0",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-paris-12-proche-gare-de-lyon-705377.html",
+   "prix": 1600000,
+   "surface": 188,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « local commercial de 188,25 m² à la vente ou à la location » ; 99,32 m² au rez-de-chaussée, 35,68 m² en entresol, 53,25 m² en sous-sol ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "1",
+     "station": "Gare de Lyon",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "RER",
+     "ligne": "A",
+     "station": "Gare de Lyon",
+     "distance": null,
+     "confirme": true
+    },
+    {
+     "mode": "RER",
+     "ligne": "D",
+     "station": "Gare de Lyon",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "1 600 000 € (≈ 8 511 €/m²), honoraires non précisés. Proposé à la vente ou à la location : à confirmer. Seulement 99 m² de plain-pied. Fiche mise à jour il y a 3 mois. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Local commercial avec un rez-de-chaussée limité à 99 m². Accès du public à l'entresol et au sous-sol à étudier.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "vente_ou_location"
+  },
+  {
+   "_id": "paris13-wellstone-local-commercial-extraction-et-appartement-259",
+   "titre": "Local commercial de 165 m² à double extraction avec appartement de 94 m² (Paris 13e, Nationale)",
+   "ville": "Paris 13e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "Wellstone",
+   "ref": "2177720-0V",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-paris-13e-metro-nationale-711762.html",
+   "prix": 2000000,
+   "surface": 259,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un local commercial en rez-de-chaussée et un appartement situé au 1er étage » ; « deux conduits d'extraction, offrant de nombreuses possibilités d'exploitation, notamment pour des activités de restauration » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "6",
+     "station": "Nationale",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "2 000 000 € (≈ 7 722 €/m²), honoraires en sus. La surface de 259 m² comprend un appartement de 94 m² : la partie commerciale mesure 165 m². Travaux à prévoir. Fiche mise à jour il y a 6 mois : disponibilité à confirmer. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Rez-de-chaussée adapté à la restauration grâce à l'extraction, à rénover. Isolement avec l'appartement et classement à vérifier.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "N",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "vitry-sur-seine-anfriani-local-neuf-coque-brute-terrasses-du-parc-422",
+   "titre": "Local neuf de 422 m² en rez-de-chaussée, livré brut (Vitry-sur-Seine)",
+   "ville": "Vitry-sur-Seine",
+   "adresse": "15 rue Georges Urbain",
+   "dept": "94",
+   "agence": "Anfriani",
+   "ref": "3354-3",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-vitry-sur-seine-residence-les-terrasses-du-parc-733869.html",
+   "prix": 844000,
+   "surface": 422,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « Local d'activité neuf de 422 m² » ; « en rez-de-chaussée d'un programme résidentiel neuf de 110 logements » ; « Local livré en coque brute, fluides en attente » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "sur_place",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "844 000 € HT (« à partir de 2 000 €/m² HT »). Livraison annoncée pour octobre 2026 : achèvement à confirmer. 6 places en sous-sol en option, à 18 000 € TTC l'unité. Une cellule voisine de 262 m² est publiée à part. Fiche publiée il y a 3 mois. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Coque neuve en pied d'immeuble : le classement ERP dépendra de l'aménagement (autorisation de travaux nécessaire).",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "L",
+    "M",
+    "X"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "colombes-immprove-local-mixte-face-marche-vitrine-11m-211",
+   "titre": "Local mixte commerce et bureaux de 211 m² face au marché (Colombes)",
+   "ville": "Colombes",
+   "adresse": "",
+   "dept": "92",
+   "agence": "Immprove Paris IDF",
+   "ref": "13128430G",
+   "url": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-colombes-face-au-marche-740156.html",
+   "prix": 390000,
+   "surface": 211,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « à la vente ainsi qu'à la location un espace mixte bureaux/local commercial de 211 m² » ; « Linéaire de vitrine : 11,50m » ; rez-de-chaussée de 110,72 m² avec mezzanine, sous-sol de 100,44 m² ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "proximite",
+   "transports": [
+    {
+     "mode": "Transilien",
+     "ligne": "L",
+     "station": "Colombes",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "390 000 € (≈ 1 848 €/m²), honoraires de 7 % HT en sus. Proposé à la vente ou à la location : à confirmer. Près de la moitié de la surface est en sous-sol (hauteur de 4,50 m par endroits). Fiche publiée il y a 2 mois. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Local en face du marché, avec vitrine et double accès. L'accueil du public en sous-sol est à étudier.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M",
+    "W"
+   ],
+   "nature": "vente_ou_location"
+  },
+  {
+   "_id": "les-mureaux-evolis-murs-commerciaux-occupes-rdc-200",
+   "titre": "Murs commerciaux occupés de 200 m² en rez-de-chaussée (Les Mureaux)",
+   "ville": "Les Mureaux",
+   "adresse": "",
+   "dept": "78",
+   "agence": "Evolis Siège",
+   "ref": "2205410-0",
+   "url": "https://www.geolocaux.com/annonce/vente-murs-commerciaux-les-mureaux-secteur-dynamique-741476.html",
+   "prix": 550000,
+   "surface": 200,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « des murs commerciaux déjà occupés, garantissant un revenu locatif immédiat » ; 200 m² en rez-de-chaussée ; locataire, type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [],
+   "statut": "en_vente",
+   "occupe": true,
+   "notes": "550 000 € (2 750 €/m²), honoraires en sus. Vendu occupé : placement, pas une occupation directe. Loyer, bail et activité du locataire non publiés : à demander. Fiche publiée il y a 2 mois. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Local commercial occupé. Classement ERP à demander.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "murs_occupes"
+  },
+  {
+   "_id": "paris10-alex-bolton-ensemble-mixte-goncourt-verriere-cour-236",
+   "titre": "Ensemble mixte de 236 m² avec verrière et cour, accès indépendants (Paris 10e, Goncourt)",
+   "ville": "Paris 10e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "Alex Bolton",
+   "ref": "2201491-0V",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-paris-10e-proche-goncourt-742414.html",
+   "prix": 2836800,
+   "surface": 236,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un ensemble mixte (bureaux / locaux commerciaux / habitation) » ; rez-de-chaussée commercial en trois lots de 97, 27,3 et 26 m² ; « accès indépendant » pour chaque lot ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "11",
+     "station": "Goncourt",
+     "distance": null,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "2 836 800 € pour l'ensemble (12 000 €/m²), honoraires de 5 % HT en sus ; vente par lot possible. Environ 150 m² de commerce au rez-de-chaussée, en trois lots ; à l'étage, 55,7 m² de bureaux et 30,4 m² d'habitation. Distinct du 227 m² de l'avenue Claude-Vellefaux déjà sur le radar (un seul niveau, 8 000 €/m²). Fiche mise à jour il y a 28 jours. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Lots rénovés à usage commercial autour d'une cour. Possibilité de réunir les lots et classement ERP à vérifier.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M",
+    "W"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "paris14-leaseo-commerce-duplex-vitrine-16m-mouton-duvernet-162",
+   "titre": "Commerce en duplex de 162 m² avec 16 m de vitrine (Paris 14e, Mouton-Duvernet)",
+   "ville": "Paris 14e",
+   "adresse": "",
+   "dept": "75",
+   "agence": "Leaseo",
+   "ref": "29496GEO",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-paris-14-immeuble-pierre-de-taille-748427.html",
+   "prix": 1100000,
+   "surface": 162,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « un commerce en duplex avec vitrine et accès sur rue » ; 95 m² au rez-de-chaussée et 67 m² en sous-sol ; « Aucune contrainte porteuse, cloisons amovibles » ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "4",
+     "station": "Mouton-Duvernet",
+     "distance": 117,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "6",
+     "station": "Denfert-Rochereau",
+     "distance": 358,
+     "confirme": true
+    },
+    {
+     "mode": "RER",
+     "ligne": "B",
+     "station": "Denfert-Rochereau",
+     "distance": 358,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "1 100 000 € (≈ 6 790 €/m²), honoraires non précisés. Disponible immédiatement, aménagé en deux lots. Seulement 95 m² de plain-pied. Fiche publiée il y a 1 mois. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Boutique à long linéaire de vitrine. L'accueil du public en sous-sol est à étudier.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M"
+   ],
+   "nature": "vente"
+  },
+  {
+   "_id": "paris12-bnp-ancienne-agence-bancaire-wattignies-rdc-sous-sol-302",
+   "titre": "Ancienne agence bancaire de 302 m², dont 101 m² en rez-de-chaussée (Paris 12e, rue de Wattignies)",
+   "ville": "Paris 12e",
+   "adresse": "36 rue de Wattignies",
+   "dept": "75",
+   "agence": "BNP Paribas Real Estate Transaction Commerce",
+   "ref": "OVCOM2645278",
+   "url": "https://www.geolocaux.com/annonce/vente-local-commercial-paris-12eme-748945.html",
+   "prix": 750000,
+   "surface": 302,
+   "erp": "verifier",
+   "erpDetail": "Annonce : « les murs à vendre d'un local commercial d'une surface totale de 301 m², anciennement occupé par une agence bancaire » ; « 101,14 m² en rez-de-chaussée sur rue » et environ 200 m² en sous-sol ; type et catégorie ERP non cités",
+   "erpSource": "",
+   "profil": "transformable",
+   "parking": "non_precise",
+   "transports": [
+    {
+     "mode": "Métro",
+     "ligne": "6",
+     "station": "Daumesnil",
+     "distance": 421,
+     "confirme": true
+    },
+    {
+     "mode": "Métro",
+     "ligne": "8",
+     "station": "Daumesnil",
+     "distance": 421,
+     "confirme": true
+    },
+    {
+     "mode": "Tram",
+     "ligne": "T3a",
+     "station": "Porte de Charenton",
+     "distance": 501,
+     "confirme": true
+    }
+   ],
+   "statut": "en_vente",
+   "occupe": false,
+   "notes": "750 000 € hors droits et hors honoraires (≈ 2 483 €/m²). Les deux tiers de la surface sont en sous-sol (archives, ancienne salle des coffres). Vente uniquement. Fiche mise à jour il y a 21 jours. Ouverte et vérifiée le 23/12/2026 (Geolocaux).",
+   "analyseV": "Ancienne agence bancaire : l'activité a cessé, donc le type W n'est pas déclaré. Le sous-sol se prête surtout à des réserves.",
+   "nouveau": true,
+   "ajoute": 1798006019706,
+   "vu": "2026-12-23",
+   "typesDeclares": [],
+   "typesPotentiels": [
+    "M",
+    "W"
+   ],
+   "nature": "vente"
   }
  ],
  "veille": {
-  "date": "22/12/2026",
+  "date": "23/12/2026",
   "statut": "ok",
-  "ajouts": 25,
-  "message": "Veille du 22/12/2026 : 25 nouvelles annonces vérifiées, 873 → 898 annonces, dont 23 trouvées sur Geolocaux (relu dans les 8 départements) et 2 hôtels à Argenteuil. BureauxLocaux reste inaccessible (HTTP 403, 7e jour) ; ParuVendu bloque une partie des fiches par CAPTCHA. Foncia, Laforêt, FNAIM et EOL relus."
+  "ajouts": 15,
+  "message": "Veille du 23/12/2026 : 15 nouvelles annonces vérifiées, 898 → 913 annonces (13 sur Geolocaux, 2 sur ParuVendu, dont une ancienne école à Épône). BureauxLocaux reste inaccessible (HTTP 403, 8e jour). Foncia, Laforêt, FNAIM et EOL relus."
  }
 }

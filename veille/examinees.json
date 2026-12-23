@@ -9608,5 +9608,334 @@
   "date": "2026-12-22",
   "decision": "ecartee",
   "motif": "Paris 12e 150 m² : fonds de commerce"
+ },
+ "1291859859": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Ancienne école : château et bâtiments indépendants de 4 000 m² sur 13 hectares (Épône)",
+  "_id": "epone-expertimo-ancienne-ecole-chateau-domaine-13-hectares-4000"
+ },
+ "1293480347": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Ancien restaurant-brasserie de 224 m² avec terrasse, jardin et cave (Corbeil-Essonnes)",
+  "_id": "corbeil-essonnes-3gimmo-ancien-restaurant-brasserie-jardin-cave-224"
+ },
+ "geolocaux-652194": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Ancienne agence bancaire de 217 m² de plain-pied, grande vitrine (Châtenay-Malabry)",
+  "_id": "chatenay-malabry-bnp-ancienne-agence-bancaire-plain-pied-vitrine-217"
+ },
+ "geolocaux-670185": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Local commercial de 196 m² en rez-de-chaussée avec 5 places (Louvres)",
+  "_id": "louvres-bnp-local-commercial-rdc-residence-du-parc-5-places-196"
+ },
+ "geolocaux-687990": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Local commercial de 180 m² sur deux niveaux, façade de 12 m (Paris 16e)",
+  "_id": "paris16-foncia-local-commercial-facade-12m-rdc-sous-sol-180"
+ },
+ "geolocaux-691022": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Murs commerciaux loués de 173 m² (L'Île-Saint-Denis)",
+  "_id": "ile-saint-denis-scamac-murs-commerciaux-loues-173"
+ },
+ "geolocaux-700632": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Commerce de 170 m² avec 15 m de vitrine, rue de la Convention (Paris 15e)",
+  "_id": "paris15-data-immo-commerce-rue-de-la-convention-vitrine-15m-170"
+ },
+ "geolocaux-705377": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Local commercial de 188 m² sur trois niveaux près de la gare de Lyon (Paris 12e)",
+  "_id": "paris12-evolis-local-gare-de-lyon-rdc-entresol-sous-sol-188"
+ },
+ "geolocaux-711762": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Local commercial de 165 m² à double extraction avec appartement de 94 m² (Paris 13e, Nationale)",
+  "_id": "paris13-wellstone-local-commercial-extraction-et-appartement-259"
+ },
+ "geolocaux-733869": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Local neuf de 422 m² en rez-de-chaussée, livré brut (Vitry-sur-Seine)",
+  "_id": "vitry-sur-seine-anfriani-local-neuf-coque-brute-terrasses-du-parc-422"
+ },
+ "geolocaux-740156": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Local mixte commerce et bureaux de 211 m² face au marché (Colombes)",
+  "_id": "colombes-immprove-local-mixte-face-marche-vitrine-11m-211"
+ },
+ "geolocaux-741476": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Murs commerciaux occupés de 200 m² en rez-de-chaussée (Les Mureaux)",
+  "_id": "les-mureaux-evolis-murs-commerciaux-occupes-rdc-200"
+ },
+ "geolocaux-742414": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Ensemble mixte de 236 m² avec verrière et cour, accès indépendants (Paris 10e, Goncourt)",
+  "_id": "paris10-alex-bolton-ensemble-mixte-goncourt-verriere-cour-236"
+ },
+ "geolocaux-748427": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Commerce en duplex de 162 m² avec 16 m de vitrine (Paris 14e, Mouton-Duvernet)",
+  "_id": "paris14-leaseo-commerce-duplex-vitrine-16m-mouton-duvernet-162"
+ },
+ "geolocaux-748945": {
+  "date": "2026-12-23",
+  "decision": "retenue",
+  "motif": "Ancienne agence bancaire de 302 m², dont 101 m² en rez-de-chaussée (Paris 12e, rue de Wattignies)",
+  "_id": "paris12-bnp-ancienne-agence-bancaire-wattignies-rdc-sous-sol-302"
+ },
+ "geolocaux-665675": {
+  "date": "2026-12-23",
+  "decision": "doublon",
+  "motif": "Serris West Park 584 m² = 361 m² (restaurant) + 223 m² (showroom), tous deux au radar",
+  "_id": "serris-parc-international-locaux-commerciaux-361"
+ },
+ "geolocaux-744483": {
+  "date": "2026-12-23",
+  "decision": "doublon",
+  "motif": "Brie-Comte-Robert 922 m² : 618 m² RDC + 304 m² R+1, même programme neuf",
+  "_id": "brie-comte-robert-vefa-922"
+ },
+ "geolocaux-750828": {
+  "date": "2026-12-23",
+  "decision": "doublon",
+  "motif": "Paris 18e Montmartre 248 m² (99 m² RDC, intérêt collectif), 1 500 000 € : même local que le radar (252 m², 98 m² RDC, 1 850 000 €)",
+  "_id": "paris18-montmartre-252"
+ },
+ "geolocaux-682732": {
+  "date": "2026-12-23",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : Levallois 328 m², déjà jugé le 16/11 (BL 42356663)",
+  "_id": "levallois-perret-rdc-307"
+ },
+ "geolocaux-676260": {
+  "date": "2026-12-23",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : Issy 325 m² (Consult'Im, 1 850 000 €) / 350 m² du radar (Expertimo, 1 950 000 €), même secteur Les Moulineaux",
+  "_id": "issy-les-moulineaux-trois-moulins-local-commercial-rdc-350"
+ },
+ "geolocaux-692704": {
+  "date": "2026-12-23",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : Boulogne 188 m² (Immprove, 1 300 000 €) / série 185-187 m² à 1 350 000 € jugée les 17/11 et 01/12",
+  "_id": "boulogne-porte-saint-cloud-locaux-rdc-vitrine-issue-secours-pmr-216"
+ },
+ "1298527973": {
+  "date": "2026-12-23",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : Maisons-Alfort 199 m² loué à une salle de sport (Citya, mandat 856) / RDC de 195,68 m² du radar (Citya, mandat 855)",
+  "_id": "maisons-alfort-citya-grand-local-avenue-passante-2-niveaux-273"
+ },
+ "1288978973": {
+  "date": "2026-12-23",
+  "decision": "doublon",
+  "motif": "Paris 19e Buttes-Chaumont 235 m², 950 000 €, Optimhome : même texte, republication accessible",
+  "_id": "paris19-buttes-chaumont-local-sous-plex-salle-sport-vestiaires-235"
+ },
+ "1296447503": {
+  "date": "2026-12-23",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : Neuilly boulangerie 260 m² (cession de parts, murs et fonds), même agent",
+  "_id": "neuilly-sur-seine-murs-commerciaux-loues-boutique-angle-labo-260"
+ },
+ "geolocaux-680234": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Tremblay-en-France : surfaces contradictoires (663 / 568 m²), prix « à partir de », fiche de 11 mois"
+ },
+ "geolocaux-707106": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Antony 334 m² : 120 m² d'habitation, 133 m² de commerce ; déjà écarté (BL 42355282)"
+ },
+ "geolocaux-707395": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Melun 1 194 m² : 8 appartements et 3 commerces, immeuble de rapport"
+ },
+ "geolocaux-712733": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Ableiges 1 700 m² : 13 appartements et une maison"
+ },
+ "geolocaux-729186": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Paris 15e 207 m² : bureaux, 146 m² hors mezzanine non Carrez, dont 81 m² en RDC"
+ },
+ "geolocaux-740148": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Les Clayes-sous-Bois 166 m² : texte « à la location » malgré un prix de 295 000 € ; à examiner (déjà écarté sous 43567638)"
+ },
+ "geolocaux-743408": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Noisy-le-Sec 635 m² : non livré (septembre 2027)"
+ },
+ "geolocaux-746801": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Guyancourt restaurant 347 m² : prix sur demande ; déjà écarté sous 43312792"
+ },
+ "geolocaux-747143": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Paris 17e 159 m² : 84 m² de commerce, 40 m² de mezzanine sous combles et caves"
+ },
+ "geolocaux-748178": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Saint-Rémy-lès-Chevreuse 183 m², 430 000 € : fiche sans aucun descriptif, à examiner"
+ },
+ "geolocaux-562495": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Fresnes : surfaces contradictoires (813 / 553 m²), bureaux sur 3 niveaux, disponible 12 mois après accord"
+ },
+ "1298948489": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Ivry 201 m² (SAFTI) : bureaux, étage non précisé ; déjà écarté sous pv-1295797936"
+ },
+ "1298958431": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Bagnolet 187 m² : plateau de bureaux au 2e étage"
+ },
+ "1298967751": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Orly 400 m² : coque brute, commune et livraison contradictoires ; déjà écarté sous paruvendu-1297653816"
+ },
+ "1298967768": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Villiers-sur-Marne 161 m² : livraison au 2e trimestre 2028"
+ },
+ "1298977811": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Essonne, hôtel de 47 chambres 1 800 m² : commune non publiée, prix du fonds sur demande (murs 3 139 815 €)"
+ },
+ "1298977812": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Essonne, hôtel de 104 chambres et restaurant : murs à 7 283 815 €, au-delà de 6 M€ ; commune non publiée"
+ },
+ "1296576217": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Rueil-Malmaison restaurant 254 m² : fonds de commerce"
+ },
+ "1298961387": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Paris Est 112 m² : < 150 m²"
+ },
+ "1285610266": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Saint-Denis 120 m² : fonds ou bail à céder"
+ },
+ "1288310558": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Versailles 50 m² : cession de bail"
+ },
+ "fnaim-51680717": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Montreuil 389 m² occupé : garage loué de 334 m² et maison louée de 55 m²"
+ },
+ "foncia-00652458": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Enghien 628 m² : immeuble de rapport, 3 commerces et 4 appartements"
+ },
+ "foncia-00765982": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Corbeil-Essonnes 192 m² : immeuble de rapport, 1 commerce et 4 appartements"
+ },
+ "foncia-00837051": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Houilles : immeuble de rapport, commerce de 43 m²"
+ },
+ "foncia-00867712": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Gonesse : 11 logements"
+ },
+ "foncia-00877949": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Groslay : immeuble de rapport sans détail"
+ },
+ "foncia-00878335": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Épinay-sur-Seine : trois logements"
+ },
+ "eol-107244": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Serris : programme de showrooms et bureaux vendus par lots"
+ },
+ "eol-107249": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Serris : programme de showrooms et bureaux vendus par lots"
+ },
+ "eol-107275": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Serris : programme de showrooms, prix du seul lot de 183 m²"
+ },
+ "eol-107294": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Serris : bureaux au 3e étage, 143 m²"
+ },
+ "eol-106132": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Saint-Pierre-du-Perray : même programme neuf que eol-106138"
+ },
+ "eol-106135": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Saint-Pierre-du-Perray : même programme neuf que eol-106138"
+ },
+ "eol-132521": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Moissy-Cramayel : VEFA"
+ },
+ "eol-146049": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "Trappes 255 m² : texte « à la location », programme de lots, prix au m²"
+ },
+ "eol-78488": {
+  "date": "2026-12-23",
+  "decision": "ecartee",
+  "motif": "La Courneuve 537 m², 1 503 600 € : texte « à la location » pour 705 m², surface contradictoire ; à examiner"
  }
 }
