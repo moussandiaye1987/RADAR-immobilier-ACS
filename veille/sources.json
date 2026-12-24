@@ -159,5 +159,15 @@
   "republications": "BureauxLocaux (collecté chaque jour) republie la plupart des agences présentes sur SeLoger Bureaux & Commerces ; vérifié par recherche web le 15/11/2026 pour BNP Paribas RE, EOL, Investisseur Immo, Jauly, OPE Immo. Correspondances : veille/equivalences.json.",
   "alertes_officielles": "SeLoger / SeLoger Bureaux & Commerces, PAP, Leboncoin, Logic-Immo, BureauxLocaux, ParuVendu proposent des alertes e-mail gratuites avec un compte personnel. Non activé : la routine n'a pas accès à une messagerie (voir veille/AUDIT_2026-11-14.md et le message du 15/11/2026).",
   "api_flux": "Aucune API ni flux RSS officiels en lecture trouvés pour SeLoger Bureaux & Commerces ; les « API » trouvées sont des extracteurs tiers (Apify, XCrawl) : exclus."
+ },
+ "orpi": {
+  "acces": "ok (testé le 24/12/2026, HTML rendu côté serveur)",
+  "recherche": [
+   "https://www.orpi.com/commerces-entreprises/acheter/annonces-immobilieres-ile-de-france/"
+  ],
+  "pagination": "?page=N (17 pages, 249 annonces de vente au 24/12/2026)",
+  "origine": "lien présent sur https://www.orpi.com/commerces-entreprises/annonces-immobilieres-essonne/vente-local-commercial/, page trouvée par recherche web ; chemins permis par robots.txt",
+  "lecture": "liens /commerces-entreprises/annonce-vente-<type>-<ville>-<cp>-<identifiant>/ ; types local-commercial, bureau, local-activite, entrepot, fonds-de-commerce, terrain",
+  "remarque": "Ouvrir chaque fiche : la commune affichée peut différer du texte (Cachan / Choisy-le-Roi, Coulommiers / Boissy-le-Châtel), la surface peut inclure un logement et un « local commercial » peut être un fonds. Pas de date de publication."
  }
 }

@@ -9937,5 +9937,413 @@
   "date": "2026-12-23",
   "decision": "ecartee",
   "motif": "La Courneuve 537 m², 1 503 600 € : texte « à la location » pour 705 m², surface contradictoire ; à examiner"
+ },
+ "orpi-1f97d92c": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Ancienne église réunie à une ancienne imprimerie, 472 m² à rénover (Clamart, rue du Moulin de Pierres)",
+  "_id": "clamart-orpi-ancienne-eglise-et-imprimerie-moulin-de-pierres-472"
+ },
+ "orpi-6f9824ef": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Murs de restaurant libres de 433 m² avec verrière et ascenseur, face au château (Rambouillet)",
+  "_id": "rambouillet-orpi-murs-restaurant-libres-face-chateau-verriere-433"
+ },
+ "orpi-7ca84bb4": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Murs de boutique de 164 m², dont 87 m² en rez-de-chaussée (Paris 5e, Quartier latin)",
+  "_id": "paris05-orpi-murs-boutique-quartier-latin-rdc-caves-164"
+ },
+ "orpi-a16681e7": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Ancien centre dentaire de 163 m², 8 cabines, au 1er étage (Choisy-le-Roi, face à la gare)",
+  "_id": "choisy-le-roi-orpi-ancien-centre-dentaire-8-cabines-gare-etage-163"
+ },
+ "orpi-49ee239e": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Restaurant de 154 m², murs et fonds avec licence IV, et appartement de 33 m² (Vaires-sur-Marne)",
+  "_id": "vaires-sur-marne-orpi-restaurant-murs-et-fonds-licence-iv-appartement-180"
+ },
+ "orpi-6f1d509b": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Showroom rénové de 150 m² avec stockage, appartement et parking, 350 m² au total (Poissy)",
+  "_id": "poissy-orpi-showroom-renove-stockage-appartement-10-places-350"
+ },
+ "orpi-36f876b7": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Ancienne pharmacie de 201 m², murs libres, deux entrées, accès PMR (Menucourt)",
+  "_id": "menucourt-orpi-ancienne-pharmacie-murs-libres-pmr-201"
+ },
+ "orpi-91-0965": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Bâtiment de 636 m² avec showroom, bureaux et stockage sur 1 500 m² de terrain (Bures-sur-Yvette)",
+  "_id": "bures-sur-yvette-orpi-batiment-activite-showroom-bureaux-terrain-636"
+ },
+ "orpi-0b9a8c9a": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Cabinet médical de 265 m² accessible PMR sur 860 m² de terrain (Goussainville)",
+  "_id": "goussainville-orpi-cabinet-medical-pmr-terrain-860-265"
+ },
+ "orpi-dc45291e": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local de 254 m² sous verrière à 10 m de hauteur, deux niveaux (Paris 11e, rue Jean-Pierre Timbaud)",
+  "_id": "paris11-orpi-loft-verriere-10m-timbaud-usage-mixte-254"
+ },
+ "orpi-f321369e": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local d'activité de 829 m² au sol, dont 336 m² Carrez, hauteur 3,88 m (Paris 10e, quai de Jemmapes)",
+  "_id": "paris10-orpi-local-activite-quai-de-jemmapes-hsp-3m88-pmr-829"
+ },
+ "orpi-5bc38b88": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local commercial de 279 m² à rénover, accès PMR et 6 places en sous-sol (Le Perreux-sur-Marne)",
+  "_id": "le-perreux-sur-marne-orpi-local-commercial-pmr-6-places-279"
+ },
+ "orpi-91-1068": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local commercial de 193 m² aménagé pour une activité médicale, 5 places (Chilly-Mazarin)",
+  "_id": "chilly-mazarin-orpi-local-medical-rdc-libre-5-places-193"
+ },
+ "orpi-579c9b78": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local de 197 m² avec showroom de 125 m² sur 1 978 m² de terrain (Boissy-le-Châtel)",
+  "_id": "boissy-le-chatel-orpi-local-showroom-atelier-terrain-1978-197"
+ },
+ "orpi-378644bd": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Murs commerciaux indépendants de 230 m², loués (Ormesson-sur-Marne)",
+  "_id": "ormesson-sur-marne-orpi-murs-commerciaux-loues-independants-230"
+ },
+ "orpi-b4c008ad": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Entrepôt de 460 m² avec showroom et coin boutique, loué (Saâcy-sur-Marne)",
+  "_id": "saacy-sur-marne-orpi-entrepot-showroom-boutique-loue-460"
+ },
+ "paruvendu-1296614016": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local de 249 m² en rue piétonne, dont 128 m² en rez-de-chaussée (Vitry-sur-Seine)",
+  "_id": "vitry-sur-seine-iad-local-rue-pietonne-rdc-remise-sous-sol-249"
+ },
+ "paruvendu-1296614026": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Restaurant murs et fonds avec licence IV et logement à l'étage, 303 m² (Le Vésinet)",
+  "_id": "le-vesinet-iad-restaurant-murs-et-fonds-licence-iv-logement-303"
+ },
+ "paruvendu-1297703095": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Murs commerciaux de 243 m², façade de 7 m, à côté de la gare (Cergy)",
+  "_id": "cergy-iad-murs-commerciaux-facade-7m-proche-gare-243"
+ },
+ "geolocaux-661722": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local commercial indépendant de 473 m², vitrine de 12 m et trois entrées (Paris 12e, rue de Cotte)",
+  "_id": "paris12-alex-bolton-local-independant-cotte-aligre-vitrine-12m-473"
+ },
+ "geolocaux-712367": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local neuf de 285 m² affecté à l'intérêt collectif, dont 82 m² en rez-de-chaussée (Paris 11e, métro Voltaire)",
+  "_id": "paris11-alex-bolton-atelier-2-neuf-interet-collectif-voltaire-rdc-sous-sol-285"
+ },
+ "geolocaux-712368": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local commercial neuf de 164 m², dont 73 m² en rez-de-chaussée (Paris 11e, métro Voltaire)",
+  "_id": "paris11-alex-bolton-atelier-4-neuf-voltaire-cour-rdc-sous-sol-164"
+ },
+ "geolocaux-720103": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Murs de restaurant loués de 160 m² avec licence IV et extraction (Paris 8e, Madeleine)",
+  "_id": "paris08-immprove-murs-restaurant-licence-iv-madeleine-loues-160"
+ },
+ "geolocaux-721915": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Deux boutiques contiguës louées, 153 m² (Paris 16e, métro Victor Hugo)",
+  "_id": "paris16-consultim-deux-boutiques-louees-victor-hugo-optique-153"
+ },
+ "geolocaux-727892": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Locaux commerciaux rénovés de 166 m² en rez-de-chaussée, en partie loués (Viry-Châtillon)",
+  "_id": "viry-chatillon-evolis-locaux-commerciaux-renoves-partiellement-loues-166"
+ },
+ "geolocaux-733867": {
+  "date": "2026-12-24",
+  "decision": "retenue",
+  "motif": "Local d'activité neuf n° 2 de 262 m² en rez-de-chaussée, livré brut (Vitry-sur-Seine)",
+  "_id": "vitry-sur-seine-anfriani-local-neuf-n2-terrasses-du-parc-262"
+ },
+ "geolocaux-509174": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Villejuif 171 m² : VEFA livrable en 2024, fiche non mise à jour depuis 6 mois",
+  "_id": ""
+ },
+ "geolocaux-574483": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Paris 20e 672 m² : doublon possible de paris20-cbre-commerce-neuf-657 (programme neuf, aire de livraison dédiée), prix différent (2 100 000 €)",
+  "_id": ""
+ },
+ "geolocaux-601076": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Pringy 1 014 m² : fiche retirée (HTTP 410)",
+  "_id": ""
+ },
+ "geolocaux-664448": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Saint-Maur 185 m² : fiche retirée (HTTP 410)",
+  "_id": ""
+ },
+ "geolocaux-704055": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Serris 632 m² : fiche retirée (HTTP 410)",
+  "_id": ""
+ },
+ "geolocaux-670159": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Saint-Ouen 274 m² : fiche retirée (HTTP 410)",
+  "_id": ""
+ },
+ "geolocaux-688755": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Livry-Gargan 248 m² : fiche sans descriptif",
+  "_id": ""
+ },
+ "geolocaux-714257": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Ivry 214 m² : VEFA, livraison fin 2028",
+  "_id": ""
+ },
+ "geolocaux-721059": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Coulommiers 182 m² : partie commerciale de 132 m² seulement",
+  "_id": ""
+ },
+ "geolocaux-750477": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Coulommiers 179 m² : immeuble surtout d'habitation (commerce de 64 m²)",
+  "_id": ""
+ },
+ "geolocaux-636895": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "bâtiment indépendant de 260 m² reconçu par un architecte, hauteur 5,50 m, bail neuf de 2024 ; prix publié 1 500 000 €",
+  "_id": "suresnes-pierre-dupont-batiment-independant-hsp5-5-loue-260"
+ },
+ "geolocaux-652365": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "même agence, 1 485 m², 1 995 000 €",
+  "_id": "saint-thibault-des-vignes-local-1484"
+ },
+ "geolocaux-709561": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "RDC d'angle de plain-pied, 10 places en sous-sol ; 544 m², 2 790 000 €",
+  "_id": "paris20-flagship-murs-boutique-angle-plain-pied-550"
+ },
+ "geolocaux-710973": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "Parc de la Butte aux Bergers, 932 m² en RDC à 2 150 €/m² = 2 003 800 €",
+  "_id": "louvres-noyer-malice-932"
+ },
+ "geolocaux-750924": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "192 m² avec terrasse et sous-sol, Faidherbe, même prix",
+  "_id": "paris11-faidherbe-local-commercial-rdc-vitre-7-parkings-192"
+ },
+ "geolocaux-752182": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "150,85 m² en RDC, même prix de 155 000 €",
+  "_id": "evry-local-commercial-rdc-facade-vitree-25m-150"
+ },
+ "geolocaux-677274": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "ancienne crèche de 487 m² ; même bien déjà vérifié via BL 40312178",
+  "_id": "chaville-487"
+ },
+ "geolocaux-751757": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "156 m² dont 84 m² en RDC, façade d'angle, double entrée ; prix publié 460 000 €",
+  "_id": "montreuil-carnot-murs-local-double-acces-156"
+ },
+ "paruvendu-1296613930": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Rueil 200 m² : bar-tabac, fonds avec loyer",
+  "_id": ""
+ },
+ "paruvendu-1298982827": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Cergy restaurant 465 m² : nature de la cession (murs ou fonds) non précisée",
+  "_id": ""
+ },
+ "paruvendu-1299011646": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Colombes 183 m² : commerce de 108 m² seulement, le reste en habitation",
+  "_id": ""
+ },
+ "paruvendu-1294524415": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Melun restaurant 190 m² : fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1288941854": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "Meaux 910 m² GHT réf. 940050478",
+  "_id": "meaux-showroom-entrepot-910"
+ },
+ "eol-8476": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Ozoir-la-Ferrière 3 254 m² : entrepôt logistique à quais, aucun usage recevant du public décrit",
+  "_id": ""
+ },
+ "orpi-f20c0a4d": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Chars 2 000 m², hôtel de 42 chambres et 3 salles : le texte situe le bien « dans l'Oise », hors des 8 départements ; à examiner",
+  "_id": ""
+ },
+ "orpi-e33f4271": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Paris 6e rue Mazarine 188 m² : boutique de 34 m² en RDC, le reste en sous-sol et caves",
+  "_id": ""
+ },
+ "orpi-fe469e89": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Paris 19e : 114 m² environ (< 150 m²)",
+  "_id": ""
+ },
+ "orpi-b953d52a": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Champigny 563 m², 1 099 000 € : doublon possible de champigny-local-activite-bureaux-hsp-4-5m-556",
+  "_id": ""
+ },
+ "orpi-91-0984": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Champlan 490 m² : activité et stockage, aucun usage recevant du public décrit",
+  "_id": ""
+ },
+ "orpi-91-0986": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Marcoussis 379 m² : local d'activité brut, déjà écarté sous BL 43566254",
+  "_id": ""
+ },
+ "orpi-91-1121": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Verrières-le-Buisson 800 m² : quatre locaux d'activité loués, activités non publiées",
+  "_id": ""
+ },
+ "orpi-91-1054": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Vert-le-Grand 190 m² : ancien bar avec logement de 98 m² au sol, partie commerciale < 150 m²",
+  "_id": ""
+ },
+ "orpi-55a5ed2e": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Paris 18e 412 m², 1 090 000 € : plateau de bureaux, niveau non précisé ; à examiner",
+  "_id": ""
+ },
+ "orpi-187851b4": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Noisy-le-Sec 337 m² : VEFA, livraison au 3e trimestre 2027",
+  "_id": ""
+ },
+ "orpi-6aca3ac3": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Noisy-le-Sec 325 m² : VEFA, livraison au 3e trimestre 2027",
+  "_id": ""
+ },
+ "orpi-75-0187": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Paris 12e 412 m² : neuf appartements, 6,5 M€",
+  "_id": ""
+ },
+ "orpi-817b9d47": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Paris 13e 155 m² : prix contradictoire (840 000 € affichés, 888 000 € dans le texte) ; à examiner",
+  "_id": ""
+ },
+ "orpi-91-1044": {
+  "date": "2026-12-24",
+  "decision": "ecartee",
+  "motif": "Brétigny 310 m² : 133 m² d'habitation",
+  "_id": ""
+ },
+ "orpi-91-0972": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "même agence, 550 m², 560 000 €",
+  "_id": "longjumeau-centre-immeuble-550"
+ },
+ "orpi-91-1104": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "même agence, 960 m² ; prix publié 1 280 000 €",
+  "_id": "sainte-genevieve-des-bois-route-de-corbeil-960"
+ },
+ "orpi-91-0946": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "même agence, 300 m², 500 000 €",
+  "_id": "palaiseau-orpi-300"
+ },
+ "orpi-77-0684": {
+  "date": "2026-12-24",
+  "decision": "doublon",
+  "motif": "3 cellules sur environ 3 200 m² de terrain ; 1 925 m², 1 995 000 €",
+  "_id": "pontault-combault-zone-commerciale-1850"
  }
 }
