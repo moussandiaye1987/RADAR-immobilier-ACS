@@ -257,6 +257,19 @@
       "aucun visible ; une annonce GHT Immo au même prix concerne un entrepôt de 360 m² (autre bien)"
      ],
      "conclusion": "fiche non ouverte : statut laissé « probable »"
+    },
+    "examen_2026-12-24": {
+     "fiches_ouvertes": [],
+     "fiches_tentees": [
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--971-1706771",
+      "https://www.bureauxlocaux.com/annonce/vente-local-dactivites-villeneuve-le-roi-94290--41900855"
+     ],
+     "constat": "HTTP 403 sur les deux fiches (BureauxLocaux) ; nouvelle adresse 971-1706771 trouvée par le moteur de recherche",
+     "concordances": [
+      "d'après l'extrait du moteur de recherche seulement : même agence (BNP Paribas Real Estate Activités Sud IDF), 1 215 000 €, 1 196 m² + 271 m² de logement, hauteur d'environ 5 m, cour commune"
+     ],
+     "ecarts": [],
+     "conclusion": "aucune fiche ouverte : preuves insuffisantes, statut laissé « probable »"
     }
    }
   },
@@ -509,6 +522,10 @@
       "un autre extrait de la même agence cite 1 480 m²"
      ],
      "conclusion": "aucune fiche accessible à comparer : statut laissé « probable »"
+    },
+    "examen_2026-12-24": {
+     "fiches_ouvertes": [],
+     "constat": "recherche web refaite : aucune autre fiche accessible (LoopNet refusé par le réseau) ; statut inchangé"
     }
    }
   },
