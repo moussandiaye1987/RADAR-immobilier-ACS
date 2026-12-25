@@ -169,5 +169,18 @@
   "origine": "lien présent sur https://www.orpi.com/commerces-entreprises/annonces-immobilieres-essonne/vente-local-commercial/, page trouvée par recherche web ; chemins permis par robots.txt",
   "lecture": "liens /commerces-entreprises/annonce-vente-<type>-<ville>-<cp>-<identifiant>/ ; types local-commercial, bureau, local-activite, entrepot, fonds-de-commerce, terrain",
   "remarque": "Ouvrir chaque fiche : la commune affichée peut différer du texte (Cachan / Choisy-le-Roi, Coulommiers / Boissy-le-Châtel), la surface peut inclure un logement et un « local commercial » peut être un fonds. Pas de date de publication."
+ },
+ "bnppre": {
+  "acces": "ok (testé le 25/12/2026, HTML rendu côté serveur)",
+  "recherche": "https://www.bnppre.fr/a-vendre/{type}/{departement}/",
+  "types": [
+   "commerce",
+   "local-activite",
+   "bureau"
+  ],
+  "departements": "mêmes identifiants que geolocaux (paris-75 … val-d-oise-95)",
+  "origine": "liens du menu et des pages de liste du site ; robots.txt interdit seulement /search/, /admin/, /user/ et des fichiers techniques",
+  "lecture": "liens de fiches …-OVCOM/OVACT/OVBUR<numero>.html : référence, description, « Catégorie ERP », tableau de surface par niveau, adresse",
+  "remarque": "Site de l'agence, accessible quand BureauxLocaux et SeLoger Bureaux & Commerces sont bloqués : la référence permet de vérifier les correspondances. Au plus 40 liens par page, sans pagination visible, dont des biens proposés d'autres départements : lire aussi les pages de communes. Pas de date de publication. Le prix en tête peut différer du tableau. Beaucoup de plateaux en étage et de VEFA : lire le tableau par niveau."
  }
 }

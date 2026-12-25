@@ -10345,5 +10345,929 @@
   "decision": "doublon",
   "motif": "3 cellules sur environ 3 200 m² de terrain ; 1 925 m², 1 995 000 €",
   "_id": "pontault-combault-zone-commerciale-1850"
+ },
+ "bnppre-OVBUR2534890": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Rez-de-chaussée ERP 5 de 357 m², aménagé pour une crèche ou une école, 4 accès sur rue (Vincennes)",
+  "_id": "vincennes-bnp-rdc-erp5-pmr-celine-robert-ancienne-creche-ou-ecole-357"
+ },
+ "bnppre-OVBUR2648724": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Plateau « classé ERP » de 254 m² en rez-de-chaussée, brut, entrée de plain-pied sur rue (Paris 11e)",
+  "_id": "paris11-bnp-plateau-classe-erp-petite-pierre-brut-plain-pied-254"
+ },
+ "bnppre-OVBUR2536052": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Rez-de-chaussée ERP et PMR de 267 m², rénové (Versailles)",
+  "_id": "versailles-bnp-rdc-erp-pmr-renove-traversant-267"
+ },
+ "bnppre-OVBUR2646697": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Locaux ERP et PMR de 500 m² en rez-de-chaussée, refaits à neuf, 4 accès, divisibles (Évry-Courcouronnes)",
+  "_id": "evry-courcouronnes-bnp-rdc-erp-pmr-champs-elysees-divisible-500"
+ },
+ "bnppre-OVBUR2427636": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Immeuble de 583 m² en pleine propriété, ERP en rez-de-chaussée, avec jardin (Créteil, centre-ville)",
+  "_id": "creteil-bnp-immeuble-bureaux-erp-rdc-pmr-general-leclerc-jardin-583"
+ },
+ "bnppre-OVBUR2535989": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Immeuble indépendant de 920 m², ERP 5e catégorie, activité au rez-de-chaussée et bureaux (Montigny-le-Bretonneux)",
+  "_id": "montigny-le-bretonneux-bnp-immeuble-erp5-faraday-activite-rdc-19-places-920"
+ },
+ "bnppre-OVBUR2534177": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bureaux assimilés commerce de 206 m², ERP 5e catégorie, au pied du tramway (Châtillon)",
+  "_id": "chatillon-bnp-bureaux-assimiles-commerce-rdc-erp5-boulevard-de-vanves-206"
+ },
+ "bnppre-OVBUR2536898": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Local de style industriel de 223 m², rez-de-chaussée ouvert sur rue et mezzanine (Paris 13e, Tolbiac)",
+  "_id": "paris13-bnp-atelier-industriel-rdc-erpable-mezzanine-docteur-laurent-223"
+ },
+ "bnppre-OVBUR2645198": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bureaux de 581 m² en rez-de-chaussée et sous-sol, entrée indépendante, ERP possible (Paris 11e, Saint-Maur)",
+  "_id": "paris11-bnp-bureaux-rdc-erp-possible-pmr-jean-aicard-saint-maur-581"
+ },
+ "bnppre-OVBUR2529218": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bureaux rénovés de 432 m², dont 337 m² en rez-de-chaussée, double accès, ERP possible (Paris 18e, Jules Joffrin)",
+  "_id": "paris18-bnp-bureaux-renoves-rdc-erp-possible-duhesme-joffrin-432"
+ },
+ "bnppre-OVBUR2423318": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bureaux de 276 m² sur trois niveaux, entrée indépendante, ERP possible au rez-de-chaussée (Paris 14e, Pernety)",
+  "_id": "paris14-bnp-bureaux-entree-independante-erp-possible-pernety-boyer-barret-276"
+ },
+ "bnppre-OVBUR2534615": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bureaux de 270 m² en rez-de-chaussée surélevé, entrée indépendante et 6 places (Paris 20e)",
+  "_id": "paris20-bnp-bureaux-rdc-sureleve-entree-independante-vignoles-6-places-270"
+ },
+ "bnppre-OVBUR2640181": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bâtiment atypique sous verrière de 360 m², entièrement rénové, accès indépendant (Vincennes)",
+  "_id": "vincennes-bnp-batiment-atypique-verriere-renove-sabotiers-360"
+ },
+ "bnppre-OVBUR2535918": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Immeuble indépendant de 499 m² en pleine propriété, près du tramway Belvédère (Suresnes)",
+  "_id": "suresnes-bnp-immeuble-independant-r2-pleine-propriete-carnot-499"
+ },
+ "bnppre-OVBUR2529053": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bureaux de 438 m², dont 252 m² en rez-de-chaussée, entrée sur rue et accès PMR (Boulogne-Billancourt, Marcel Sembat)",
+  "_id": "boulogne-bnp-bureaux-rdc-angle-pmr-entree-independante-paul-bert-438"
+ },
+ "bnppre-OVBUR2310955": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Ancien centre médical de 323 m² en rez-de-chaussée, à rénover, entrée sur rue (Charenton-le-Pont)",
+  "_id": "charenton-le-pont-bnp-ancien-centre-medical-rdc-rue-du-cadran-323"
+ },
+ "bnppre-OVBUR2640118": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bâtiment indépendant de 327 m² sur terrain clos, près de l'A115 (Sannois)",
+  "_id": "sannois-bnp-batiment-independant-bureaux-terrain-clos-442-327"
+ },
+ "bnppre-OVBUR2425023": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Plateau de 270 m² en rez-de-chaussée avec jardin privatif de 73 m² (Levallois-Perret)",
+  "_id": "levallois-perret-bnp-plateau-rdc-jardin-privatif-jules-guesde-270"
+ },
+ "orpi-bdd36ddc": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Entrepôt de 1 000 m² sur deux niveaux, proposé notamment pour une salle de sport (Les Lilas)",
+  "_id": "les-lilas-orpi-entrepot-deux-niveaux-quai-monte-charge-salle-de-sport-1000"
+ },
+ "orpi-8dca0e4b": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Ensemble de deux bâtiments de 1 294 m² (activité et bureaux) avec 13 places, projet sportif évoqué (Le Perreux-sur-Marne)",
+  "_id": "le-perreux-sur-marne-orpi-ensemble-activite-bureaux-projet-padel-13-places-1294"
+ },
+ "orpi-8604b3f7": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bâtiment indépendant de 265 m² sur trois niveaux, brut et libre, près du RER (Bondy)",
+  "_id": "bondy-orpi-batiment-independant-3-niveaux-murs-libres-gare-rer-265"
+ },
+ "orpi-a3cc0292": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Plateau de 200 m² avec accueil, salle d'attente et six bureaux, sanitaire PMR (Saint-Maur-des-Fossés, Adamville)",
+  "_id": "saint-maur-orpi-plateau-bureaux-accueil-salle-attente-pmr-200"
+ },
+ "orpi-2d2a3869": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bâtiment de 220 m² (170 m² de bureaux) avec grand accueil et 9 places, à 3 min de la gare (Houilles)",
+  "_id": "houilles-orpi-batiment-bureaux-accueil-gare-9-places-220"
+ },
+ "orpi-a1b7bdbb": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Immeuble de bureaux de 173 m² en centre-ville, avec réception et sept bureaux (Meulan-en-Yvelines)",
+  "_id": "meulan-en-yvelines-orpi-immeuble-bureaux-centre-reception-173"
+ },
+ "orpi-77-0705": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bureaux de 396 m² en rez-de-chaussée et 1er étage, accès indépendant et 30 places (Pontault-Combault)",
+  "_id": "pontault-combault-orpi-bureaux-rdc-acces-independant-30-places-396"
+ },
+ "orpi-77-0624": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Immeuble de bureaux de 730 m² avec sous-sol et stationnement (Torcy)",
+  "_id": "torcy-orpi-immeuble-bureaux-rdc-etage-sous-sol-parking-730"
+ },
+ "orpi-91-1075": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Immeuble indépendant de 520 m² à usage de bureaux et d'activité, 13 places (Gometz-le-Châtel)",
+  "_id": "gometz-le-chatel-orpi-immeuble-independant-bureaux-activite-13-places-520"
+ },
+ "orpi-91-1013": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bâtiment rénové de 1 334 m², bureaux et activité, en partie loué, près de la gare (Viry-Châtillon)",
+  "_id": "viry-chatillon-orpi-batiment-mixte-gare-partiellement-loue-21-places-1334"
+ },
+ "orpi-91-1084": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Bâtiment neuf indépendant de 360 m² livré brut, avec terrasse de 81 m² (Ollainville)",
+  "_id": "ollainville-orpi-batiment-neuf-bureaux-brut-rooftop-belles-vues-360"
+ },
+ "paruvendu-1299013911": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Murs loués de 188 m² en rez-de-chaussée avec vitrine, huit bureaux et 2 places (Le Raincy)",
+  "_id": "le-raincy-iad-murs-loues-cabinet-comptable-rdc-vitrine-rer-e-188"
+ },
+ "paruvendu-1299022241": {
+  "date": "2026-12-25",
+  "decision": "retenue",
+  "motif": "Ensemble de 2 445 m² (bureaux, ateliers, stockage) avec un plateau de 151 m² utilisé en salle de réception (Garancières)",
+  "_id": "garancieres-safti-ensemble-mixte-salle-reception-151-bureaux-ateliers-loue-2445"
+ },
+ "orpi-00143905": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Vitry/Ivry 256 m² : plateau de bureaux au 5e étage",
+  "_id": ""
+ },
+ "orpi-0391da96": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Crécy-la-Chapelle : surface non publiée",
+  "_id": ""
+ },
+ "orpi-06e0a0c0": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Fontenay-Trésigny : « avant-première », pas encore à la vente ; restaurant sous deux logements",
+  "_id": ""
+ },
+ "orpi-08d495ed": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Orsay : surface non publiée",
+  "_id": ""
+ },
+ "orpi-110bb7f6": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 12e 220 m² : loft surtout aménagé en habitation",
+  "_id": ""
+ },
+ "orpi-13601a4c": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 16e : 103 m²",
+  "_id": ""
+ },
+ "orpi-1998ba17": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Villeparisis 264 m² : entrepôts et appartement",
+  "_id": ""
+ },
+ "orpi-1f127fa4": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Arcueil 430 m² : « avant-première », pas encore à la vente",
+  "_id": ""
+ },
+ "orpi-2bcf2322": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Ivry 485 m² : « avant-première », pas encore à la vente ; chambres froides",
+  "_id": ""
+ },
+ "orpi-35459802": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Melun 169 m² : plateau de bureaux, niveau non précisé",
+  "_id": ""
+ },
+ "orpi-3d2e9efc": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Noisy-le-Sec 462 m² : VEFA, 3e trimestre 2027",
+  "_id": ""
+ },
+ "orpi-3e46ffab": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Arcueil 540 m² : production et stockage, sans usage public décrit",
+  "_id": ""
+ },
+ "orpi-5522161e": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 19e : 64 m²",
+  "_id": ""
+ },
+ "orpi-77-0324": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Moissy 430 m² : stockage",
+  "_id": ""
+ },
+ "orpi-77-0325": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Moissy 864 m² : stockage",
+  "_id": ""
+ },
+ "orpi-91-0823": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Villebon : VEFA",
+  "_id": ""
+ },
+ "orpi-91-0859": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Saint-Pierre-du-Perray : VEFA",
+  "_id": ""
+ },
+ "orpi-91-0860": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Saint-Pierre-du-Perray : VEFA",
+  "_id": ""
+ },
+ "orpi-91-0866": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Villebon : VEFA",
+  "_id": ""
+ },
+ "orpi-91-1000": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Villebon : VEFA",
+  "_id": ""
+ },
+ "orpi-91-0961": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Villiers-sur-Orge 284 m² : surtout de l'habitation",
+  "_id": ""
+ },
+ "orpi-91-0988": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Ballainvilliers 1 500 m² : usage du bâtiment et situation locative non décrits",
+  "_id": ""
+ },
+ "orpi-91-1009": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Grigny 248 m² : plateau de bureaux, niveau non précisé",
+  "_id": ""
+ },
+ "orpi-91-1042": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Évry 1 653 m² : plateau de bureaux au 4e étage",
+  "_id": ""
+ },
+ "orpi-91-1089": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Savigny-sur-Orge 437 m² : entrepôt, sans usage public décrit",
+  "_id": ""
+ },
+ "orpi-91-1109": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Morangis : reprise d'activité de fleuriste",
+  "_id": ""
+ },
+ "orpi-91-1117": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Ballainvilliers : terrain",
+  "_id": ""
+ },
+ "orpi-91-1119": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Ballainvilliers : terrain",
+  "_id": ""
+ },
+ "orpi-e1917e0a": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Brie-Comte-Robert 557 m² : part d'habitation (4 chambres) non chiffrée ; à examiner",
+  "_id": ""
+ },
+ "orpi-e28d5d44": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Grigny 727 m² : garage de carrosserie",
+  "_id": ""
+ },
+ "orpi-e77b0181": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Guillerval 555 m² : entrepôt loué",
+  "_id": ""
+ },
+ "orpi-d3983d8d": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Saâcy-sur-Marne 254 m² : entrepôt et appartement",
+  "_id": ""
+ },
+ "orpi-fce705f6": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Étampes 155 m² : stockage",
+  "_id": ""
+ },
+ "orpi-39094096": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-77-0685": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-77-0771": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-7d7b6463": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-91-1008": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-91-1078": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-9612da98": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-a19d0fd0": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-af56d4f8": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-f3a1b7e9": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds de commerce seul",
+  "_id": ""
+ },
+ "orpi-77-0621": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "Brie-Comte-Robert 545 m², 1 200 000 € : doublon possible (même prix, surface à 3 %)",
+  "_id": "brie-comte-robert-batiment-independant-560"
+ },
+ "orpi-77-0670": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même référence, même prix",
+  "_id": "mormant-activite-800"
+ },
+ "orpi-77-0674": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "1 480 m², 1 365 000 €",
+  "_id": "coulommiers-batiment-activite-1480"
+ },
+ "orpi-77-0678": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "1 930 m² ; prix publié 1 155 000 €",
+  "_id": "coulommiers-showrooms-erp-1930"
+ },
+ "orpi-8f432237": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "deux lots de 355 et 80 m², même prix",
+  "_id": "chelles-coudreaux-deux-locaux-terrain-1000-436"
+ },
+ "orpi-91-0950": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "villabe-local-erp-loue-1200"
+ },
+ "orpi-91-1076": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même immeuble que la réf. 91_1075",
+  "_id": "gometz-le-chatel-orpi-immeuble-independant-bureaux-activite-13-places-520"
+ },
+ "orpi-91-1082": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même bien",
+  "_id": "nozay-orpi-pro-ensemble-independant-activite-bureaux-rdc-terrain-1380-505"
+ },
+ "orpi-91-1100": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "façade de 25 m, même prix",
+  "_id": "evry-local-commercial-rdc-facade-vitree-25m-150"
+ },
+ "orpi-91-1107": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même terrain clos de 6 840 m² ; prix publié 2 520 000 €",
+  "_id": "ballainvilliers-123-commerce-ensemble-entrepot-hangar-bureaux-terrain-6840-1000"
+ },
+ "orpi-94-0130": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même bien",
+  "_id": "valenton-orpi-pro-atelier-hsp-8m50-cour-230"
+ },
+ "paruvendu-1290174018": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "GHT réf. 9400410933, 915 m²",
+  "_id": "mantes-la-jolie-zone-commerciale-915"
+ },
+ "paruvendu-1298151712": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "151 m², même façade de 25 m, même prix",
+  "_id": "evry-local-commercial-rdc-facade-vitree-25m-150"
+ },
+ "paruvendu-1298495932": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "570 m², terrain de 759 m²",
+  "_id": "draveil-mainville-batiment-activite-bureaux-terrain-9-places-570"
+ },
+ "paruvendu-1299013621": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même agent, même prix",
+  "_id": "saint-aubin-route-de-l-orme-1096"
+ },
+ "paruvendu-1291076070": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Penchard 250 m² : fonds de garage",
+  "_id": ""
+ },
+ "paruvendu-1291356157": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Maisons-Laffitte : fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1296652054": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Nanterre : fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1293678361": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "droit au bail",
+  "_id": ""
+ },
+ "paruvendu-1295972173": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Coulommiers : 122 m²",
+  "_id": ""
+ },
+ "paruvendu-1298977813": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Tremblay : 50 m²",
+  "_id": ""
+ },
+ "paruvendu-1299013786": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Athis-Mons : fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1299013858": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Angervilliers, domaine équestre : surface bâtie non publiée, vente ou location",
+  "_id": ""
+ },
+ "paruvendu-1299035232": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "droit au bail",
+  "_id": ""
+ },
+ "paruvendu-1299035233": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 17e : surface non publiée en liste, 352 726 €",
+  "_id": ""
+ },
+ "paruvendu-1298727551": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 10e boulangerie : surface non publiée en liste",
+  "_id": ""
+ },
+ "paruvendu-1298828828": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Longueville : bar-tabac, fonds",
+  "_id": ""
+ },
+ "paruvendu-1298888525": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1298944031": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "geolocaux-680382": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même agence, 809 m²",
+  "_id": "grigny-batiment-independant-medical-pmr-parking-partiellement-loue-809"
+ },
+ "geolocaux-673771": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même agence, 600 m², même prix",
+  "_id": "montreuil-local-commercial-neuf-brut-rdc-hsp-3-5-600"
+ },
+ "geolocaux-676415": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "4 200 m² ; prix publié 4 000 000 €",
+  "_id": "coulommiers-we-invest-murs-professionnels-zone-commerciale-100-places-4200"
+ },
+ "geolocaux-337863": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même agence, même prix",
+  "_id": "bois-d-arcy-scamac-local-commercial-220-m2-vente-sous-sol-600-erp-820"
+ },
+ "geolocaux-348168": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même local présenté loué, 1 200 000 €",
+  "_id": "bois-d-arcy-scamac-local-commercial-220-m2-vente-sous-sol-600-erp-820"
+ },
+ "geolocaux-753201": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même agence, 400 m² sur trois niveaux, même prix",
+  "_id": "paris11-oberkampf-consultim-murs-restaurant-loue-3-niveaux-400"
+ },
+ "geolocaux-620034": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "295 m², même prix",
+  "_id": "issy-les-moulineaux-rdc-neuf-vitrine-acces-independant-295"
+ },
+ "geolocaux-676776": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "Wellstone réf. 2097362-0V, avenue Aristide Briand ; prix publié 1 100 000 €",
+  "_id": "arcueil-n20"
+ },
+ "geolocaux-677601": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "BNP réf. OVCOM2638237",
+  "_id": "varennes-sur-seine-plain-pied-978"
+ },
+ "geolocaux-660988": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 13e 174 m² : fiche retirée (HTTP 410)",
+  "_id": ""
+ },
+ "geolocaux-588156": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 14e 198 m² : fiche retirée (HTTP 410)",
+  "_id": ""
+ },
+ "geolocaux-724917": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 10e 900 m² : 6 300 000 €",
+  "_id": ""
+ },
+ "geolocaux-748326": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 1er 623 m² : 8 288 000 €",
+  "_id": ""
+ },
+ "geolocaux-683696": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 1er 623 m² : 8 288 000 €",
+  "_id": ""
+ },
+ "eol-27453": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Bondoufle 563 m² : VEFA",
+  "_id": ""
+ },
+ "eol-46237": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Vitry 536 m² : bureaux aux 1er et 2e étages",
+  "_id": ""
+ },
+ "eol-103214": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Vitry 226 m² : activité et stockage loués",
+  "_id": ""
+ },
+ "eol-79641": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Créteil 425 m² : 5e étage",
+  "_id": ""
+ },
+ "eol-48326": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Gretz-Armainvilliers 849 m² : activité, sans usage public décrit",
+  "_id": ""
+ },
+ "eol-52915": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "917 m², même prix de 1 150 000 €",
+  "_id": "torcy-evolis-900"
+ },
+ "eol-54898": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "800 m², même prix",
+  "_id": "villepinte-erables-800"
+ },
+ "eol-149415": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même prix, 1 462 m² : ressemblance forte, non comparée",
+  "_id": "argenteuil-vercruysse-1472"
+ },
+ "bnppre-OVCOM2639410": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Livry-Gargan 247 m² : fiche sans descriptif",
+  "_id": ""
+ },
+ "bnppre-OVCOM2647431": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Saint-Rémy-lès-Chevreuse 183 m² : fiche sans descriptif, à examiner",
+  "_id": ""
+ },
+ "bnppre-OVACT2647401": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 12e 2 192 m² : entrepôt et parkings en sous-sol",
+  "_id": ""
+ },
+ "bnppre-OVACT2532137": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Gentilly 161 m² : à louer ou à vendre, à examiner",
+  "_id": ""
+ },
+ "bnppre-OVACT2531591": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Montreuil 831 m² : entrepôt frigorifique",
+  "_id": ""
+ },
+ "bnppre-OVACT2534057": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Montigny-lès-Cormeilles 1 236 m² : entrepôt, « Catégorie ERP » sans valeur, à examiner",
+  "_id": ""
+ },
+ "bnppre-OVBUR2204407": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Montigny-le-Bretonneux 821 m², 1 150 000 €, ERP 5 : doublon possible de montigny-le-bretonneux-808",
+  "_id": ""
+ },
+ "bnppre-OVBUR2640661": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Chelles 600 m², 1 200 000 €, ERP 5 : doublon possible de chelles-ght-batiment-independant-normes-erp-pmr-cour-620",
+  "_id": ""
+ },
+ "bnppre-OVBUR2534058": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Levallois 307 m², 2 000 000 € : doublon possible de levallois-perret-rdc-307",
+  "_id": ""
+ },
+ "bnppre-OVBUR2648629": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Neuilly-Plaisance 960 m², 1 899 840 € : doublon possible de neuilly-plaisance-evolis-965",
+  "_id": ""
+ },
+ "bnppre-OVBUR2638068": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 12e 330 m² : prix sur demande",
+  "_id": ""
+ },
+ "bnppre-OVBUR2536804": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 12e 610 m² : bureaux sur trois niveaux, à examiner",
+  "_id": ""
+ },
+ "bnppre-OVBUR2530049": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 16e 306 m² : sans commercialité, à examiner",
+  "_id": ""
+ },
+ "bnppre-OVBUR2424965": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Paris 14e 214 m² : bureaux loués",
+  "_id": ""
+ },
+ "bnppre-OVBUR2533710": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Montreuil 879 m² : bureaux ERP au 1er étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2535188": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Courbevoie 1 276 m² : plateau au 1er étage de tour",
+  "_id": ""
+ },
+ "bnppre-OVBUR2647065": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Meudon 343 m² : ERP au 1er étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2647522": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Versailles 360 m² : ERP au 2e étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2207415": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Montigny-le-Bretonneux 470 m² : 3e étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2426937": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Versailles 365 m² : 1er étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2315644": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même surface de 423 m², prix à 3 %",
+  "_id": "les-lilas-erp5"
+ },
+ "bnppre-OVBUR2642698": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "22 Stalingrad, même prix de 1 198 000 €",
+  "_id": "chatillon-stalingrad-rez-de-jardin-236"
+ },
+ "bnppre-OVBUR2641592": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "51 rue de Sèvres, même prix",
+  "_id": "boulogne-sevres-bureaux-plain-pied-cour-15-parkings-potentiel-erp-458"
+ },
+ "bnppre-OVBUR2642130": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "36 rue Hoche, même prix",
+  "_id": "malakoff-hoche-batiment-independant-neuf-289"
+ },
+ "bnppre-OVBUR2314583": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "233 m² en RDC, jardin de 145 m² et terrasse de 43 m²",
+  "_id": "paris15-javel-bureaux-rdc-vitrine-jardin-pmr-234"
+ },
+ "bnppre-OVACT2638246": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "villeneuve-le-roi-plateau-1467"
+ },
+ "bnppre-OVCOM2638237": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "varennes-sur-seine-plain-pied-978"
+ },
+ "bnppre-OVCOM2533117": {
+  "date": "2026-12-25",
+  "decision": "doublon",
+  "motif": "6 rue Pierre Dupont ; prix publié 1 500 000 €",
+  "_id": "suresnes-pierre-dupont-batiment-independant-hsp5-5-loue-260"
+ },
+ "iad-2048084": {
+  "date": "2026-12-25",
+  "decision": "ecartee",
+  "motif": "Vitry-sur-Seine 478 m², 636 000 € : mention « Contract signed », bien sous compromis",
+  "_id": ""
  }
 }
