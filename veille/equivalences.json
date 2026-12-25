@@ -1,6 +1,6 @@
 {
  "role": "Annonces du radar publiées sur un site protégé (SeLoger Bureaux & Commerces, PAP…) et retrouvées sur une source accessible. Seul le statut « verifiee » exclut automatiquement une candidature comme doublon ; « probable » la garde « à examiner » (diagnostic) jusqu'à comparaison des fiches. Aucune annonce existante n'est modifiée par ce fichier.",
- "verifie_le": "2026-12-07",
+ "verifie_le": "2026-12-25",
  "statut_possible": "probable = ressemblance trouvée par recherche web (agence, commune, surface, prix), fiches non comparées : la candidature reste à examiner ; verifiee = fiche accessible ouverte et comparée, preuves consignées dans « preuves » : doublon certain, exclu automatiquement ; differente = ce n'est pas le même bien (preuves consignées)",
  "correspondances": {
   "villeneuve-le-roi-plateau-1467": {
@@ -270,8 +270,28 @@
      ],
      "ecarts": [],
      "conclusion": "aucune fiche ouverte : preuves insuffisantes, statut laissé « probable »"
+    },
+    "examen_2026-12-25": {
+     "fiches_ouvertes": [
+      "https://www.bnppre.fr/a-vendre/local-activite/val-de-marne-94/villeneuve-le-roi-94290/vente-local-activite-1467-m2-non-divisible-OVACT2638246.html"
+     ],
+     "constat": "fiche de l'agence elle-même (BNP Paribas Real Estate), en ligne et lisible ; disponibilité immédiate",
+     "concordances": [
+      "même référence d'agence : OVACT2638246 (radar : OVACT2638246V)",
+      "même prix : 1 215 000 € hors droits",
+      "même composition : 1 196 m² d'activité et 271 m² d'habitation",
+      "hauteur d'environ 5 m, cour commune",
+      "mêmes distances : Ablon 980 m, Orly-Ville 1,2 km, Villeneuve-le-Roi 1,4 km, T9 Gaston Viens 1,4 km, Thiais-Orly 3,3 km"
+     ],
+     "ecarts": [
+      "offre aussi à la location"
+     ],
+     "conclusion": "même bien que la fiche BNP Paribas Real Estate (référence identique) ; statut laissé « probable » car les fiches BureauxLocaux elles-mêmes restent illisibles (HTTP 403) et que scripts/test_ajouter_candidats.py fixe ce statut : passage à « verifiee » proposé au propriétaire ; ne pas ajouter"
     }
-   }
+   },
+   "autres_urls": [
+    "https://www.bnppre.fr/a-vendre/local-activite/val-de-marne-94/villeneuve-le-roi-94290/vente-local-activite-1467-m2-non-divisible-OVACT2638246.html"
+   ]
   },
   "montlhery-local-independant-1621": {
    "agence": "EOL (et SCAMAC-IMMO, même surface et même prix)",
@@ -526,6 +546,14 @@
     "examen_2026-12-24": {
      "fiches_ouvertes": [],
      "constat": "recherche web refaite : aucune autre fiche accessible (LoopNet refusé par le réseau) ; statut inchangé"
+    },
+    "examen_2026-12-25": {
+     "fiches_ouvertes": [],
+     "fiches_tentees": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774"
+     ],
+     "constat": "HTTP 403 (BureauxLocaux) ; site investisseur-immo.fr refusé par le réseau ; recherche web : seul l'extrait de la même fiche",
+     "conclusion": "aucune fiche ouverte : statut laissé « probable »"
     }
    }
   },
@@ -704,6 +732,29 @@
     ],
     "conclusion": "même bâtiment commercialisé par deux agences : BL 40637222 est un doublon, ne pas l'ajouter ; l'annonce du radar n'est pas modifiée"
    }
+  },
+  "varennes-sur-seine-plain-pied-978": {
+   "agence": "BNP Paribas Real Estate",
+   "statut": "verifiee",
+   "urls": [],
+   "note": "Bien du radar (SeLoger Bureaux & Commerces) retrouvé le 25/12/2026 sur Geolocaux et listé sur le site de l'agence.",
+   "preuves": {
+    "date": "2026-12-25",
+    "fiche_ouverte": "https://www.geolocaux.com/annonce/local-commercial-a-vendre-varennes-sur-seine-proche-transports-677601.html",
+    "concordances": [
+     "même référence d'agence : OVCOM2638237 (radar : OVCOM2638237V)",
+     "même prix de 1 000 000 €, même surface de 978 m² en rez-de-chaussée",
+     "parcelle de 4 039 m², 65 places, hauteur de 4 m, loyer de 90 000 €"
+    ],
+    "ecarts": [
+     "fiche Geolocaux mise à jour il y a 5 mois ; offre aussi à la location"
+    ],
+    "conclusion": "même bien : doublon, ne pas ajouter ; l'annonce du radar n'est pas modifiée"
+   },
+   "autres_urls": [
+    "https://www.geolocaux.com/annonce/local-commercial-a-vendre-varennes-sur-seine-proche-transports-677601.html",
+    "https://www.bnppre.fr/a-vendre/commerce/seine-et-marne-77/varennes-sur-seine-77130/vente-commerce-978-m2-non-divisible-OVCOM2638237.html"
+   ]
   }
  },
  "non_retrouvees": {
