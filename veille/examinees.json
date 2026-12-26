@@ -11269,5 +11269,869 @@
   "decision": "ecartee",
   "motif": "Vitry-sur-Seine 478 m², 636 000 € : mention « Contract signed », bien sous compromis",
   "_id": ""
+ },
+ "arthurloyd-1314642-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Immeuble indépendant de 1 109 m² annoncé ERP et PMR, dont 582 m² en rez-de-chaussée (Garges-lès-Gonesse)",
+  "_id": "garges-les-gonesse-arthur-loyd-immeuble-independant-erp-pmr-rdc-582-1109"
+ },
+ "arthurloyd-77.001228": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Bâtiment indépendant de 3 500 m² loué, dont 2 500 m² de bureaux en rez-de-chaussée, 150 places (La Rochette, près de Melun)",
+  "_id": "la-rochette-arthur-loyd-batiment-independant-erp-rdc-2500-150-places-loue-3500"
+ },
+ "arthurloyd-1454196-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Locaux de 311 m² annoncés ERPables, rez-de-chaussée et sous-sol, près du canal Saint-Martin (Paris 10e)",
+  "_id": "paris10-arthur-loyd-locaux-erpables-5e-categorie-canal-saint-martin-311"
+ },
+ "arthurloyd-1311954-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Local commercial rénové de 169 m² pour boutique, showroom ou galerie d'art, près de République (Paris 3e)",
+  "_id": "paris03-arthur-loyd-local-commercial-galerie-showroom-mezzanines-hsp4-republique-169"
+ },
+ "arthurloyd-2202919-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Bureaux ou showroom de 162 m² avec vitrine et triple accès, près de Beaubourg (Paris 4e)",
+  "_id": "paris04-arthur-loyd-bureaux-vitrine-triple-acces-verrieres-beaubourg-162"
+ },
+ "arthurloyd-2124814-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Ancien atelier indépendant de 457 m², 10 m sous faîtage, sans poteau (Paris 18e, Marx-Dormoy)",
+  "_id": "paris18-arthur-loyd-ancien-atelier-independant-hsp10-sans-porteur-philippe-de-girard-457"
+ },
+ "arthurloyd-2179618-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Local de 240 m² sur deux niveaux avec jardin intérieur, rue des Haies (Paris 20e)",
+  "_id": "paris20-arthur-loyd-bureaux-rdc-sous-sol-jardin-rue-des-haies-240"
+ },
+ "arthurloyd-1755717-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Espace atypique de 189 m² en duplex, rénové, avec terrasse, rue de l'Ermitage (Paris 20e)",
+  "_id": "paris20-arthur-loyd-espace-atypique-rdc-duplex-terrasse-ermitage-189"
+ },
+ "arthurloyd-2207330-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Bureaux de 180 m² en rez-de-chaussée sur cour, esprit industriel, rue Lamartine (Paris 9e)",
+  "_id": "paris09-arthur-loyd-bureaux-rdc-sur-cour-esprit-industriel-lamartine-180"
+ },
+ "arthurloyd-2210732-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Atelier ou bureaux de 225 m² sur deux niveaux, trois entrées sur cour (Paris 10e, rue Jean-et-Marie-Moinon)",
+  "_id": "paris10-arthur-loyd-atelier-bureaux-rdc-etage-trois-entrees-moinon-225"
+ },
+ "arthurloyd-1338342-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Immeuble indépendant de 310 m² avec accueil et grandes salles de réunion, près de la mairie du 16e (Paris 16e)",
+  "_id": "paris16-arthur-loyd-immeuble-independant-accueil-salles-reunion-pompe-310"
+ },
+ "arthurloyd-1337523-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Deux immeubles de bureaux de 592 m² au centre-ville, dont 242 m² en rez-de-chaussée (Longjumeau)",
+  "_id": "longjumeau-arthur-loyd-deux-immeubles-bureaux-centre-rdc-242-terrain-820-592"
+ },
+ "arthurloyd-3429": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Deux locaux commerciaux de 359 et 555 m², soit 914 m² (Coignières)",
+  "_id": "coignieres-arthur-loyd-deux-locaux-commerciaux-359-555-914"
+ },
+ "arthurloyd-77.000390": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Immeuble de bureaux de 700 m² partiellement loué, zone commerciale de Chamlys (Dammarie-les-Lys)",
+  "_id": "dammarie-les-lys-arthur-loyd-immeuble-bureaux-zone-chamlys-rdc-353-pmr-loue-700"
+ },
+ "arthurloyd-77.001217": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Immeuble indépendant de bureaux de 650 m² sur deux niveaux, une vingtaine de places (Vaux-le-Pénil)",
+  "_id": "vaux-le-penil-arthur-loyd-immeuble-independant-bureaux-r1-20-places-650"
+ },
+ "arthurloyd-77.001220": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Local professionnel rénové de 152 m² avec accueil, salle d'attente et accès PMR (Melun nord)",
+  "_id": "melun-arthur-loyd-local-professionnel-accueil-salle-attente-pmr-152"
+ },
+ "arthurloyd-77.001452": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Immeuble professionnel de 208 m² avec vitrine et accueil client, près de la préfecture (Melun)",
+  "_id": "melun-arthur-loyd-immeuble-vitrine-accueil-client-prefecture-208"
+ },
+ "arthurloyd-77.001445": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Bâtiment indépendant de 571 m² pour tous types d'activités, dont une partie showroom (Verneuil-l'Étang)",
+  "_id": "verneuil-l-etang-arthur-loyd-batiment-independant-activite-showroom-571"
+ },
+ "arthurloyd-158104-0V": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Immeuble indépendant mixte de 1 231 m², bureaux et activités, 16 places (Asnières-sur-Seine)",
+  "_id": "asnieres-arthur-loyd-immeuble-independant-mixte-rdc-plain-pied-16-places-1231"
+ },
+ "arthurloyd-1675906-0": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Locaux de 297 m² en rez-de-chaussée, ERP 5e catégorie, 34 m de façade, boulevard Victor (Paris 15e)",
+  "_id": "paris15-arthur-loyd-bureaux-rdc-erp-5e-categorie-facade-34m-boulevard-victor-297"
+ },
+ "arthurloyd-1454209-0": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Locaux de 260 m² en rez-de-chaussée, ERP 5e catégorie, double accès, rue de Paradis (Paris 10e)",
+  "_id": "paris10-arthur-loyd-bureaux-rdc-erp-5e-categorie-double-acces-paradis-260"
+ },
+ "immprove-3001156": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Local de 458 m² avec vitrine et 6,50 m sous plafond, ERP 5 envisageable, boulevard Richard-Lenoir (Paris 11e)",
+  "_id": "paris11-immprove-local-rdc-vitrine-hsp-6m50-erp5-envisageable-richard-lenoir-458"
+ },
+ "immprove-3000833": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Local commercial de 201 m² en rez-de-chaussée sur rue, ERPable et PMR, jardin de 145 m² (Paris 15e)",
+  "_id": "paris15-immprove-local-commercial-rdc-erpable-pmr-jardin-145-201"
+ },
+ "immprove-1303608": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Local neuf de 284 m² en rez-de-chaussée, classement ERP 5 annoncé pour l'immeuble (Ivry-sur-Seine)",
+  "_id": "ivry-immprove-local-neuf-rdc-classement-erp5-possibilite-erp3-284"
+ },
+ "immprove-1434481": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Immeuble d'angle de 360 m² exploité en bar, murs et fonds (Paris 10e)",
+  "_id": "paris10-immprove-immeuble-bar-licence-4-murs-et-fonds-angle-360"
+ },
+ "immprove-1338142": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Local commercial de 447 m² avec vitrine, gros travaux à prévoir, près du Trocadéro (Paris 16e)",
+  "_id": "paris16-immprove-local-commercial-vitrine-extraction-possible-trocadero-447"
+ },
+ "immprove-1301523": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Commerce de 323 m², restauration avec extraction autorisée, près de l'avenue de la Grande-Armée (Paris 17e)",
+  "_id": "paris17-immprove-commerce-rdc-sous-sol-extraction-autorisee-grande-armee-323"
+ },
+ "immprove-3000195": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Murs libres de 250 m² sur cour, verrière et terrasse, près de Nation (Paris 11e)",
+  "_id": "paris11-immprove-murs-libres-rdc-205-mezzanine-verriere-cour-nation-250"
+ },
+ "immprove-2200318": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Murs libres de 238 m² sur cour, dont 140 m² en sous-sol (Paris 13e)",
+  "_id": "paris13-immprove-murs-libres-cour-rdc-98-sous-sol-140-climatise-238"
+ },
+ "immprove-1413134": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Local commercial d'angle de 402 m² avec grande vitrine et extraction en place (Boulogne-Billancourt)",
+  "_id": "boulogne-immprove-local-commercial-angle-vitrine-extraction-hsp4-402"
+ },
+ "immprove-1289023": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Local commercial de 290 m² avec 15 m de façade (Pantin)",
+  "_id": "pantin-immprove-local-commercial-facade-15m-quai-290"
+ },
+ "immprove-1358989": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Cellule commerciale de 153 m² en rez-de-chaussée, vitrine posée, immeuble de 2013 (Mantes-la-Jolie)",
+  "_id": "mantes-la-jolie-immprove-cellule-commerciale-rdc-vitrine-immeuble-2013-153"
+ },
+ "immprove-2200529": {
+  "date": "2026-12-26",
+  "decision": "retenue",
+  "motif": "Murs libres de 176 m² en rez-de-chaussée, bruts, avec deux jardins (Bezons)",
+  "_id": "bezons-immprove-murs-libres-rdc-brut-vitrines-deux-jardins-176"
+ },
+ "arthurloyd-2178021-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien que la réf. 2179618-0V (240 m², 1 299 000 €, place, cave)",
+  "_id": "paris20-arthur-loyd-bureaux-rdc-sous-sol-jardin-rue-des-haies-240"
+ },
+ "arthurloyd-2097362-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même immeuble : 419 m², 334 m² + appartement ; 1 100 000 €",
+  "_id": "arcueil-n20"
+ },
+ "arthurloyd-77.001086": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même agence, même bien",
+  "_id": "melun-arthur-loyd-surface-plain-pied-bureaux-gare-rer-terrasse-4-places-237"
+ },
+ "arthurloyd-77.001245": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même agence, même bien",
+  "_id": "melun-arthur-loyd-surface-plain-pied-bureaux-gare-rer-terrasse-4-places-237"
+ },
+ "arthurloyd-1375068-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même surface, même prix",
+  "_id": "saint-cloud-carnot-erp3-2231"
+ },
+ "arthurloyd-77.001231": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "restaurant 361 m² et showroom 223 m² du même parc, mêmes prix ou presque",
+  "_id": "serris-parc-international-locaux-commerciaux-361"
+ },
+ "arthurloyd-2171331-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "hameau de Roussigny, 930 m², 2 100 000 €",
+  "_id": "limours-roussigny-cbre-930"
+ },
+ "arthurloyd-77.001412": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "878 m², même prix de 1 900 000 €",
+  "_id": "savigny-le-temple-jules-valles-884"
+ },
+ "arthurloyd-91.001011": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "869 m², Le Plessis-Pâté ; 1 300 000 €",
+  "_id": "le-plessis-pate-local-independant-869"
+ },
+ "arthurloyd-77.001448": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "deux cellules, 922 m²",
+  "_id": "brie-comte-robert-vefa-922"
+ },
+ "arthurloyd-2156891-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même référence 2156891-0V",
+  "_id": "villepinte-erables-800"
+ },
+ "arthurloyd-2180261-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "Parc des Érables, 800 m², même prix",
+  "_id": "villepinte-erables-800"
+ },
+ "arthurloyd-1454066-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "62 rue Ampère, 196 m² ; 1 440 000 €",
+  "_id": "paris17-ampere-entree-independante-196"
+ },
+ "arthurloyd-1434536-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même référence 1434536-0V",
+  "_id": "courbevoie-loft-industriel-independant-rdc-353-577"
+ },
+ "arthurloyd-91.000772": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même agence, 582 m², 800 000 €",
+  "_id": "milly-la-foret-arthur-loyd-batiment-independant-4-acces-plain-pied-cour-582"
+ },
+ "arthurloyd-2223475-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même référence 2223475-0V",
+  "_id": "paris11-wellstone-loft-verriere-rdc-mezzanine-cour-vendu-occupe-333"
+ },
+ "arthurloyd-2177720-0VB": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même référence 2177720-0V",
+  "_id": "paris13-wellstone-local-commercial-extraction-et-appartement-259"
+ },
+ "arthurloyd-2177720-0VC": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même référence 2177720-0V",
+  "_id": "paris13-wellstone-local-commercial-extraction-et-appartement-259"
+ },
+ "arthurloyd-91.000880": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "laboratoire de traiteur, 770 000 €",
+  "_id": "saint-michel-sur-orge-batiment-traiteur-salle-reception-693"
+ },
+ "arthurloyd-1077552-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "résidence Belle Rive, même prix",
+  "_id": "rueil-belle-rive-bureaux-rdc-rdj-jardin-terrasse-15-parkings-699"
+ },
+ "arthurloyd-2152656-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "programme Forêt des Groues, immeuble La Canopée",
+  "_id": "nanterre-groues-canopee-local-rdc-ex-creche-plan-600"
+ },
+ "arthurloyd-137964-0": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "1 183 m², Trappes",
+  "_id": "trappes-1183"
+ },
+ "arthurloyd-77.001178": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "236 m², Voisenon",
+  "_id": "voisenon-immeuble-restaurant-licence-iv-236"
+ },
+ "arthurloyd-1311551-0V": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "rue Saint-Sauveur et rue Saint-Denis, 5 990 000 €",
+  "_id": "paris02-immprove-saint-denis-espace-commercial-showroom-rdc-entree-rue-419"
+ },
+ "arthurloyd-1454226-0": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "44-46 rue Duhesme, 415 m², 2 900 000 €",
+  "_id": "paris18-bnp-bureaux-renoves-rdc-erp-possible-duhesme-joffrin-432"
+ },
+ "arthurloyd-1332451-0": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 16e 299 m², 4 000 000 € : bureaux cloisonnés, rez-de-chaussée et sous-sol non détaillés",
+  "_id": ""
+ },
+ "arthurloyd-1755611-0": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 8e 156 m² : bureaux de conseil en immeuble haussmannien",
+  "_id": ""
+ },
+ "arthurloyd-1375153-0": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Levallois : lot vendu en étage, rez-de-chaussée loué",
+  "_id": ""
+ },
+ "arthurloyd-1315529-0": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Boulogne 190 m² : 3e étage",
+  "_id": ""
+ },
+ "arthurloyd-1397796-0": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Gennevilliers 2 526 m² : activité",
+  "_id": ""
+ },
+ "arthurloyd-1417257-0": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Saint-Germain-en-Laye 2 195 m² : laboratoire et stockage",
+  "_id": ""
+ },
+ "arthurloyd-1032124-0": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Tremblay 1 971 m² : activité",
+  "_id": ""
+ },
+ "arthurloyd-77.000468": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Saint-Germain-Laval 700 m² : usage exclusif de bureaux",
+  "_id": ""
+ },
+ "arthurloyd-77.000536": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Lieusaint 804 m² : bureaux loués, étages",
+  "_id": ""
+ },
+ "arthurloyd-77.000655": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Melun 310 m² : plateau de bureaux loué",
+  "_id": ""
+ },
+ "arthurloyd-77.000333": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Melun 176 m² : usage exclusif de bureaux",
+  "_id": ""
+ },
+ "arthurloyd-77.001229": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Melun 300 m² : usage exclusif de bureaux, loué",
+  "_id": ""
+ },
+ "arthurloyd-77.000688": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Pringy 1 830 m² : stockage et bureaux, loué en partie",
+  "_id": ""
+ },
+ "arthurloyd-91.000259": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Varennes-Jarcy 600 m² : brut sur 3 niveaux, sans usage public",
+  "_id": ""
+ },
+ "arthurloyd-1079180-0V": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Neuilly 243 m² : plateau de bureaux en immeuble mixte",
+  "_id": ""
+ },
+ "arthurloyd-2164471-0V": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Neuilly 328 m² : cession de parts",
+  "_id": ""
+ },
+ "arthurloyd-2154327-0V": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Châtillon 291 m² : maison et local à rénover",
+  "_id": ""
+ },
+ "arthurloyd-1375465-0V": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Cergy 426 m², 595 000 € : bureaux ERP possible, mais tous les lots sont « sous option »",
+  "_id": ""
+ },
+ "arthurloyd-77.001134": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Fontainebleau 317 m² : stockage et bureaux",
+  "_id": ""
+ },
+ "arthurloyd-77.001081": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Serris 270 m² ERP/PMR, 757 148 € : doublon possible de serris-karea-showroom-275",
+  "_id": ""
+ },
+ "arthurloyd-91.000255": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Brétigny 310 m² : commerce avec appartement, surface commerciale non publiée",
+  "_id": ""
+ },
+ "arthurloyd-1462123-0V": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 10e 194 m² : bureaux équipés, prestation avec loyer",
+  "_id": ""
+ },
+ "arthurloyd-3477VTE": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Villiers-Saint-Frédéric : surfaces contradictoires (439 ou 640 m²), activité",
+  "_id": ""
+ },
+ "arthurloyd-91.000720": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Étampes 757 m² : bâtiment frigorifique",
+  "_id": ""
+ },
+ "arthurloyd-2127059-0V": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Buc 1 232 m², 1 400 000 € : doublon possible de buc-yfimo (1 700 000 €)",
+  "_id": ""
+ },
+ "arthurloyd-91.000743": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Brétigny 1 220 m² : entrepôt",
+  "_id": ""
+ },
+ "arthurloyd-1240859-0V": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "La Garenne-Colombes 335 m² : 2e étage",
+  "_id": ""
+ },
+ "arthurloyd-77.001295": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Avon 562 m² : bureaux en étage",
+  "_id": ""
+ },
+ "arthurloyd-1345902-0V": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Achères 780 m² : activité, loué",
+  "_id": ""
+ },
+ "arthurloyd-77.001344": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Le Châtelet-en-Brie 3 630 m² : atelier et stockage",
+  "_id": ""
+ },
+ "arthurloyd-77.001402": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Vaux-le-Pénil 360 m² : activité, loué",
+  "_id": ""
+ },
+ "arthurloyd-77.001404": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Vulaines 2 173 m² : laboratoire et stockage",
+  "_id": ""
+ },
+ "arthurloyd-77.001446": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Dammarie 1 050 m² : bureaux et stockage",
+  "_id": ""
+ },
+ "arthurloyd-91.001038": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Morangis 1 416 m² : entrepôt",
+  "_id": ""
+ },
+ "arthurloyd-2212407-0V": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paray-Vieille-Poste 390 m² : menuiserie",
+  "_id": ""
+ },
+ "arthurloyd-1343761-0": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 8e 722 m², salons de réception : prix non publié, vente ou location",
+  "_id": ""
+ },
+ "immprove-1260532": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris02-immprove-saint-denis-espace-commercial-showroom-rdc-entree-rue-419"
+ },
+ "immprove-3001152": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris06-odeon-bureaux-rdc-cave-voutee-galerie-showroom-153"
+ },
+ "immprove-1408843": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris03-mapropale-ancien-centre-medical-erp-u-5e-cat-place-des-vosges-220"
+ },
+ "immprove-1438356": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris11-richard-lenoir-murs-libres-verrieres-pmr-320"
+ },
+ "immprove-1438382": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris11-richard-lenoir-murs-libres-verrieres-pmr-320"
+ },
+ "immprove-3000731": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris12-korn-murs-libres-commerce-rdc-vitrine-6m-daumesnil-340"
+ },
+ "immprove-1103611": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris13-bnf-messiaen-local-rdc-hsp-3m70-391"
+ },
+ "immprove-1435608": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris15-convention-local-possibilite-erp-pmr-334"
+ },
+ "immprove-1363773": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "montrouge-perier-rdc-jardin-170"
+ },
+ "immprove-3001121": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "milly-la-foret-arthur-loyd-batiment-independant-4-acces-plain-pied-cour-582"
+ },
+ "immprove-1355949": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris18-immprove-local-commercial-renove-vitrine-13m-pmr-deux-acces-378"
+ },
+ "immprove-3000321": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "paris08-immprove-murs-restaurant-licence-iv-madeleine-loues-160"
+ },
+ "immprove-1381790": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien, même configuration",
+  "_id": "issy-les-moulineaux-rdc-neuf-vitrine-acces-independant-295"
+ },
+ "immprove-1396073": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 16e 180 m², 1 890 000 €, « Locaux E.R.P. » : doublon possible de paris16-flandrin-ancienne-creche-173 (1 880 000 € net vendeur)",
+  "_id": ""
+ },
+ "immprove-2156708": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 13e 240 m², 1 452 000 € : doublon possible de paris13-cowimm-245 (1 524 600 € honoraires inclus, soit 5 % de plus)",
+  "_id": ""
+ },
+ "immprove-2173075": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 19e 230 m², 950 000 € : doublon possible de paris19-buttes-chaumont-235, configuration différente",
+  "_id": ""
+ },
+ "immprove-2144955": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 20e 544 m², 2 790 000 € : doublon possible de paris20-flagship-550 (angle, 10 places)",
+  "_id": ""
+ },
+ "immprove-1261533": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 20e 672 m², rue Boyer, 2 100 000 € : doublon possible de paris20-cbre-commerce-neuf-657",
+  "_id": ""
+ },
+ "immprove-2165618": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Paris 12e 710 m² : 6 500 000 €, au-dessus de 6 M€",
+  "_id": ""
+ },
+ "immprove-3001501": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Éragny 1 589 m², 1 700 000 € : la vente est un rachat de crédit-bail immobilier, nature à trancher",
+  "_id": ""
+ },
+ "geolocaux-754724": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même bien : 2 192 m², ancien restaurant et salles de réception ; prix publié 3 670 000 €",
+  "_id": "saint-denis-reception-2192"
+ },
+ "geolocaux-742554": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "corps de ferme, showroom 243 m², même prix",
+  "_id": "la-verriere-yfimo-corps-de-ferme-showroom-erp5-type-m-537"
+ },
+ "geolocaux-692692": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "153 m², Odéon ; prix publié 1 999 999 €",
+  "_id": "paris06-odeon-bureaux-rdc-cave-voutee-galerie-showroom-153"
+ },
+ "geolocaux-655179": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "625 m², 1 850 000 €",
+  "_id": "marcoussis-local-commercial-vitre-independant-parking-625"
+ },
+ "geolocaux-743938": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "625 m², 1 850 000 €",
+  "_id": "marcoussis-local-commercial-vitre-independant-parking-625"
+ },
+ "geolocaux-735643": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même agence",
+  "_id": "argenteuil-centre-ancien-restaurant-600"
+ },
+ "geolocaux-661352": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même agence",
+  "_id": "courbevoie-charras-local-extraction-terrasse-280"
+ },
+ "geolocaux-680820": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "même agence",
+  "_id": "chanteloup-en-brie-evolis-deux-locaux-commerciaux-angle-vitrines-477"
+ },
+ "geolocaux-710688": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "250 m², 1 100 000 €",
+  "_id": "montreuil-carnot-250"
+ },
+ "geolocaux-659220": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "trois locaux, Le Bréau ; 1 900 000 €",
+  "_id": "varennes-sur-seine-3-batiments-1331-occupe"
+ },
+ "orpi-7f43e130": {
+  "date": "2026-12-26",
+  "decision": "doublon",
+  "motif": "150 m², 435 000 €, 7 places",
+  "_id": "osny-ancienne-pharmacie-erp5-type-m-150"
+ },
+ "orpi-89c6b7e6": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Septeuil 750 m² : hangar aménagé en maison",
+  "_id": ""
+ },
+ "orpi-4c345c25": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Chambourcy 200 m² : fonds de commerce seul",
+  "_id": ""
+ },
+ "pv-1297241995": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Levallois : 110 m²",
+  "_id": ""
+ },
+ "pv-1299058675": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Saint-Maur 210 m² : cession de cabinet dentaire (fonds)",
+  "_id": ""
+ },
+ "eol-107129": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "La Courneuve : location dans le texte, activité",
+  "_id": ""
+ },
+ "eol-107856": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Limeil-Brévannes : VEFA",
+  "_id": ""
+ },
+ "eol-106036": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Persan 1 480 m² : entrepôt neuf",
+  "_id": ""
+ },
+ "eol-142939": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Bondoufle : VEFA",
+  "_id": ""
+ },
+ "eol-91158": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Moissy-Cramayel : programme neuf",
+  "_id": ""
+ },
+ "eol-132525": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Moissy-Cramayel : VEFA",
+  "_id": ""
+ },
+ "eol-107270": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Serris 185 m² showroom, 504 350 € : programme en lots, à relire",
+  "_id": ""
+ },
+ "eol-146051": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Trappes 256 m² : activité",
+  "_id": ""
+ },
+ "eol-147373": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Trappes 522 m² : location dans le titre",
+  "_id": ""
+ },
+ "eol-144207": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Ozoir 3 254 m² : entrepôt, plus de 6 M€",
+  "_id": ""
+ },
+ "eol-143227": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Ivry : parc d'activités en programme",
+  "_id": ""
+ },
+ "eol-135205": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Fontenay-Trésigny 526 m² : entrepôt",
+  "_id": ""
+ },
+ "eol-150767": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Serris 484 m² : activité neuve",
+  "_id": ""
+ },
+ "eol-112069": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Buchelay 715 m² : activité",
+  "_id": ""
+ },
+ "eol-143997": {
+  "date": "2026-12-26",
+  "decision": "ecartee",
+  "motif": "Pontault-Combault 305 m² : programme en cellules",
+  "_id": ""
  }
 }
