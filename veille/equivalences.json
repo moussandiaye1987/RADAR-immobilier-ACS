@@ -1,6 +1,6 @@
 {
  "role": "Annonces du radar publiées sur un site protégé (SeLoger Bureaux & Commerces, PAP…) et retrouvées sur une source accessible. Seul le statut « verifiee » exclut automatiquement une candidature comme doublon ; « probable » la garde « à examiner » (diagnostic) jusqu'à comparaison des fiches. Aucune annonce existante n'est modifiée par ce fichier.",
- "verifie_le": "2026-12-25",
+ "verifie_le": "2026-12-26",
  "statut_possible": "probable = ressemblance trouvée par recherche web (agence, commune, surface, prix), fiches non comparées : la candidature reste à examiner ; verifiee = fiche accessible ouverte et comparée, preuves consignées dans « preuves » : doublon certain, exclu automatiquement ; differente = ce n'est pas le même bien (preuves consignées)",
  "correspondances": {
   "villeneuve-le-roi-plateau-1467": {
@@ -554,6 +554,13 @@
      ],
      "constat": "HTTP 403 (BureauxLocaux) ; site investisseur-immo.fr refusé par le réseau ; recherche web : seul l'extrait de la même fiche",
      "conclusion": "aucune fiche ouverte : statut laissé « probable »"
+    },
+    "examen_2026-12-26": {
+     "fiches_ouvertes": [
+      "https://www.orpi.com/commerces-entreprises/annonce-vente-local-commercial-mareuil-les-meaux-77100-cdaec2c1-6c24-4591-94b2-a3613eba04b5/"
+     ],
+     "constat": "recherche web : seul l'extrait de la même fiche BureauxLocaux (HTTP 403) ; la fiche Orpi trouvée à Mareuil est un autre bien (908 m², 795 000 €, déjà au radar)",
+     "conclusion": "aucune preuve nouvelle : statut laissé « probable »"
     }
    }
   },
@@ -755,6 +762,29 @@
     "https://www.geolocaux.com/annonce/local-commercial-a-vendre-varennes-sur-seine-proche-transports-677601.html",
     "https://www.bnppre.fr/a-vendre/commerce/seine-et-marne-77/varennes-sur-seine-77130/vente-commerce-978-m2-non-divisible-OVCOM2638237.html"
    ]
+  },
+  "chilly-mazarin-vigne-aux-loups-981": {
+   "agence": "EOL (Charenton-le-Pont)",
+   "statut": "verifiee",
+   "urls": [],
+   "note": "Bien du radar (SeLoger Bureaux & Commerces) retrouvé sur le site de l'agence, déjà rapproché le 16/11/2026.",
+   "preuves": {
+    "date": "2026-12-26",
+    "fiche_ouverte": "https://www.eol.fr/annonce-78944-activites-bureaux-chilly-mazarin-91.html",
+    "concordances": [
+     "même agence : EOL, réf. 91 078 944 L",
+     "même zone : ZI de la Vigne aux Loups",
+     "même surface de 981 m² et même prix de 1 200 000 €",
+     "hauteur de 7,5 m, 19 places, RER C"
+    ],
+    "ecarts": [
+     "la fiche EOL place 276 m² d'activité au 1er sous-sol, détail absent du radar"
+    ],
+    "conclusion": "même bien : doublon, ne pas ajouter ; l'annonce du radar n'est pas modifiée"
+   },
+   "autres_urls": [
+    "https://www.eol.fr/annonce-78944-activites-bureaux-chilly-mazarin-91.html"
+   ]
   }
  },
  "non_retrouvees": {
@@ -762,8 +792,7 @@
   "arpajon-centre-827-occupe": "Groupe Point de Vente (pointdevente.fr) : aucune republication trouvée",
   "longjumeau-rubis-928": "Groupe Point de Vente : non recherchée en détail",
   "meaux-zi-nord-loue-815": "Jauly Immobilier : une annonce BureauxLocaux de 815 m² existe mais à 742 000 € (radar : 575 000 €, vendu loué) : bien différent ou prix modifié, à vérifier",
-  "varennes-sur-seine-plain-pied-978": "BNP Paribas RE Commerces IDF : non recherchée en détail",
-  "chilly-mazarin-vigne-aux-loups-981": "EOL : à chercher sur eol.fr (source accessible)"
+  "varennes-sur-seine-plain-pied-978": "BNP Paribas RE Commerces IDF : non recherchée en détail"
  },
  "preuves_requises": "Pour passer à « verifiee » ou « differente » : « preuves » = {\"date\": \"AAAA-MM-JJ\", \"fiche_ouverte\": URL, \"concordances\": [agence, référence, adresse, surface, prix, description…], \"ecarts\": [...]}. Commune + surface + prix seuls ne suffisent pas : il faut au moins une concordance propre au bien (référence d'agence, adresse, description ou photos identiques)."
 }

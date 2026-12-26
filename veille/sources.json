@@ -69,9 +69,14 @@
   "remarque": "Résultats chargés dynamiquement : n'utiliser qu'avec le navigateur, en complément."
  },
  "immprove": {
-  "acces": "ok",
-  "recherche": "https://www.immprove.fr/",
-  "remarque": "Site d'agence : complément ponctuel."
+  "acces": "ok (relu le 26/12/2026, HTML rendu côté serveur)",
+  "recherche": [
+   "https://www.immprove.fr/liste-des-offres/?type=Commerce",
+   "https://www.immprove.fr/achat-commerce/paris-75/paris/"
+  ],
+  "pagination": "/liste-des-offres/page/N/?type=Commerce (20 pages) et /achat-commerce/paris-75/paris/page/N/ (3 pages)",
+  "lecture": "cartes avec surface, commune, code postal et prix ; garder les liens /a-vendre-…-offre-<numero>/ dont la carte affiche un prix de vente",
+  "remarque": "Les types Bureaux et Entrepôts / Activités restent à lire (non faits le 26/12/2026). La surface d'en-tête peut inclure un jardin ou plusieurs cellules : lire le tableau par niveau. Pas de date de publication. Une partie des offres est réservée aux comptes connectés : ne pas créer de compte."
  },
  "bloques": {
   "www.pap.fr": "Protection anti-robots Cloudflare : ni recherche ni vérification possibles.",
@@ -182,5 +187,12 @@
   "origine": "liens du menu et des pages de liste du site ; robots.txt interdit seulement /search/, /admin/, /user/ et des fichiers techniques",
   "lecture": "liens de fiches …-OVCOM/OVACT/OVBUR<numero>.html : référence, description, « Catégorie ERP », tableau de surface par niveau, adresse",
   "remarque": "Site de l'agence, accessible quand BureauxLocaux et SeLoger Bureaux & Commerces sont bloqués : la référence permet de vérifier les correspondances. Au plus 40 liens par page, sans pagination visible, dont des biens proposés d'autres départements : lire aussi les pages de communes. Pas de date de publication. Le prix en tête peut différer du tableau. Beaucoup de plateaux en étage et de VEFA : lire le tableau par niveau."
+ },
+ "arthur_loyd": {
+  "acces": "ok (testé le 26/12/2026, HTML rendu côté serveur)",
+  "recherche": "https://www.arthur-loyd.com/sitemap-offer.xml",
+  "origine": "plan de site déclaré dans https://www.arthur-loyd.com/robots.txt",
+  "lecture": "garder les URL contenant /ile-de-france/ et « -vente/ » ou « vendre » (331 au 26/12/2026) ; chaque fiche donne référence, prix, surface, commune, tableau par niveau et prestations (« ERP », « Surface RDC »)",
+  "remarque": "Une seule lecture suffit pour toute l'Île-de-France. Regroupe aussi Wellstone et les agences 77-91. robots.txt interdit les paramètres surface_min, surface_max, type et bien. La date du plan de site est rafraîchie chaque jour et ne vaut pas date de publication. Beaucoup d'activités, de VEFA et de prix sur demande ; un même bien peut figurer en bureaux et en commerce."
  }
 }
