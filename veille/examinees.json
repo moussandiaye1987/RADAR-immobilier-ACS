@@ -12133,5 +12133,953 @@
   "decision": "ecartee",
   "motif": "Pontault-Combault 305 m² : programme en cellules",
   "_id": ""
+ },
+ "bnppre-OVACT2531894": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Osny 4521 m², 4500000 € : vente_ou_location",
+  "_id": "osny-bnp-site-independant-amenage-reception-public-erp1-150-places-4521"
+ },
+ "bnppre-OVACT2534963": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Montrouge 776 m², 2300000 € : vente",
+  "_id": "montrouge-bnp-deux-surfaces-erpables-5e-categorie-chatillon-montrouge-776"
+ },
+ "bnppre-OVBUR2204408": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Montigny-le-Bretonneux 1600 m², 2400000 € : vente_ou_location",
+  "_id": "montigny-le-bretonneux-bnp-batiment-mixte-erp5-observatoire-rdc-800-60-places-1600"
+ },
+ "bnppre-OVBUR2533585": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Paris 13e 699 m², 3775000 € : vente",
+  "_id": "paris13-bnp-bureaux-rdc-393-entree-independante-erp-possible-tolbiac-699"
+ },
+ "bnppre-OVBUR2318265": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Malakoff 931 m², 4600000 € : vente",
+  "_id": "malakoff-bnp-bureaux-entierement-rdc-locaux-erp-pmr-avaulee-931"
+ },
+ "bnppre-OVBUR2424872": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "L'Île-Saint-Denis 271 m², 758800 € : vente",
+  "_id": "ile-saint-denis-bnp-lot-rdc-brut-eco-quartier-vandana-shiva-271"
+ },
+ "bnppre-OVBUR2644875": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Évry-Courcouronnes 3449 m², 5000000 € : vente",
+  "_id": "evry-courcouronnes-bnp-immeuble-bureaux-k2-erp-5e-categorie-rdc-1028-bois-briard-3449"
+ },
+ "bnppre-OVBUR2421640": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Jossigny 251 m², 989846 € : vente",
+  "_id": "jossigny-bnp-lot-rdc-pole-medical-neuf-grand-hopital-est-francilien-251"
+ },
+ "immprove-1328265": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Herblay 1716 m², 2700000 € : vente_ou_location",
+  "_id": "herblay-immprove-immeuble-independant-possibilite-erp-terrain-4850-40-places-1716"
+ },
+ "immprove-2176454": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Paris 15e 408 m², 3264000 € : vente_ou_location",
+  "_id": "paris15-immprove-bureaux-rdc-acces-direct-rue-possibilite-erp-cevennes-8-parkings-408"
+ },
+ "immprove-2163577": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Melun 176 m², 316800 € : vente_ou_location",
+  "_id": "melun-immprove-bureaux-rdc-terrasses-possibilite-erp-centre-176"
+ },
+ "immprove-3001442": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Gennevilliers 293 m², 673900 € : vente_ou_location",
+  "_id": "gennevilliers-immprove-local-rdc-renove-hsp-3m80-possibilite-erp-barbanniers-293"
+ },
+ "immprove-568488": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Nanterre 317 m², 1350000 € : vente_ou_location",
+  "_id": "nanterre-immprove-bureaux-rdc-r1-place-de-la-boule-erp-a-etudier-317"
+ },
+ "immprove-3000462": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Paris 12e 1220 m², 4600000 € : vente_ou_location",
+  "_id": "paris12-immprove-bureaux-independants-hall-accueil-rdc-433-reuilly-diderot-1220"
+ },
+ "immprove-2188856": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Paris 17e 810 m², 6000000 € : vente_ou_location",
+  "_id": "paris17-immprove-ancien-data-center-rdc-480-vitrine-skydomes-pont-cardinet-810"
+ },
+ "immprove-3000911": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Paris 17e 286 m², 2300000 € : vente_ou_location",
+  "_id": "paris17-immprove-bureaux-rdc-entree-independante-verriere-emile-allez-286"
+ },
+ "immprove-2147742": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Paris 5e 357 m², 2050000 € : vente_ou_location",
+  "_id": "paris05-immprove-bureaux-grande-vitrine-rdc-246-jardin-fer-a-moulin-357"
+ },
+ "immprove-2176717": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Roissy-en-France 580 m², 1500000 € : vente_ou_location",
+  "_id": "roissy-en-france-immprove-batiment-independant-bureaux-pmr-paris-nord-2-580"
+ },
+ "immprove-3000645": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Paris 14e 653 m², 4500000 € : vente_ou_location",
+  "_id": "paris14-immprove-immeuble-independant-verriere-rdc-394-double-acces-ledion-653"
+ },
+ "geolocaux-754818": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Boulogne-Billancourt 185 m², 1100000 € : vente",
+  "_id": "boulogne-evolis-local-commercial-angle-facade-25m-erp-pmr-princes-marmottan-185"
+ },
+ "orpi-13e08bd1": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Provins 301 m², 580000 € : vente",
+  "_id": "provins-orpi-batiment-independant-visibilite-accueil-public-terrain-1110-301"
+ },
+ "pv-1298105478": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Buchelay 2685 m², 3500000 € : vente",
+  "_id": "buchelay-yfimo-local-commercial-axe-passant-terrain-8397-2685"
+ },
+ "immprove-1303361": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Ivry-sur-Seine 524 m², 2567600 € : vente_ou_location",
+  "_id": "ivry-immprove-lot-rdc-524-immeuble-neuf-classement-erp5-possibilite-erp3-524"
+ },
+ "immprove-1343755": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Le Kremlin-Bicêtre 222 m², 1295000 € : vente_ou_location",
+  "_id": "kremlin-bicetre-immprove-bureaux-rdc-angle-de-rue-pmr-erp-possible-convention-222"
+ },
+ "immprove-1323248": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Les Clayes-sous-Bois 166 m², 295000 € : vente_ou_location",
+  "_id": "les-clayes-sous-bois-immprove-local-rdc-grande-vitrine-double-acces-pmr-166"
+ },
+ "immprove-1097468": {
+  "date": "2026-12-27",
+  "decision": "retenue",
+  "motif": "Asnières-sur-Seine 765 m², 3900000 € : vente_ou_location",
+  "_id": "asnieres-immprove-batiment-independant-renove-ascenseur-jardin-rdc-156-765"
+ },
+ "immprove-3001005": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 10e 197 m² : bureaux en fond de cour, aucun usage public cité",
+  "_id": ""
+ },
+ "immprove-2146462": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "même bien que 3001005 (Paris 10e 197 m²), sans prix",
+  "_id": ""
+ },
+ "immprove-3000475": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Montreuil 480 m² : 1er étage (« ERPable en catégorie 5 »)",
+  "_id": ""
+ },
+ "immprove-1305088": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 12e 1 241 m² : prix sur demande",
+  "_id": ""
+ },
+ "immprove-702871": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Boulogne 488 m² : bureaux bruts, moitié en sous-sol, contrainte d’accès",
+  "_id": ""
+ },
+ "immprove-1316229": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 16e 899 m² : 15 M€",
+  "_id": ""
+ },
+ "immprove-1327210": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Gonesse 250 m² : 1er étage",
+  "_id": ""
+ },
+ "immprove-1357886": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 11e 2 100 m², « récemment ERP 3 » : 15,75 M€, au-dessus de 6 M€",
+  "_id": ""
+ },
+ "immprove-912546": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Colombes 897 m² : bureaux et activité pour une société",
+  "_id": ""
+ },
+ "immprove-931725": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Courbevoie 250 m² : 5e étage, prix sur demande",
+  "_id": ""
+ },
+ "immprove-941492": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Mantes-la-Jolie : plateaux de bureaux",
+  "_id": ""
+ },
+ "immprove-1096753": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 11e 1 961 m² : prix sur demande",
+  "_id": ""
+ },
+ "immprove-1250464": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Argenteuil 4 000 m² : industriel, prix en cours de détermination",
+  "_id": ""
+ },
+ "immprove-1259123": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Noisy-le-Sec 4 894 m² : prix publié incohérent (539 €/m² en tête, 2 500 €/m² au tableau)",
+  "_id": ""
+ },
+ "immprove-2193753": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Argenteuil 278 m² : 1er étage",
+  "_id": ""
+ },
+ "immprove-2185781": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Serris 198 m² : 1er étage",
+  "_id": ""
+ },
+ "immprove-2172905": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Magny-le-Hongre 225 m² : 1er étage",
+  "_id": ""
+ },
+ "immprove-3000755": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 2e 1 123 m² : 19 M€",
+  "_id": ""
+ },
+ "immprove-1363767": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Le Kremlin-Bicêtre : plateaux en étage",
+  "_id": ""
+ },
+ "immprove-1362930": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 15e 180 m² : bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1319689": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Suresnes 368 m² : 1er étage",
+  "_id": ""
+ },
+ "immprove-1237441": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 8e 2 050 m² : bureaux et logement de fonction, prix sur demande",
+  "_id": ""
+ },
+ "immprove-507647": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Gennevilliers 174-341 m² : bureaux en copropriété, aucun usage public cité",
+  "_id": ""
+ },
+ "immprove-3000300": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Marly-le-Roi 273 m² : même agence, même cour de 200 m²",
+  "_id": "marly-le-roi-immprove-local-renove-rdc-pmr-cour-possibilite-erp-250"
+ },
+ "immprove-3000935": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Longjumeau 692 m² : même surface, même prix, maison de santé",
+  "_id": "longjumeau-immprove-immeuble-independant-bureaux-maison-de-sante-10-places-692"
+ },
+ "immprove-3000932": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Suresnes 275 m² : même surface, même prix",
+  "_id": "suresnes-quais-loft-bureaux-rdc-mezzanine-terrasse-275"
+ },
+ "immprove-3000453": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "95 bd Beaumarchais, 363 m² : même adresse, prix 3 950 000 € net vendeur",
+  "_id": "paris03-beaumarchais-erp5-363"
+ },
+ "immprove-3000442": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "rue des Boulets, 489 m² : même adresse, même prix",
+  "_id": "paris11-boulets-bureaux-rdc-erp-pmr-entree-sur-rue-494"
+ },
+ "immprove-1415852": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Osny 14 rue du Petit Albi : même référence",
+  "_id": "osny-petit-albi-ensemble-bureaux-village-rdc-activite-23-places-1467"
+ },
+ "immprove-1312843": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Colombes 211 m² : même surface, même prix",
+  "_id": "colombes-immprove-local-mixte-face-marche-vitrine-11m-211"
+ },
+ "bnppre-OVACT2532105": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Ézanville 1 812 m² : « sous option », livraison T2 2027",
+  "_id": ""
+ },
+ "bnppre-OVBUR2641100": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Versailles 222 m² ERP et PMR : 4e étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2530287": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Saint-Denis 880 m² : 2e étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2646428": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Châtenay-Malabry 1 893 m² ERP 5 : 3e au 5e étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2207314": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Chessy 183 m² : 1er étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2643502": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Chessy 816 m² : lots en étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2419994": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 13e Place d’Italie : lots proposés en étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2202989": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Montigny 1 447 m² : bureaux, catégorie ERP non renseignée",
+  "_id": ""
+ },
+ "bnppre-OVBUR2647734": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Saint-Ouen 1 422 m² : plateaux en étage",
+  "_id": ""
+ },
+ "bnppre-OVBUR2206059": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Pantin 810 m² : prix sur demande",
+  "_id": ""
+ },
+ "bnppre-OVBUR2643364": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Saint-Ouen 3 608 m² ERP 5 possible en RDC : prix sur demande",
+  "_id": ""
+ },
+ "bnppre-OVBUR2642692": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Meudon Le Volta : RDC 586 m² à 1 142 700 €, déjà au radar",
+  "_id": "meudon-la-foret-volta-bureaux-rdc-livraison-pmr-possibilite-erp-585"
+ },
+ "bnppre-OVBUR2638490": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "doublon possible, non ajouté : Vélizy « Le Santos Dumont » 2 850 m², 4 600 000 €, « ERPéable » ; le radar a 1 270 m² dans un immeuble du même nom",
+  "_id": ""
+ },
+ "pv-1293654973": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 2e 360 m² : fonds de restaurant seul",
+  "_id": ""
+ },
+ "pv-1292809719": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Saint-Denis 300 m² : fonds de bar-restaurant seul",
+  "_id": ""
+ },
+ "pv-1292809741": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Saint-Germain-en-Laye 250 m² : fonds de brasserie seul",
+  "_id": ""
+ },
+ "pv-1291098581": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Boulogne 260 m² : fonds de supérette seul",
+  "_id": ""
+ },
+ "orpi-52fd7ea3": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Lagny-sur-Marne : 154 m² en titre, 145 m² dans le texte",
+  "_id": ""
+ },
+ "geolocaux-673464": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Paris 13e BNF, Alex Bolton 373 m², 3 500 000 € : déjà noté comme même bien",
+  "_id": "paris13-bnf-messiaen-local-rdc-hsp-3m70-391"
+ },
+ "geolocaux-751150": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Évry Épinettes 151 m², façade de 25 m, 155 000 €",
+  "_id": "evry-local-commercial-rdc-facade-vitree-25m-150"
+ },
+ "geolocaux-701198": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Saint-Cloud 268 m² loué, Evolis",
+  "_id": "saint-cloud-evolis-murs-commerce-loue-enseigne-268"
+ },
+ "eol-147901": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "Buc 1 470 m², 1 984 500 € : même surface, même prix",
+  "_id": "buc-rue-audemars-1470"
+ },
+ "eol-89024": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Dammarie-les-Lys 1 050 m² : atelier et préau",
+  "_id": ""
+ },
+ "eol-92293": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Cormeilles-en-Vexin 2 446 m² : activité",
+  "_id": ""
+ },
+ "eol-124457": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Buchelay 1 989 m² : à construire",
+  "_id": ""
+ },
+ "eol-120201": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Marcoussis 208 m² : même prix et même programme que marcoussis-fontaine-de-jouvence-local-activite-vitrines-208, doublon possible",
+  "_id": ""
+ },
+ "eol-107219": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Serris 319 m² : 1er étage",
+  "_id": ""
+ },
+ "eol-107271": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Serris, showroom 212 m², 572 800 € : même programme que les annonces « Parc International » du radar, doublon possible, non ajouté",
+  "_id": ""
+ },
+ "eol-107274": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Serris, showroom 213 m², 574 800 € : même programme que les annonces « Parc International » du radar, doublon possible, non ajouté",
+  "_id": ""
+ },
+ "eol-107242": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Serris, showroom 188 m², 507 325 € : même programme que les annonces « Parc International » du radar, doublon possible, non ajouté",
+  "_id": ""
+ },
+ "eol-107279": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Serris, showroom food court 248 m², 623 500 € : même programme que les annonces « Parc International » du radar, doublon possible, non ajouté",
+  "_id": ""
+ },
+ "arthurloyd-1462122-0V": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 10e 700 m² : 7,5 M€",
+  "_id": ""
+ },
+ "arthurloyd-2156644-0": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Argenteuil 5 185 m² : industriel, seul le loyer est publié",
+  "_id": ""
+ },
+ "arthurloyd-2183663-0V": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 9e 158 m² : bureaux équipés",
+  "_id": ""
+ },
+ "arthurloyd-2214": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Lieusaint 814 m² : 1er étage",
+  "_id": ""
+ },
+ "arthurloyd-539": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Saint-Germain-Laval 700 m² : usage exclusif de bureaux",
+  "_id": ""
+ },
+ "arthurloyd-2189568-0V": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 6e 247 m² : bureaux sur cour, aucun usage public cité",
+  "_id": ""
+ },
+ "arthurloyd-1250572-0V": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Roissy 295 m² : bureaux à rénover",
+  "_id": ""
+ },
+ "arthurloyd-2437": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Grigny : entrepôts",
+  "_id": ""
+ },
+ "immprove-2156047": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-2146294": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-597241": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-2126791": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "même bien ou ressemblance forte (surface, commune, prix ou adresse) : non ajouté",
+  "_id": "courbevoie-guynemer-bureaux-duplex-rdc-entree-independante-erp-a-verifier-569"
+ },
+ "immprove-855594": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-829554": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-669644": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Levallois : lots de bureaux",
+  "_id": ""
+ },
+ "immprove-1416374": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1413150": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Rueil : seul lot en RDC de 131 m²",
+  "_id": ""
+ },
+ "immprove-2095849": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-2090438": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1116269": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1115156": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1396098": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1396090": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "même bien ou ressemblance forte (surface, commune, prix ou adresse) : non ajouté",
+  "_id": "paris14-ancienne-creche-rdc-172"
+ },
+ "immprove-1256415": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "même bien ou ressemblance forte (surface, commune, prix ou adresse) : non ajouté",
+  "_id": "paris18-bnp-bureaux-renoves-rdc-erp-possible-duhesme-joffrin-432"
+ },
+ "immprove-1429059": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Orsay 290 m² : bureaux, aucun usage public cité",
+  "_id": ""
+ },
+ "immprove-877553": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 11e 860 m², ERP : 6,5 M€",
+  "_id": ""
+ },
+ "immprove-1103982": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1344652": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1387622": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "même bien ou ressemblance forte (surface, commune, prix ou adresse) : non ajouté",
+  "_id": "voisins-le-bretonneux-1850"
+ },
+ "immprove-1411489": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1231407": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1305110": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1238000": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1391288": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1316969": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1355967": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1364035": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "même bien ou ressemblance forte (surface, commune, prix ou adresse) : non ajouté",
+  "_id": "montrouge-perier-rdc-jardin-170"
+ },
+ "immprove-1219164": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 10e 216 m² : bureaux en fond de cour",
+  "_id": ""
+ },
+ "immprove-1318522": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 17e : 10,5 M€",
+  "_id": ""
+ },
+ "immprove-1350599": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1335274": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 9e 561 m², ERP et PMR : 6,6 M€",
+  "_id": ""
+ },
+ "immprove-1341512": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Paris 2e : prix et lots incohérents",
+  "_id": ""
+ },
+ "immprove-1309262": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1323760": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "même bien ou ressemblance forte (surface, commune, prix ou adresse) : non ajouté",
+  "_id": "ivry-mairie-bureaux-pied-immeuble-erp5-acces-rue-172"
+ },
+ "immprove-1317339": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1236181": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-636711": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-874545": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1129501": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1094649": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1238838": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1226882": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-829922": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1260843": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1238744": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1250717": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-817052": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-984265": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "Montrouge : lots bruts, surélévation en projet",
+  "_id": ""
+ },
+ "immprove-1241772": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1135818": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1192788": {
+  "date": "2026-12-27",
+  "decision": "doublon",
+  "motif": "même bien ou ressemblance forte (surface, commune, prix ou adresse) : non ajouté",
+  "_id": "malakoff-bureaux-rdc-erp5-vente-ou-location-256"
+ },
+ "immprove-892225": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1094849": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1111385": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1048707": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1034205": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-1015700": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-995227": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-770122": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-858344": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
+ },
+ "immprove-722118": {
+  "date": "2026-12-27",
+  "decision": "ecartee",
+  "motif": "étage, moins de 150 m², prix non publié ou bureaux sans usage public cité",
+  "_id": ""
  }
 }
