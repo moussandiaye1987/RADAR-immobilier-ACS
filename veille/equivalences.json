@@ -1,6 +1,6 @@
 {
  "role": "Annonces du radar publiées sur un site protégé (SeLoger Bureaux & Commerces, PAP…) et retrouvées sur une source accessible. Seul le statut « verifiee » exclut automatiquement une candidature comme doublon ; « probable » la garde « à examiner » (diagnostic) jusqu'à comparaison des fiches. Aucune annonce existante n'est modifiée par ce fichier.",
- "verifie_le": "2026-12-26",
+ "verifie_le": "2026-12-27",
  "statut_possible": "probable = ressemblance trouvée par recherche web (agence, commune, surface, prix), fiches non comparées : la candidature reste à examiner ; verifiee = fiche accessible ouverte et comparée, preuves consignées dans « preuves » : doublon certain, exclu automatiquement ; differente = ce n'est pas le même bien (preuves consignées)",
  "correspondances": {
   "villeneuve-le-roi-plateau-1467": {
@@ -561,6 +561,15 @@
      ],
      "constat": "recherche web : seul l'extrait de la même fiche BureauxLocaux (HTTP 403) ; la fiche Orpi trouvée à Mareuil est un autre bien (908 m², 795 000 €, déjà au radar)",
      "conclusion": "aucune preuve nouvelle : statut laissé « probable »"
+    },
+    "examen_2026-12-27": {
+     "fiches_ouvertes": [],
+     "fiches_tentees": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774",
+      "https://www.geolocaux.com/vente/local-commercial/mareuil-les-meaux-77100/"
+     ],
+     "constat": "BureauxLocaux répond HTTP 403 ; la page Geolocaux de la commune répond HTTP 410 ; LoopNet refusé par le réseau ; recherche web : seul l'extrait de la même fiche (Investisseur-Immo.fr, 1 847 m², 2 000 000 €, « 1480m² » dans le texte)",
+     "conclusion": "aucune fiche ouverte : statut laissé « probable »"
     }
    }
   },

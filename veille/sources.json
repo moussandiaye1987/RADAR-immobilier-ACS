@@ -69,14 +69,15 @@
   "remarque": "Résultats chargés dynamiquement : n'utiliser qu'avec le navigateur, en complément."
  },
  "immprove": {
-  "acces": "ok (relu le 26/12/2026, HTML rendu côté serveur)",
+  "acces": "ok (relu le 27/12/2026, HTML rendu côté serveur)",
   "recherche": [
    "https://www.immprove.fr/liste-des-offres/?type=Commerce",
+   "https://www.immprove.fr/liste-des-offres/?type=Bureaux",
    "https://www.immprove.fr/achat-commerce/paris-75/paris/"
   ],
-  "pagination": "/liste-des-offres/page/N/?type=Commerce (20 pages) et /achat-commerce/paris-75/paris/page/N/ (3 pages)",
+  "pagination": "/liste-des-offres/page/N/?type=Commerce (20 pages) et /achat-commerce/paris-75/paris/page/N/ (3 pages) ; /liste-des-offres/page/N/?type=Bureaux (104 pages)",
   "lecture": "cartes avec surface, commune, code postal et prix ; garder les liens /a-vendre-…-offre-<numero>/ dont la carte affiche un prix de vente",
-  "remarque": "Les types Bureaux et Entrepôts / Activités restent à lire (non faits le 26/12/2026). La surface d'en-tête peut inclure un jardin ou plusieurs cellules : lire le tableau par niveau. Pas de date de publication. Une partie des offres est réservée aux comptes connectés : ne pas créer de compte."
+  "remarque": "La liste Bureaux a été lue le 27/12/2026 en entier (104 pages) ; la liste Entrepôts / Activités reste à lire. La surface d'en-tête peut inclure un jardin ou plusieurs cellules : lire le tableau par niveau. Pas de date de publication. Une partie des offres est réservée aux comptes connectés : ne pas créer de compte."
  },
  "bloques": {
   "www.pap.fr": "Protection anti-robots Cloudflare : ni recherche ni vérification possibles.",
