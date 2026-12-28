@@ -570,6 +570,15 @@
      ],
      "constat": "BureauxLocaux répond HTTP 403 ; la page Geolocaux de la commune répond HTTP 410 ; LoopNet refusé par le réseau ; recherche web : seul l'extrait de la même fiche (Investisseur-Immo.fr, 1 847 m², 2 000 000 €, « 1480m² » dans le texte)",
      "conclusion": "aucune fiche ouverte : statut laissé « probable »"
+    },
+    "examen_2026-12-28": {
+     "fiches_ouvertes": [],
+     "fiches_tentees": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774",
+      "https://www.geolocaux.com/vente/local-commercial/mareuil-les-meaux-77100/"
+     ],
+     "constat": "BureauxLocaux répond HTTP 403 ; page Geolocaux de la commune HTTP 410 ; LoopNet refusé par le réseau ; lesiteimmo.com ne publie à Mareuil qu'un autre bien (240 m², 236 000 €) ; recherche web : même extrait que les jours précédents (1 847 m² en titre, « 1480m² » dans le texte, 2 000 000 €)",
+     "conclusion": "aucune fiche ouverte : statut laissé « probable »"
     }
    }
   },
