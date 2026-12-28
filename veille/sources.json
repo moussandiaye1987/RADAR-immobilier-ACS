@@ -75,9 +75,9 @@
    "https://www.immprove.fr/liste-des-offres/?type=Bureaux",
    "https://www.immprove.fr/achat-commerce/paris-75/paris/"
   ],
-  "pagination": "/liste-des-offres/page/N/?type=Commerce (20 pages) et /achat-commerce/paris-75/paris/page/N/ (3 pages) ; /liste-des-offres/page/N/?type=Bureaux (104 pages)",
+  "pagination": "/liste-des-offres/page/N/?type=Commerce (20 pages) et /achat-commerce/paris-75/paris/page/N/ (3 pages) ; /liste-des-offres/page/N/?type=Bureaux (104 pages) ; type=Entrep%C3%B4ts%20%2F%20Activit%C3%A9s (67 pages)",
   "lecture": "cartes avec surface, commune, code postal et prix ; garder les liens /a-vendre-…-offre-<numero>/ dont la carte affiche un prix de vente",
-  "remarque": "La liste Bureaux a été lue le 27/12/2026 en entier (104 pages) ; la liste Entrepôts / Activités reste à lire. La surface d'en-tête peut inclure un jardin ou plusieurs cellules : lire le tableau par niveau. Pas de date de publication. Une partie des offres est réservée aux comptes connectés : ne pas créer de compte."
+  "remarque": "La liste Bureaux a été lue le 27/12/2026 en entier (104 pages) ; la liste Entrepôts / Activités (type=Entrep%C3%B4ts%20%2F%20Activit%C3%A9s, 67 pages) a été lue le 28/12/2026. La surface d'en-tête peut inclure un jardin ou plusieurs cellules : lire le tableau par niveau. Pas de date de publication. Une partie des offres est réservée aux comptes connectés : ne pas créer de compte."
  },
  "bloques": {
   "www.pap.fr": "Protection anti-robots Cloudflare : ni recherche ni vérification possibles.",
@@ -195,5 +195,18 @@
   "origine": "plan de site déclaré dans https://www.arthur-loyd.com/robots.txt",
   "lecture": "garder les URL contenant /ile-de-france/ et « -vente/ » ou « vendre » (331 au 26/12/2026) ; chaque fiche donne référence, prix, surface, commune, tableau par niveau et prestations (« ERP », « Surface RDC »)",
   "remarque": "Une seule lecture suffit pour toute l'Île-de-France. Regroupe aussi Wellstone et les agences 77-91. robots.txt interdit les paramètres surface_min, surface_max, type et bien. La date du plan de site est rafraîchie chaque jour et ne vaut pas date de publication. Beaucoup d'activités, de VEFA et de prix sur demande ; un même bien peut figurer en bureaux et en commerce."
+ },
+ "lesiteimmo": {
+  "acces": "ok (testé le 28/12/2026, HTML rendu côté serveur)",
+  "recherche": [
+   "https://www.lesiteimmo.com/acheter/commerce/ile-de-france",
+   "https://www.lesiteimmo.com/acheter/bureau/ile-de-france",
+   "https://www.lesiteimmo.com/acheter/local-industriel/ile-de-france",
+   "https://www.lesiteimmo.com/acheter/immeuble/ile-de-france"
+  ],
+  "pagination": "?page=N (commerce 71 pages, bureau 7, local-industriel 11, immeuble 13 au 28/12/2026)",
+  "origine": "liens de https://www.lesiteimmo.com/acheter/bureau/ile-de-france, page trouvée par recherche web ; chemins permis par robots.txt (sont interdits : /recherche, /api, /a/)",
+  "lecture": "liens /acheter/<type>/<ville>-<cp>/<numero> ; la carte donne prix, surface et commune ; la fiche donne référence, agence, description complète et « Annonce publiée le … »",
+  "remarque": "Portail qui reprend iad France, GHT Immo, SAFTI, Capifrance, Optimhome, Corpimmo… : GHT Immo est ainsi lisible malgré le blocage de BureauxLocaux. Beaucoup de fonds de commerce sans murs, de petites surfaces, de projets non livrés et quelques biens hors Île-de-France. Des annonces datent de 2022 à 2024 : lire la date de publication. Dédoublonner sur la référence (GHT Immo : retirer le « _ » final) et sur la commune, pas seulement sur le département."
  }
 }
