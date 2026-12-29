@@ -1,6 +1,6 @@
 {
  "role": "Annonces du radar publiées sur un site protégé (SeLoger Bureaux & Commerces, PAP…) et retrouvées sur une source accessible. Seul le statut « verifiee » exclut automatiquement une candidature comme doublon ; « probable » la garde « à examiner » (diagnostic) jusqu'à comparaison des fiches. Aucune annonce existante n'est modifiée par ce fichier.",
- "verifie_le": "2026-12-27",
+ "verifie_le": "2026-12-29",
  "statut_possible": "probable = ressemblance trouvée par recherche web (agence, commune, surface, prix), fiches non comparées : la candidature reste à examiner ; verifiee = fiche accessible ouverte et comparée, preuves consignées dans « preuves » : doublon certain, exclu automatiquement ; differente = ce n'est pas le même bien (preuves consignées)",
  "correspondances": {
   "villeneuve-le-roi-plateau-1467": {
@@ -579,6 +579,16 @@
      ],
      "constat": "BureauxLocaux répond HTTP 403 ; page Geolocaux de la commune HTTP 410 ; LoopNet refusé par le réseau ; lesiteimmo.com ne publie à Mareuil qu'un autre bien (240 m², 236 000 €) ; recherche web : même extrait que les jours précédents (1 847 m² en titre, « 1480m² » dans le texte, 2 000 000 €)",
      "conclusion": "aucune fiche ouverte : statut laissé « probable »"
+    },
+    "examen_2026-12-29": {
+     "fiches_ouvertes": [],
+     "fiches_tentees": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774",
+      "https://www.investisseur-immo.fr/",
+      "https://www.loopnet.com/Listing/Mareuil-les-Meaux/38904260"
+     ],
+     "constat": "BureauxLocaux répond HTTP 403 ; le site de l'agence et LoopNet sont refusés par le réseau ; la recherche web donne le même extrait : agence de Noisiel, 1 847 m², « conforme aux normes ERP », 2 000 000 €, et une autre page de la même agence à 1 480 m²",
+     "conclusion": "concordances lues seulement dans un extrait de recherche, aucune fiche ouverte : statut laissé « probable »"
     }
    }
   },

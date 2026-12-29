@@ -150,7 +150,13 @@
   "recherche": "https://www.fnaim.fr/liste-annonces-immobilieres/17-acheter-localcommercial-ile-de-france.htm",
   "origine": "lien de https://www.fnaim.fr/liste-annonces-immobilieres/17-acheter-localcommercial-montreuil-93100.htm, page citée par le sitemap SIT_FNAIM_annoncesVilleVenteLocalCommercial_0.xml (sitemapindex.xml de robots.txt)",
   "lecture": "25 annonces par page (116 au 15/11/2026, 5 pages) ; chaque carte : data-title (type, m², ville, CP), data-id ; prix souvent absent de la liste : ouvrir la fiche",
-  "remarque": "Autres types seulement par ville (17-acheter-localprofessionnel-, -immeuble-, -commerce-, -localindustriel-<ville>-<cp>.htm). Piège fréquent : cession d'activité ou fonds présentée comme « local commercial », biens vendus occupés, « nous consulter pour le prix » (prix null, l'annonce reste ambiguë)."
+  "remarque": "Autres types seulement par ville (17-acheter-localprofessionnel-, -immeuble-, -commerce-, -localindustriel-<ville>-<cp>.htm). Piège fréquent : cession d'activité ou fonds présentée comme « local commercial », biens vendus occupés, « nous consulter pour le prix » (prix null, l'annonce reste ambiguë). Au 29/12/2026, les listes régionales « localprofessionnel » et « localindustriel » (lien présent sur la page locaux commerciaux) sont lisibles ; « commerce » ne contient presque que des fonds. Beaucoup de fiches CBRE sans prix ni commune dans le titre : lire la description.",
+  "autres_listes_ile_de_france": [
+   "https://www.fnaim.fr/liste-annonces-immobilieres/17-acheter-localprofessionnel-ile-de-france.htm",
+   "https://www.fnaim.fr/liste-annonces-immobilieres/17-acheter-localindustriel-ile-de-france.htm",
+   "https://www.fnaim.fr/liste-annonces-immobilieres/17-acheter-commerce-ile-de-france.htm"
+  ],
+  "pagination": "Le lien de chaque page contient un jeton propre (cp=…) : suivre le lien « ip=N » trouvé sur la page précédente. Changer seulement le numéro renvoie toujours la même page (constaté le 29/12/2026)."
  },
  "eol": {
   "acces": "ok (testé le 15/11/2026, HTML encodé windows-1252)",
@@ -187,7 +193,7 @@
   "departements": "mêmes identifiants que geolocaux (paris-75 … val-d-oise-95)",
   "origine": "liens du menu et des pages de liste du site ; robots.txt interdit seulement /search/, /admin/, /user/ et des fichiers techniques",
   "lecture": "liens de fiches …-OVCOM/OVACT/OVBUR<numero>.html : référence, description, « Catégorie ERP », tableau de surface par niveau, adresse",
-  "remarque": "Site de l'agence, accessible quand BureauxLocaux et SeLoger Bureaux & Commerces sont bloqués : la référence permet de vérifier les correspondances. Au plus 40 liens par page, sans pagination visible, dont des biens proposés d'autres départements : lire aussi les pages de communes. Pas de date de publication. Le prix en tête peut différer du tableau. Beaucoup de plateaux en étage et de VEFA : lire le tableau par niveau."
+  "remarque": "Site de l'agence, accessible quand BureauxLocaux et SeLoger Bureaux & Commerces sont bloqués : la référence permet de vérifier les correspondances. Au plus 40 liens par page, sans pagination visible, dont des biens proposés d'autres départements : lire aussi les pages de communes. Pas de date de publication. Le prix en tête peut différer du tableau. Beaucoup de plateaux en étage et de VEFA : lire le tableau par niveau. Comparer la référence (OVBUR…, OVCOM…, OVACT…) au champ « ref » du radar : ces biens y figurent souvent avec une adresse BureauxLocaux ou Geolocaux. Le bas de page affiche les prix d'autres biens."
  },
  "arthur_loyd": {
   "acces": "ok (testé le 26/12/2026, HTML rendu côté serveur)",
