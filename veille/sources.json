@@ -51,7 +51,13 @@
    "94": "val-de-marne-94",
    "95": "val-d-oise-95"
   },
-  "remarque": "La page « ile-de-france » répond en erreur 500. Au 22/12/2026, seule la page de Paris (pagination /page-N/) affiche ses annonces ; les pages des 7 autres départements n'affichent que des liens. Lire alors les pages de communes, dont les liens /vente/local-commercial/{commune}-{cp}/ figurent sur la page du département et sur sa page /villes. Les fiches /annonce/…-<numero>.html donnent agence, référence, surfaces par niveau et ancienneté de la mise à jour."
+  "remarque": "La page « ile-de-france » répond en erreur 500. Au 22/12/2026, seule la page de Paris (pagination /page-N/) affiche ses annonces ; les pages des 7 autres départements n'affichent que des liens. Lire alors les pages de communes, dont les liens /vente/local-commercial/{commune}-{cp}/ figurent sur la page du département et sur sa page /villes. Les fiches /annonce/…-<numero>.html donnent agence, référence, surfaces par niveau et ancienneté de la mise à jour.",
+  "autres_listes": [
+   "https://www.geolocaux.com/vente/bureau/{slug}/",
+   "https://www.geolocaux.com/vente/entrepot/{slug}/"
+  ],
+  "pagination": "/page-N/ (ex. …/bureau/paris-75/page-2/) ; ?page=N renvoie toujours la première page",
+  "remarque_bureaux": "Listes bureau et entrepôt lues le 30/12/2026 (8 départements) : à Paris, beaucoup de rez-de-chaussée avec vitrine ou « ERP possible » n'y figurent qu'en « bureau ». Le bas de fiche cite d'autres annonces : ne lire que le texte avant « Référence : ». Un même bien y est souvent publié par plusieurs agences."
  },
  "paruvendu": {
   "acces": "ok",
