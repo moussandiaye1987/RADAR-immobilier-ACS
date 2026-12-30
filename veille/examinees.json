@@ -35449,5 +35449,6641 @@
   "decision": "ecartee",
   "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public, logement, non livré ou annonce ancienne",
   "_id": ""
+ },
+ "fnaim-53002275": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-710283": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-955951": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-642856": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-3000158": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "orpi-3e46ffab-a58a-46bc-ab07-376838cf96a3": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "orpi-1f127fa4-b419-44af-af79-34b1fd2d86ec": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "immprove-1420197": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-2141573": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "laforet-53019092": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-931529": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-144259": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "la-queue-en-brie-batiment-independant-entrepot-1086"
+ },
+ "immprove-1276687": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-82673": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-151055": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "morainvilliers-zac-orme-activite-bureaux-282"
+ },
+ "laforet-53054158": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "laforet-52966973": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "laforet-53059640": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-148031": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "gretz-armainvilliers-eol-local-activite-bureaux-hsp-7-5m-rer-e-500"
+ },
+ "eol-495": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "sarcelles-eol-1232"
+ },
+ "eol-144555": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "romainville-entrepot-bureaux-plain-pied-351"
+ },
+ "immprove-691064": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1127783": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "laforet-52940988": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-106137": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-136645": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "orly-entrepot-bureaux-independant-quais-2228"
+ },
+ "eol-107229": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-19282": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "bagnolet-batiment-independant-hauteur-9m-1200"
+ },
+ "immprove-1282560": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-10383": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "immprove-1290120": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-100929": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-espace-distribution-urbaine-rdc-plain-pied-800"
+ },
+ "immprove-1299189": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1287851": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-106130": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "immprove-1242898": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-3000779": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "laforet-53084234": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-54798": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "antony-batiment-independant-activites-bureaux-328"
+ },
+ "immprove-1418106": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-53245072": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "fnaim-53273383": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "fnaim-53243010": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "paruvendu-1299216996": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1292161412": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-1428": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "ivry-batiment-independant-quatre-locaux-activite-1300"
+ },
+ "immprove-2176679": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-24745": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "verneuil-l-etang-batiment-activite-bureaux-independant-1942"
+ },
+ "paruvendu-1299216896": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "orpi-55a5ed2e-8aeb-49ca-b96f-8e155bd98277": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-70405": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1293131981": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-3001167": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1273398": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-767184": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-49011": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1296842252": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1294941321": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "brie-comte-robert-ght-murs-commerciaux-loues-enseigne-nationale-874"
+ },
+ "immprove-1332721": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-148035": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-148029": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "gretz-armainvilliers-eol-local-activite-bureaux-hsp-7-5m-rer-e-500"
+ },
+ "eol-148033": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-148037": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1297701062": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1297701065": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1297701064": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-148041": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "gretz-armainvilliers-sistom-806"
+ },
+ "eol-149495": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-148051": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-148055": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1297701067": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-148043": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-148039": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "gretz-armainvilliers-sistom-806"
+ },
+ "immprove-1312021": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1277672": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-2096054": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1310999": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1076742": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "paruvendu-1299213140": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-51575096": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1303692": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "paruvendu-1297701066": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296842171": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1755604": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1096038": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-52823504": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296842321": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1394037": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-52888035": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53099475": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1393442": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "paruvendu-1296842282": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "coulommiers-showrooms-erp-1930"
+ },
+ "fnaim-52957746": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1294909752": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1345759": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1319880": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "paruvendu-1294909458": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1297701063": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-857461": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-53065053": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53162552": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53099548": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1291141706": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-146053": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-146055": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "immprove-1094302": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "eol-146047": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "immprove-1332579": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-53237822": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53268166": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52909277": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-146057": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1292607080": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1292914177": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53291469": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-147383": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-147377": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53248690": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-147379": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-147381": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53181423": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52944698": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-147375": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1288828364": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "boulogne-iad-murs-local-commercial-rdc-sous-sol-extraction-422"
+ },
+ "fnaim-52932872": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299189768": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1299189652": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53064929": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52262524": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52478622": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52933078": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53178796": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53199945": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53272043": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53162670": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52178946": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-2187465": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1390020": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-53240923": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299214971": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52823980": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "paruvendu-1299215403": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53261239": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53286425": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1131564": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-1136158": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-53065018": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52863558": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52932972": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1132200": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-52973858": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52257974": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52580569": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53273322": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53209732": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53040335": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1120948": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-53209765": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52769867": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53040256": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52824240": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52947740": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53099931": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53274541": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53129506": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53242815": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53099801": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53299312": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1333852": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-53305228": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52874912": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53099855": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53232887": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52951559": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52989511": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53173217": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53101711": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-51935503": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53237866": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53100006": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52822864": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53037144": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53299638": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53067411": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "immprove-1101691": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "immprove-3000728": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-53217107": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-143231": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "eol-143235": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "eol-143229": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "fnaim-53099533": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-143233": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "fnaim-51661798": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors IDF",
+  "_id": ""
+ },
+ "fnaim-52861821": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-143239": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "fnaim-53058831": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53165878": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53080431": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53093414": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-107282": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-143241": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "fnaim-52582611": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52932991": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-107280": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52711744": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53152971": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52956214": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-107286": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823846": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-132519": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53254364": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-132537": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53064974": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-132545": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-106140": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53250624": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-106133": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107266": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107264": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52580611": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53142760": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-107272": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53286991": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-107259": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107253": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107260": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53064986": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-107261": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53238901": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52862987": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-107258": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107225": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107243": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53260176": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-107220": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53064959": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53066745": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "eol-107238": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107231": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107236": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107281": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-106136": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-132523": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107267": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107252": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-143237": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "eol-132517": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107283": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-906": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-2296": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2107": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même référence 77.001313",
+  "_id": "cannes-ecluse-batiment-commercial-1328"
+ },
+ "arthurloyd-2171716-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "eol-107254": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-132543": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107273": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-132539": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107251": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107289": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-132547": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-132549": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-1454": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-2211174-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "arthurloyd-1088": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-519": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "eol-107222": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-106139": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107226": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107223": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107288": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107234": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-107287": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "eol-125985": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-1370390-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-2108034-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-1370382-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-1145": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "savigny-le-temple-reception-3080"
+ },
+ "eol-107265": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2109": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-905": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-1462136-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "arthurloyd-2372": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2509": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-1041681-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2186165-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "arthurloyd-2157275-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2494": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2166": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-2415": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2544": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2062": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-955184-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-920": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-839": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-1400121-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "arthurloyd-2414": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2143355-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-2161415-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-900": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "arthurloyd-1860": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-1023": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2381": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-1332058-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-963": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "arthurloyd-376735-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-2550": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2481": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même surface, prix de 1 300 000 €",
+  "_id": "le-plessis-pate-local-independant-869"
+ },
+ "arthurloyd-838": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2225": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-918": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-2455": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-2179": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2186625-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-669": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2251": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-903": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-899": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-1248": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2152427-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-1304794-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2246": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "lisses-arthur-loyd-1075"
+ },
+ "arthurloyd-374": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-882": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "arthurloyd-1200": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-1454216-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-1660": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-904": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-1220": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-1361018-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-2186167-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "arthurloyd-2187136-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "arthurloyd-157271-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-2737": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "arthurloyd-999": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2139429-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "arthurloyd-917": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "arthurloyd-2149511-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-881": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2198161-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-1003559-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2111": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2154640-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-534": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "arthurloyd-1755710-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2171730-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-2110": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-1437": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-2212882-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "arthurloyd-2497": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2156017-0V": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "arthurloyd-1061": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2355": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2258": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "arthurloyd-2370": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-34319365": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "lisses-mcarre-local-activite-rdc-hsp-6m-10-parkings-675"
+ },
+ "lesiteimmo-34388586": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "evry-courcouronnes-123-commerce-immeuble-bureaux-independant-occupe-15-places-639"
+ },
+ "lesiteimmo-34413873": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "massy-enterprise-immo-batiment-2016-activites-restauration-loue-1231"
+ },
+ "lesiteimmo-34387334": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "evry-courcouronnes-123-commerce-immeuble-bureaux-independant-occupe-parking-460"
+ },
+ "lesiteimmo-34327906": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "joinville-le-pont-ght-local-commercial-rdc-vitrine-25m-220"
+ },
+ "lesiteimmo-34413877": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris16-enterprise-immo-murs-salle-de-sport-louee-village-auteuil-532"
+ },
+ "lesiteimmo-34315463": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "santeny-iad-entrepot-independant-hsp7-3-quais-sport-loisirs-2000"
+ },
+ "lesiteimmo-34377209": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-iad-loft-atelier-commercialite-verriere-3-niveaux-207"
+ },
+ "lesiteimmo-34397866": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "le-raincy-iad-murs-loues-cabinet-comptable-rdc-vitrine-rer-e-188"
+ },
+ "lesiteimmo-34397023": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "saint-aubin-route-de-l-orme-1096"
+ },
+ "lesiteimmo-34157225": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "choisy-le-roi-korn-local-traversant-deux-entrees-acces-camion-1498"
+ },
+ "lesiteimmo-34258787": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "villeneuve-la-garenne-ponant-ancienne-pharmacie-vitrine-154"
+ },
+ "lesiteimmo-34156714": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "garancieres-safti-ensemble-mixte-salle-reception-151-bureaux-ateliers-loue-2445"
+ },
+ "lesiteimmo-34107662": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "le-vesinet-iad-restaurant-murs-et-fonds-licence-iv-logement-303"
+ },
+ "lesiteimmo-34137586": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "coulommiers-showrooms-erp-1930"
+ },
+ "lesiteimmo-34134273": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "bretigny-plain-pied-1200-70-places"
+ },
+ "lesiteimmo-34116414": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34087019": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-34095193": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-34107654": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "vitry-sur-seine-iad-local-rue-pietonne-rdc-remise-sous-sol-249"
+ },
+ "lesiteimmo-34054342": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "fontainebleau-murs-boulangerie-occupee-325"
+ },
+ "lesiteimmo-34084128": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "montigny-les-cormeilles-boutique-1200"
+ },
+ "lesiteimmo-34078522": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "kremlin-bicetre-local-brut-metro-erp5-possible-366"
+ },
+ "lesiteimmo-34027453": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "vitry-ancien-lieu-de-culte-1103"
+ },
+ "lesiteimmo-34043441": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "dampierre-en-yvelines-hotel-restaurant-950"
+ },
+ "lesiteimmo-34033932": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "moissy-cramayel-innovation-839"
+ },
+ "lesiteimmo-34006064": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-33991744": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "saint-ouen-puces-vernaison-murs-commerciaux-libres-2-boutiques-225"
+ },
+ "lesiteimmo-34023506": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "boissy-sous-saint-yon-iad-local-activite-parking-260-bordure-n20-190"
+ },
+ "lesiteimmo-33868962": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-33801818": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "pierrelaye-local-commercial-independant-63-parkings-1057"
+ },
+ "lesiteimmo-33835677": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "boulogne-iad-murs-local-commercial-rdc-sous-sol-extraction-422"
+ },
+ "lesiteimmo-33769787": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "brie-comte-robert-tuboeuf-batiment-activite-independant-484"
+ },
+ "lesiteimmo-33634298": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "chelles-coudreaux-deux-locaux-terrain-1000-436"
+ },
+ "lesiteimmo-33623229": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "brunoy-ght-ensemble-commercial-independant-rn6-pmr-ascenseur-2600"
+ },
+ "lesiteimmo-33605983": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "chevry-cossigny-batiment-independant-atelier-6m-terrain-1345"
+ },
+ "lesiteimmo-33595872": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-33708199": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris17-epinettes-murs-creche-occupee-490"
+ },
+ "lesiteimmo-33690799": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "la-garenne-colombes-ght-local-angle-reception-bar-cuisine-232"
+ },
+ "lesiteimmo-33645959": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "antony-murs-pharmacie-loues-rdc-plain-pied-337"
+ },
+ "lesiteimmo-33564133": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "meaux-wok-murs-fonds-1700"
+ },
+ "lesiteimmo-33561097": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-javel-bureaux-rdc-vitrine-jardin-pmr-234"
+ },
+ "lesiteimmo-33549856": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "bussy-saint-georges-val-europe-local-commercial-2500-pmr-96-parkings-projet-hotel"
+ },
+ "lesiteimmo-33531633": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "nanteuil-les-meaux-iad-entrepot-mezzanine-parcelle-725-200"
+ },
+ "lesiteimmo-33367190": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "bretigny-commerce-erp-400"
+ },
+ "lesiteimmo-33388551": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "vigneux-sur-seine-ght-murs-loues-diagnostic-medical-2-niveaux-242"
+ },
+ "lesiteimmo-33317608": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "asnieres-arena-murs-libres-angle-rdc-divisible-156"
+ },
+ "lesiteimmo-33418618": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "lesiteimmo-33367121": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris18-guy-moquet-bureaux-rdc-angle-acces-independant-293"
+ },
+ "lesiteimmo-33180458": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "draveil-mainville-batiment-activite-bureaux-terrain-9-places-570"
+ },
+ "lesiteimmo-33179573": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-faidherbe-local-commercial-rdc-vitre-7-parkings-192"
+ },
+ "lesiteimmo-33161445": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "savigny-le-temple-reception-3080"
+ },
+ "lesiteimmo-33075190": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "lesiteimmo-33176461": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "mantes-la-jolie-zone-commerciale-915"
+ },
+ "lesiteimmo-32405620": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "coulommiers-showrooms-erp-1930"
+ },
+ "lesiteimmo-32773410": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "coubron-ensemble-608"
+ },
+ "lesiteimmo-32984222": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33121185": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-32814116": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris19-buttes-chaumont-local-sous-plex-salle-sport-vestiaires-235"
+ },
+ "lesiteimmo-32352914": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-32347173": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "montrouge-murs-et-fonds-hotel-10-chambres-commerces-255"
+ },
+ "lesiteimmo-32298126": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "mouroux-magasin-700-terrain-750"
+ },
+ "lesiteimmo-32234038": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "la-ferte-gaucher-batiment-commercial-artisanal-libre-1000"
+ },
+ "lesiteimmo-32275976": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "moissy-cramayel-iad-local-activite-hsp7-accueil-5-parkings-430"
+ },
+ "lesiteimmo-32190792": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "ris-orangis-clos-langlet-local-commercial-brut-rdc-jardin-278"
+ },
+ "lesiteimmo-32155834": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-31953139": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "livry-gargan-cabinet-250"
+ },
+ "lesiteimmo-31864393": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "saint-denis-reception-2076"
+ },
+ "lesiteimmo-31445160": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "ozoir-la-ferriere-restaurant-657"
+ },
+ "lesiteimmo-31417864": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "pringy-n1-1164"
+ },
+ "lesiteimmo-31026309": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-30106130": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "claye-souilly-batiment-commercial-independant-plain-pied-380"
+ },
+ "lesiteimmo-29190368": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "lesiteimmo-29807744": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "pringy-n1-1164"
+ },
+ "lesiteimmo-34340499": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "mitry-mory-ght-bureaux-rdc-r1-entree-independante-6-places-210"
+ },
+ "lesiteimmo-28811433": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris09-richer-murs-restaurant-occupe-184"
+ },
+ "lesiteimmo-28023609": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "longjumeau-commerce-966"
+ },
+ "lesiteimmo-33997901": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-convention-bureaux-plain-pied-vitrine-patio-5-parkings-237"
+ },
+ "lesiteimmo-34204224": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "boulogne-peupliers-trois-batiments-rdc-cour-jardin-12-places-560"
+ },
+ "lesiteimmo-33861357": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "boulogne-sevres-bureaux-plain-pied-cour-15-parkings-potentiel-erp-458"
+ },
+ "lesiteimmo-33308121": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-33786756": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "boulogne-pelloutier-batiment-independant-loft-rdc-hsp-585"
+ },
+ "lesiteimmo-33613936": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "villepinte-paris-nord-2-1394"
+ },
+ "lesiteimmo-20774499": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-charonne-murs-boutique-sport-occupee-341"
+ },
+ "lesiteimmo-33300916": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "lesiteimmo-33308101": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "montrouge-mairie-bureaux-rdc-vitrine-rdj-terrasse-261"
+ },
+ "lesiteimmo-33308102": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "rueil-belle-rive-bureaux-rdc-rdj-jardin-terrasse-15-parkings-699"
+ },
+ "lesiteimmo-34399229": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-30943437": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "rosny-rue-de-rome-257"
+ },
+ "lesiteimmo-34357428": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "les-pavillons-sous-bois-ght-local-mixte-entrepot-bureaux-rn3-240"
+ },
+ "lesiteimmo-34357426": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "juilly-ght-entrepot-independant-renove-salle-reunion-13-places-970"
+ },
+ "lesiteimmo-34340498": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "noisy-le-sec-ght-cellule-activite-pleine-propriete-proche-rer-270"
+ },
+ "lesiteimmo-34333803": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "wissous-ght-entrepot-independant-hsp-6m-quai-terrain-3000-1200"
+ },
+ "lesiteimmo-34327908": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "ozoir-la-ferriere-ght-batiment-industriel-entrepot-rdc-hsp-6m-terrain-800-1303"
+ },
+ "lesiteimmo-34320244": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "saint-maur-des-fosses-capifrance-local-rdc-facade-vitree-acces-independant-pmr-178"
+ },
+ "lesiteimmo-34298771": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "jouy-sur-morin-ght-batiment-activite-independant-hsp-5-8m-4540"
+ },
+ "lesiteimmo-34301909": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "moissy-cramayel-ght-entrepot-independant-hsp-5-5m-terrain-1000-465"
+ },
+ "lesiteimmo-34298769": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "saint-soupplets-ght-entrepot-hsp6-bureaux-cour-940"
+ },
+ "lesiteimmo-34298767": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "meaux-ght-batiment-industriel-hsp-9m60-bureaux-parcelle-3120-1180"
+ },
+ "lesiteimmo-34190644": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34122163": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "meaux-local-mixte-boutique-300"
+ },
+ "lesiteimmo-34246104": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "ballainvilliers-ght-batiment-stockage-independant-terrain-1640-220"
+ },
+ "lesiteimmo-34160919": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "ennery-bnp-953"
+ },
+ "lesiteimmo-34246101": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "le-plessis-pate-ght-batiment-independant-hsp-6-5m-terrain-530"
+ },
+ "lesiteimmo-34234334": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "champigny-ght-entrepot-bureaux-rdc-cour-7-places-430"
+ },
+ "lesiteimmo-34038926": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "lesiteimmo-34223321": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-34062032": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "croissy-beaubourg-immprove-local-activite-hsp-6-50m-porte-4-50m-561"
+ },
+ "lesiteimmo-33877976": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "boissy-l-aillerie-local-activite-hsp6-5-places-350"
+ },
+ "lesiteimmo-34038928": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "lesiteimmo-33847607": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "villeneuve-la-garenne-ght-entrepot-bureaux-disponible-1270"
+ },
+ "lesiteimmo-34011028": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "sannois-franconville-depot-showroom-1764"
+ },
+ "lesiteimmo-33867456": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-33832937": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "cergy-francis-combe-1651"
+ },
+ "lesiteimmo-33827454": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-33598528": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "vitry-sur-seine-anfriani-local-neuf-n2-terrasses-du-parc-262"
+ },
+ "lesiteimmo-33576966": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "le-plessis-pate-batiment-independant-terrain-1500-527"
+ },
+ "lesiteimmo-33750248": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "orgeval-rn13-310"
+ },
+ "lesiteimmo-33564134": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "champigny-joinville-460"
+ },
+ "lesiteimmo-33576964": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "neuilly-sur-marne-ght-entrepot-plain-pied-hsp-4-3m-180"
+ },
+ "lesiteimmo-33547823": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-33500019": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "ennery-985"
+ },
+ "lesiteimmo-33485291": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "champlan-entrepot-900"
+ },
+ "lesiteimmo-33485290": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "argenteuil-entrepot-1040"
+ },
+ "lesiteimmo-33258898": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-33265663": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "saint-maur-ght-300"
+ },
+ "lesiteimmo-33219877": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "fontenay-sous-bois-entrepot-815"
+ },
+ "lesiteimmo-33212384": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "faremoutiers-entrepot-2000"
+ },
+ "lesiteimmo-33184731": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "chelles-ght-batiment-independant-normes-erp-pmr-cour-620"
+ },
+ "lesiteimmo-33184700": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "montreuil-mairie-ght-805-hsp-8m80"
+ },
+ "lesiteimmo-33120271": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "rozay-en-brie-ght-entrepot-independant-plain-pied-hsp-6m-888"
+ },
+ "lesiteimmo-33142780": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "marolles-en-brie-batiment-850"
+ },
+ "lesiteimmo-33114289": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "vaux-le-penil-ght-400"
+ },
+ "lesiteimmo-32779935": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "saint-maur-immeuble-petite-enfance-470"
+ },
+ "lesiteimmo-32835050": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "pantin-ght-local-activites-hsp-5-6m-900"
+ },
+ "lesiteimmo-32946962": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "montreuil-murs-a-peches-800"
+ },
+ "lesiteimmo-32772861": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "lesiteimmo-32728276": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "la-ville-du-bois-graviers-2205"
+ },
+ "lesiteimmo-32573732": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "villeneuve-saint-georges-n6-900"
+ },
+ "lesiteimmo-32405566": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "lesiteimmo-32405557": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "lesiteimmo-32296634": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-32289579": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "conflans-sainte-honorine-zac-970"
+ },
+ "lesiteimmo-32130253": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "vaux-le-penil-copro-350"
+ },
+ "lesiteimmo-32260285": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "argenteuil-entrepot-1130-ght"
+ },
+ "lesiteimmo-32135928": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "montreuil-mairie-ght-805-hsp-8m80"
+ },
+ "lesiteimmo-32130252": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-32087332": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "goussainville-erp-1060"
+ },
+ "lesiteimmo-34412020": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "La Queue-les-Yvelines : 762 m² = parcelle ; restaurant loué de 182 m², le reste en logements",
+  "_id": ""
+ },
+ "lesiteimmo-34229378": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-34254332": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "montreuil-croix-de-chavaux-restaurant-murs-fonds-180"
+ },
+ "lesiteimmo-34364696": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-34125589": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34075870": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-754525": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-34107486": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-754360": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-33125415": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-33555155": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-754191": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-32919079": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-754036": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-bnp-plateau-classe-erp-petite-pierre-brut-plain-pied-254"
+ },
+ "geolocaux-754852": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-31446731": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-549638": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-27131358": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34369865": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "dourdan-iad-local-professionnel-polyvalent-2-places-250"
+ },
+ "lesiteimmo-34396014": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "menucourt-orpi-ancienne-pharmacie-murs-libres-pmr-201"
+ },
+ "geolocaux-394719": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-754859": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-656971": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-753684": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-598755": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-34301908": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "alfortville-ght-murs-commerciaux-libres-batiment-independant-vitrine-295"
+ },
+ "lesiteimmo-34359230": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "saint-germain-laval-iad-merlange-grand-local-quai-dechargement-920"
+ },
+ "geolocaux-599532": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même bien (rue de la Pompe, 310 m²), prix de 3 900 000 €",
+  "_id": "paris16-arthur-loyd-immeuble-independant-accueil-salles-reunion-pompe-310"
+ },
+ "geolocaux-667082": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-558064": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-553267": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-753805": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris13-foncia-bureaux-rdc-acces-direct-rue-centre-medical-tolbiac-220"
+ },
+ "lesiteimmo-34206611": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "montreuil-croix-de-chavaux-restaurant-murs-fonds-180"
+ },
+ "lesiteimmo-34212680": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "dammartin-en-serve-murs-deux-salles-polyvalentes-reception-parcelle-4806-610"
+ },
+ "lesiteimmo-34269581": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "villeneuve-la-garenne-qwartz-murs-loues-salle-de-sport-r2-1350"
+ },
+ "geolocaux-753786": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-753379": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-newmark-castagnary-rdc-erp-acces-independant-cour-terrasse-860"
+ },
+ "lesiteimmo-34107819": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "cergy-iad-murs-commerciaux-facade-7m-proche-gare-243"
+ },
+ "geolocaux-753345": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-753729": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-572828": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-34172750": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-753007": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-753994": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-bnp-plateau-classe-erp-petite-pierre-brut-plain-pied-254"
+ },
+ "geolocaux-752771": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-751906": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris12-bercy-bureaux-rdc-acces-independant-pmr-loues-234"
+ },
+ "geolocaux-671561": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-751322": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-751949": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-751309": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-751904": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-751362": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34142682": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris19-murs-epicerie-loues-rdc-vitrine-bail-neuf-230"
+ },
+ "geolocaux-751103": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-751123": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-751104": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-saint-amand-ecole-privee-erp5-plain-pied-deux-acces-175"
+ },
+ "geolocaux-751684": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-cbre-bureau-atypique-rdc-entree-sur-rue-georges-brassens-191"
+ },
+ "geolocaux-751506": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-665597": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-751685": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris05-cbre-bureaux-rdc-236-verriere-erp-possible-pmr-gobelins-316"
+ },
+ "geolocaux-672763": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-751686": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-750748": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-751540": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-752554": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-659563": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même bien, autre agence",
+  "_id": "paris05-cbre-bureaux-rdc-236-verriere-erp-possible-pmr-gobelins-316"
+ },
+ "geolocaux-733839": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-693009": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris16-dauphine-eol-bureaux-rdc-hall-64-salle-reunion-259"
+ },
+ "geolocaux-688937": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-656602": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-496128": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "Paris 17e 220 m² : 86 m² en RDC, le reste en sous-sol ; bien proche déjà écarté le 19/12",
+  "_id": ""
+ },
+ "geolocaux-669941": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-743357": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-745907": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "Paris 17e 195 m² : prix marqué « SUSPENDU » dans le tableau",
+  "_id": ""
+ },
+ "geolocaux-719746": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-718889": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-656605": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris10-porte-saint-denis-murs-boutique-libres-deux-niveaux-200"
+ },
+ "geolocaux-718900": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-746188": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-713871": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-664627": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-625460": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris14-general-leclerc-285"
+ },
+ "geolocaux-555371": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-571318": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-708758": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-702688": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris18-marcadet-ancienne-ecole-erp5-585"
+ },
+ "geolocaux-580132": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-701022": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-607465": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-663158": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-748955": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-747549": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-741231": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-704562": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-663005": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-719498": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-espace-distribution-urbaine-rdc-plain-pied-800"
+ },
+ "geolocaux-661747": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-623811": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-cbre-commerce-neuf-657"
+ },
+ "geolocaux-496127": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "Paris 17e 220 m² : 86 m² en RDC, le reste en sous-sol ; bien proche déjà écarté le 19/12",
+  "_id": ""
+ },
+ "geolocaux-698944": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-624394": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-679439": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris04-cbre-showroom-galerie-art-cour-514"
+ },
+ "geolocaux-629733": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris19-villette-367"
+ },
+ "geolocaux-697133": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-622280": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-637498": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-609036": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-706676": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-605924": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-718268": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-664113": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-657885": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-648494": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-658436": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même bien, autre agence",
+  "_id": "paris05-cbre-bureaux-rdc-236-verriere-erp-possible-pmr-gobelins-316"
+ },
+ "geolocaux-615814": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-736551": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-615813": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-677114": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-677903": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-710552": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-666559": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-663636": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-660468": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-630405": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-579382": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-742528": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-698880": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-718297": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-694522": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-688035": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-678037": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-670119": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-arthur-loyd-bureaux-rdc-erp-5e-categorie-facade-34m-boulevard-victor-297"
+ },
+ "geolocaux-652356": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris03-arthur-loyd-local-commercial-galerie-showroom-mezzanines-hsp4-republique-169"
+ },
+ "geolocaux-644206": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-609917": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-565049": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-745508": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-747386": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-704671": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-704427": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-689613": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris17-lantiez-ancienne-creche-570"
+ },
+ "geolocaux-691608": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-681292": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-679799": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris18-montmartre-252"
+ },
+ "geolocaux-671521": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-608672": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-749904": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris12-bastille-savills-triplex-bureaux-acces-independant-457"
+ },
+ "geolocaux-624784": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-arthur-loyd-espace-atypique-rdc-duplex-terrasse-ermitage-189"
+ },
+ "geolocaux-744625": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-691624": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-704845": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-711761": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris13-wellstone-local-commercial-extraction-et-appartement-259"
+ },
+ "geolocaux-685819": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-627314": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-683326": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-714447": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-arthur-loyd-bureaux-rdc-sous-sol-jardin-rue-des-haies-240"
+ },
+ "geolocaux-610632": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-744627": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-709065": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-692691": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-693875": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris04-marais-rdc-erp5-deux-entrees-jardin-500"
+ },
+ "geolocaux-686323": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-663549": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-538639": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-611600": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris18-bnp-bureaux-renoves-rdc-erp-possible-duhesme-joffrin-432"
+ },
+ "geolocaux-745224": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-714601": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-714450": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-arthur-loyd-bureaux-rdc-sous-sol-jardin-rue-des-haies-240"
+ },
+ "geolocaux-717862": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-702468": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-698955": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-615158": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-677032": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-585520": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-750149": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-744649": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-714267": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-arthur-loyd-bureaux-rdc-sous-sol-jardin-rue-des-haies-240"
+ },
+ "geolocaux-718417": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-717563": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-716654": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-690077": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-740549": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris15-leaseo-bureaux-vitrine-rdc-haut-sous-sol-186"
+ },
+ "geolocaux-589482": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : 319 m² en RDC et entresol près de Jules Joffrin",
+  "_id": "paris18-bnp-bureaux-renoves-rdc-erp-possible-duhesme-joffrin-432"
+ },
+ "geolocaux-746013": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-734496": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-690078": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-716679": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris03-mapropale-ancien-centre-medical-erp-u-5e-cat-place-des-vosges-220"
+ },
+ "geolocaux-640966": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris13-bnp-bureaux-rdc-393-entree-independante-erp-possible-tolbiac-699"
+ },
+ "geolocaux-642427": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-615614": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-718333": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-747014": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-740550": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-736505": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-734687": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-716681": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-693767": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-739980": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-lourmel-bureaux-plain-pied-entree-privative-sur-rue-176"
+ },
+ "geolocaux-649051": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-bnp-bureaux-rdc-sureleve-entree-independante-vignoles-6-places-270"
+ },
+ "geolocaux-740552": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-boulets-bureaux-rdc-erp-pmr-entree-sur-rue-494"
+ },
+ "geolocaux-627873": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-739314": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-705688": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-717911": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-633875": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-679125": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-721099": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-742265": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-739315": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-741572": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris14-catalogne-183"
+ },
+ "geolocaux-705872": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-658744": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris10-porte-saint-denis-murs-boutique-libres-deux-niveaux-200"
+ },
+ "geolocaux-745143": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-687024": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-742872": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-739316": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-719313": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-724517": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même agence, même prix, 246 m² en RDC",
+  "_id": "paris05-immprove-bureaux-grande-vitrine-rdc-246-jardin-fer-a-moulin-357"
+ },
+ "geolocaux-693862": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-663857": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-744017": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-748751": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-740685": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-724916": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-697861": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-683375": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-750375": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris06-odeon-bureaux-rdc-cave-voutee-galerie-showroom-153"
+ },
+ "geolocaux-742967": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-729185": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-702788": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-744266": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-692895": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-708539": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "62 rue des Tournelles, même prix (2 300 000 €)",
+  "_id": "paris03-mapropale-ancien-centre-medical-erp-u-5e-cat-place-des-vosges-220"
+ },
+ "geolocaux-702923": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris12-bastille-savills-triplex-bureaux-acces-independant-457"
+ },
+ "geolocaux-699840": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-747692": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-747689": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-734268": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-704655": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-721540": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-733677": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-706362": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-cbre-local-commercial-rdc-pmr-facade-11m-jourdain-171"
+ },
+ "geolocaux-740767": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-742326": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-733474": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-706363": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-713632": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-739713": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-735788": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-567153": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-748742": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-564154": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : 319 m² en RDC et entresol près de Jules Joffrin",
+  "_id": "paris18-bnp-bureaux-renoves-rdc-erp-possible-duhesme-joffrin-432"
+ },
+ "geolocaux-676356": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-573434": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même surface et même prix",
+  "_id": "paris11-leaseo-boutique-atelier-verriere-vitrine-rdc-ledru-rollin-153"
+ },
+ "geolocaux-619180": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-701424": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-654119": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-631246": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-733866": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-682274": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-627237": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-679276": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-687477": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris08-cushman-duplex-rdc-pmr-erp-miromesnil-188"
+ },
+ "geolocaux-749418": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-482966": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-631779": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-640426": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-669206": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-649445": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-750144": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-687341": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-684041": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris18-marcadet-ancienne-ecole-erp5-585"
+ },
+ "geolocaux-579148": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-689663": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-719299": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-579215": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-586230": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris11-leaseo-boutique-atelier-verriere-vitrine-rdc-ledru-rollin-153"
+ },
+ "geolocaux-733938": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-633114": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-747262": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-663702": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-624145": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-611737": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-749187": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-673605": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-672335": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-643950": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-687561": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-679628": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-333653": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-659686": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-693210": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-689293": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-676502": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-494924": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-698881": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : 500 m² ERP 5 dans le Marais, vendu occupé par une école, 3 600 000 €",
+  "_id": "paris04-marais-rdc-erp5-deux-entrees-jardin-500"
+ },
+ "geolocaux-691204": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris18-immprove-batiment-independant-trois-plateaux-7-parkings-simplon-518"
+ },
+ "geolocaux-610104": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-702342": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-711769": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-697513": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-614789": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-705533": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-714337": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-arthur-loyd-bureaux-rdc-sous-sol-jardin-rue-des-haies-240"
+ },
+ "geolocaux-576490": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-711544": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-661279": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-714344": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-arthur-loyd-bureaux-rdc-sous-sol-jardin-rue-des-haies-240"
+ },
+ "geolocaux-717810": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-712844": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-604464": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-668786": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-626685": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-729061": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-vaugirard-299"
+ },
+ "geolocaux-740541": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-714502": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-673134": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-648721": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-583324": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-740033": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-698943": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-740542": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même bien, autre agence",
+  "_id": "paris05-cbre-bureaux-rdc-236-verriere-erp-possible-pmr-gobelins-316"
+ },
+ "geolocaux-716656": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-695702": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même bien déjà identifié (Alex Bolton, 373 m², 3 500 000 €)",
+  "_id": "paris13-bnf-messiaen-local-rdc-hsp-3m70-391"
+ },
+ "geolocaux-668164": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-604420": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-740551": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-698026": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-717899": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-624413": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-673252": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-742268": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris12-nation-bureaux-reception-salles-reunion-cour-462"
+ },
+ "geolocaux-722120": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-673893": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-698029": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-628293": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-744038": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-747507": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : 297 m² en RDC à Balard, prix de 2 700 000 €",
+  "_id": "paris15-arthur-loyd-bureaux-rdc-erp-5e-categorie-facade-34m-boulevard-victor-297"
+ },
+ "geolocaux-716608": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-676687": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-640481": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris20-cbre-bureaux-erp5-rdc-1er-11-parkings-saint-fargeau-938"
+ },
+ "geolocaux-729275": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-723367": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-660733": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris17-cbre-local-vitrine-securit-rdc-219-sous-sol-porte-de-clichy-458"
+ },
+ "geolocaux-697219": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-735113": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-702787": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-679503": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-744268": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-686996": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : même surface, Gare de l’Est",
+  "_id": "paris10-faubourg-saint-martin-local-verriere-428"
+ },
+ "geolocaux-706982": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris13-bnp-atelier-industriel-rdc-erpable-mezzanine-docteur-laurent-223"
+ },
+ "geolocaux-747694": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-boulets-bureaux-rdc-erp-pmr-entree-sur-rue-494"
+ },
+ "geolocaux-706983": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-714230": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-703494": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-703842": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-734451": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris12-bastille-savills-triplex-bureaux-acces-independant-457"
+ },
+ "geolocaux-719804": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-741087": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-738887": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-738740": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-741011": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris12-immprove-bureaux-independants-hall-accueil-rdc-433-reuilly-diderot-1220"
+ },
+ "geolocaux-739655": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-boulets-bureaux-rdc-erp-pmr-entree-sur-rue-494"
+ },
+ "geolocaux-748741": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-734144": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-686903": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-736187": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-700307": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-721962": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-750332": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-523181": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-arthur-loyd-espace-atypique-rdc-duplex-terrasse-ermitage-189"
+ },
+ "geolocaux-639842": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-637641": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-697323": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-681291": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-735551": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-707927": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-742412": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris09-arthur-loyd-bureaux-rdc-sur-cour-esprit-industriel-lamartine-180"
+ },
+ "geolocaux-647881": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-667851": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-684601": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-693765": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-710600": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-624264": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-752169": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-591783": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-739625": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-615024": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-629846": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-625005": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-696198": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris18-villa-de-guelma-bureau-atypique-plain-pied-309"
+ },
+ "geolocaux-699618": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-632498": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-666514": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-convention-local-possibilite-erp-pmr-334"
+ },
+ "geolocaux-700259": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris13-bnf-messiaen-local-rdc-hsp-3m70-391"
+ },
+ "geolocaux-520000": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-528282": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-712888": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-701579": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-orpi-loft-verriere-10m-timbaud-usage-mixte-254"
+ },
+ "geolocaux-657832": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même bien, autre agence",
+  "_id": "paris05-cbre-bureaux-rdc-236-verriere-erp-possible-pmr-gobelins-316"
+ },
+ "geolocaux-714532": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris20-arthur-loyd-bureaux-rdc-sous-sol-jardin-rue-des-haies-240"
+ },
+ "geolocaux-713064": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris12-immprove-bureaux-independants-hall-accueil-rdc-433-reuilly-diderot-1220"
+ },
+ "geolocaux-670278": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris02-immprove-saint-denis-espace-commercial-showroom-rdc-entree-rue-419"
+ },
+ "geolocaux-525585": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-734135": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-719101": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-698027": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris16-local-mixte-jardin-extraction-pmr-170"
+ },
+ "geolocaux-580107": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-740547": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même bien, sous promesse selon Leaseo",
+  "_id": "paris04-cbre-showroom-galerie-art-cour-514"
+ },
+ "geolocaux-700334": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-719105": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-740553": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-624671": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-630714": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-741046": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : duplex avec vitrine, même agence, même quartier",
+  "_id": "paris14-leaseo-commerce-duplex-vitrine-16m-mouton-duvernet-162"
+ },
+ "geolocaux-703776": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-725429": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-724302": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-718715": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-docteur-roux-immeuble-independant-r1-capacitaire-50-erp-possible-358"
+ },
+ "geolocaux-635784": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-616046": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-736030": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-748748": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris09-cadet-bureaux-sur-cour-verriere-deux-entrees-243"
+ },
+ "geolocaux-637846": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-643341": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même description (233 m², Javel, PMR), prix de 1 620 000 €",
+  "_id": "paris15-javel-bureaux-rdc-vitrine-jardin-pmr-234"
+ },
+ "geolocaux-727957": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-749501": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-672764": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-648547": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris18-villa-de-guelma-bureau-atypique-plain-pied-309"
+ },
+ "geolocaux-734686": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-750239": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même agence, même surface, prix de 3 950 000 €",
+  "_id": "paris03-beaumarchais-erp5-363"
+ },
+ "geolocaux-740684": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-681378": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-648677": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris17-cbre-bureaux-vitrine-entree-independante-rdc-115-pereire-173"
+ },
+ "geolocaux-693861": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-667171": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-717458": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-670147": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-677556": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-745349": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-696551": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : Porte de Saint-Cloud, 276,7 m² en RDC, même prix au m²",
+  "_id": "boulogne-porte-saint-cloud-locaux-rdc-vitrine-issue-secours-pmr-216"
+ },
+ "geolocaux-738276": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-706361": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-746240": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-bnp-bureaux-rdc-erp-possible-pmr-jean-aicard-saint-maur-581"
+ },
+ "geolocaux-738739": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-739066": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-746169": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-382608": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-675661": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-692992": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-677115": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-625468": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris11-immprove-bureaux-rdc-pmr-possibilite-erp5-saint-ambroise-158"
+ },
+ "geolocaux-696447": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-743356": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-663677": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-673356": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même description, prix de 1 280 000 €",
+  "_id": "paris13-bnf-local-rdc-hsp-5m30-vitrine-entree-independante-150"
+ },
+ "geolocaux-649745": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris12-nation-bureaux-reception-salles-reunion-cour-462"
+ },
+ "geolocaux-630404": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-707150": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-613205": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-620194": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-598563": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-721094": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris17-ternes-bureaux-commercialite-rdc-parking-234"
+ },
+ "geolocaux-688745": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-717562": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-736036": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-735912": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-734685": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-719301": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-555631": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-710170": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-720033": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-convention-local-possibilite-erp-pmr-334"
+ },
+ "geolocaux-576491": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-676186": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-735373": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-736711": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : duplex avec vitrine, même agence, même quartier",
+  "_id": "paris14-leaseo-commerce-duplex-vitrine-16m-mouton-duvernet-162"
+ },
+ "geolocaux-741302": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-740540": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-745144": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-702423": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-677954": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-742413": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-748747": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-635173": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-728687": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-710244": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-636151": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-562102": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-648679": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-728835": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-683376": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-vaugirard-local-rdc-pmr-cabinet-medical-229"
+ },
+ "geolocaux-653333": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-710611": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-719555": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris17-ampere-entree-independante-196"
+ },
+ "geolocaux-718756": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-696770": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-742393": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-746505": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-640653": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-669391": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-707132": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-707330": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-716695": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-664189": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris10-leaseo-ancien-cabinet-dentaire-pmr-erp-possible-boulevard-de-strasbourg-245"
+ },
+ "geolocaux-617773": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-622162": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-706930": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-688557": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-715642": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-violet-409"
+ },
+ "geolocaux-750161": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-723530": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-578555": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris14-bnp-bureaux-entree-independante-erp-possible-pernety-boyer-barret-276"
+ },
+ "geolocaux-648722": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-735588": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-649318": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-746917": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris14-leaseo-commerce-duplex-vitrine-16m-mouton-duvernet-162"
+ },
+ "geolocaux-709341": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris12-bnp-bureaux-rdc-trois-acces-independants-pmr-citeaux-176"
+ },
+ "geolocaux-745589": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-658639": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-742492": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-bnp-bureaux-rdc-erp-possible-pmr-jean-aicard-saint-maur-581"
+ },
+ "geolocaux-696550": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-745145": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-734906": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-736680": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-741729": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-749929": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-599387": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : 319 m² en RDC et entresol près de Jules Joffrin",
+  "_id": "paris18-bnp-bureaux-renoves-rdc-erp-possible-duhesme-joffrin-432"
+ },
+ "geolocaux-639841": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-746559": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-749930": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-744473": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris10-arthur-loyd-atelier-bureaux-rdc-etage-trois-entrees-moinon-225"
+ },
+ "geolocaux-741897": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-665212": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-699346": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-749443": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-186511": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-547313": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-734236": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-637220": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-691593": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-741956": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-746305": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-719682": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-589696": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris15-cbre-locaux-commerciaux-rdc-515-acces-independant-8-parkings-felix-faure-585"
+ },
+ "geolocaux-586261": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-658094": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-692894": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-680486": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-692897": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : 252 m² CINASPIC, 98 m² en RDC, prix de 1 500 000 €",
+  "_id": "paris18-montmartre-252"
+ },
+ "geolocaux-641504": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-596403": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-656756": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-750342": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-700481": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-637221": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-613844": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-702922": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris15-immprove-local-commercial-rdc-erpable-pmr-jardin-145-201"
+ },
+ "geolocaux-702790": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-718585": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-713191": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-744474": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-745233": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-734028": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-710824": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-719556": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-657855": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris15-cbre-local-commercial-projet-hotelier-dp-obtenue-patio-10-parkings-630"
+ },
+ "geolocaux-627771": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris10-arthur-loyd-locaux-erpables-5e-categorie-canal-saint-martin-311"
+ },
+ "geolocaux-747376": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-739318": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-747690": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-640053": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-718136": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-663858": {
+  "date": "2026-12-30",
+  "decision": "retenue",
+  "motif": "ajoutée au radar",
+  "_id": "paris15-cbre-local-angle-erpable-pmr-deux-acces-rdc-270-convention-310"
+ },
+ "geolocaux-669880": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "DOUBLON POSSIBLE : duplex RDC + 1er de 198 m², Miromesnil",
+  "_id": "paris08-cushman-duplex-rdc-pmr-erp-miromesnil-188"
+ },
+ "geolocaux-696546": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-745234": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-709079": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-658743": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-707928": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-741303": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-656340": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-702171": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-644505": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-688039": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-735372": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-710825": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-719778": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-735750": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-706334": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-651890": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-666172": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-666175": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris10-arthur-loyd-bureaux-rdc-erp-5e-categorie-double-acces-paradis-260"
+ },
+ "geolocaux-679359": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris18-arthur-loyd-ancien-atelier-independant-hsp10-sans-porteur-philippe-de-girard-457"
+ },
+ "geolocaux-750921": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "> 6 M€",
+  "_id": ""
+ },
+ "geolocaux-538644": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-750925": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-753343": {
+  "date": "2026-12-30",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "paris11-wellstone-loft-verriere-rdc-mezzanine-cour-vendu-occupe-333"
+ },
+ "geolocaux-752504": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-752235": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "sans prix / location seule",
+  "_id": ""
+ },
+ "geolocaux-754002": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-751908": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-751302": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "geolocaux-570333": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-752245": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "geolocaux-633980": {
+  "date": "2026-12-30",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
  }
 }
