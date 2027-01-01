@@ -57,12 +57,14 @@
    "https://www.geolocaux.com/vente/entrepot/{slug}/"
   ],
   "pagination": "/page-N/ (ex. …/bureau/paris-75/page-2/) ; ?page=N renvoie toujours la première page",
-  "remarque_bureaux": "Listes bureau et entrepôt lues le 30/12/2026 (8 départements) : à Paris, beaucoup de rez-de-chaussée avec vitrine ou « ERP possible » n'y figurent qu'en « bureau ». Le bas de fiche cite d'autres annonces : ne lire que le texte avant « Référence : ». Un même bien y est souvent publié par plusieurs agences."
+  "remarque_bureaux": "Listes bureau et entrepôt lues le 30/12/2026 (8 départements) : à Paris, beaucoup de rez-de-chaussée avec vitrine ou « ERP possible » n'y figurent qu'en « bureau ». Le bas de fiche cite d'autres annonces : ne lire que le texte avant « Référence : ». Un même bien y est souvent publié par plusieurs agences.",
+  "remarque_villes": "La page /villes d'un département mêle des communes de province (Bordeaux, Brest, Nantes, Strasbourg…) : ne garder que les liens dont le code postal est en Île-de-France."
  },
  "paruvendu": {
   "acces": "ok",
   "recherche": "https://www.paruvendu.fr/t/vente-local-commercial/ile-de-france/",
-  "pagination": "?p=N"
+  "pagination": "?p=N",
+  "remarque": "Sur les cartes de la liste, le nombre de photos précède le prix (« 15 699 000 € » = 15 photos, 699 000 €) : lire le prix sur la fiche avant d'écarter un bien pour son prix (erreur corrigée le 01/01/2027)."
  },
  "cessionpme": {
   "acces": "navigateur",
@@ -72,7 +74,7 @@
  "bienici": {
   "acces": "partiel",
   "recherche": "https://www.bienici.com/",
-  "remarque": "Résultats chargés dynamiquement : n'utiliser qu'avec le navigateur, en complément."
+  "remarque": "Résultats chargés dynamiquement : n'utiliser qu'avec le navigateur, en complément. Au 01/01/2027, les fiches ne s'affichent pas : res.bienici.com est refusé par le réseau de l'environnement."
  },
  "immprove": {
   "acces": "ok (relu le 27/12/2026, HTML rendu côté serveur)",
@@ -162,7 +164,9 @@
    "https://www.fnaim.fr/liste-annonces-immobilieres/17-acheter-localindustriel-ile-de-france.htm",
    "https://www.fnaim.fr/liste-annonces-immobilieres/17-acheter-commerce-ile-de-france.htm"
   ],
-  "pagination": "Le lien de chaque page contient un jeton propre (cp=…) : suivre le lien « ip=N » trouvé sur la page précédente. Changer seulement le numéro renvoie toujours la même page (constaté le 29/12/2026)."
+  "pagination": "Le lien de chaque page contient un jeton propre (cp=…) : suivre le lien « ip=N » trouvé sur la page précédente. Changer seulement le numéro renvoie toujours la même page (constaté le 29/12/2026).",
+  "remarque_pagination": "Constaté le 01/01/2027 : les listes régionales s'arrêtent à la page 9 (la page 10 répond 301 en boucle), soit environ 225 annonces au plus. Lire plutôt les listes par département, complètes et rapides : 849 annonces en 47 pages, dont 197 jamais vues auparavant.",
+  "listes_par_departement": "https://www.fnaim.fr/liste-annonces-immobilieres/17-acheter-{localcommercial|localprofessionnel|localindustriel}-{paris-75|seine-et-marne-77|yvelines-78|essonne-91|hauts-de-seine-92|seine-saint-denis-93|val-de-marne-94|val-d-oise-95}.htm"
  },
  "eol": {
   "acces": "ok (testé le 15/11/2026, HTML encodé windows-1252)",
