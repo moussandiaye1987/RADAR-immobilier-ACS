@@ -22289,49 +22289,49 @@
  "paruvendu-1299179034": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1293643593": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1296899265": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1291867831": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1295499401": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1296807516": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1296807214": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1296806627": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1296807130": {
@@ -22343,13 +22343,13 @@
  "paruvendu-1294577869": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1293475019": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1296776406": {
@@ -22379,13 +22379,13 @@
  "paruvendu-1299086718": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "paruvendu-1299086689": {
   "date": "2026-12-29",
   "decision": "ecartee",
-  "motif": "surface < 150 m², prix > 6 M€, location seule, fonds seul ou fiche retirée",
+  "motif": "< 150 m² (motif corrigé le 01/01/2027 : prix mal lu)",
   "_id": ""
  },
  "fnaim-46599750": {
@@ -42084,6 +42084,3120 @@
   "date": "2026-12-30",
   "decision": "ecartee",
   "motif": "< 150 m²",
+  "_id": ""
+ },
+ "foncia-00878822": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "antony-local-mixte-atelier-hsp5-206"
+ },
+ "foncia-00875474": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "pierrefitte-gare-murs-centre-dentaire-occupe-171"
+ },
+ "foncia-00875475": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "pierrefitte-gare-murs-pharmacie-occupee-173"
+ },
+ "foncia-00792611": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "coupvray-murs-boulangerie-occupee-160"
+ },
+ "foncia-00780954": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "pantin-immeuble-commercial-independant-verriere-504"
+ },
+ "laforet-52974876": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris20-alexandre-dumas-ensemble-formation-erp4-1179"
+ },
+ "laforet-52961241": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris10-faubourg-saint-martin-local-verriere-428"
+ },
+ "laforet-52226280": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris20-avron-local-ex-cabinets-soins-reeducation-199"
+ },
+ "laforet-52983890": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "chanteloup-en-brie-activite-hsp10-bureaux-600"
+ },
+ "laforet-52858120": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "moissy-cramayel-ferme-arvigny-local-activite-187"
+ },
+ "laforet-52290026": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "corbeil-essonnes-murs-libres-ancien-bar-tabac-360"
+ },
+ "laforet-52772312": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "bagnolet-entrepot-libre-a3-400"
+ },
+ "laforet-20069640": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "gagny-gare-bureau-pied-immeuble-vitrine-155"
+ },
+ "laforet-52236564": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "maisons-alfort-grand-local-cour-salle-480"
+ },
+ "laforet-52647169": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "argenteuil-centre-entrepot-pc-surelevation-500"
+ },
+ "laforet-53087298": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "laforet-52887014": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris20-maraichers-bureaux-loues-464"
+ },
+ "laforet-22409900": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "pontault-combault-local-angle-vitrine-plain-pied-190"
+ },
+ "laforet-52578617": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "ris-orangis-bureaux-open-space-6-places-210"
+ },
+ "paruvendu-1299290491": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299290488": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299290487": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299290485": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299290483": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299290481": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299290479": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299290478": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299290475": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1297087719": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1297659968": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1298465694": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299257821": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même annonce que lesiteimmo.com (ajoutée ce jour)",
+  "_id": "bonnieres-sur-seine-iad-batiment-commercial-centre-ville-terrain-1474-939"
+ },
+ "paruvendu-1299256815": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299252142": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "egly-bsk-local-commercial-independant-accueil-clientele-sous-sol-total-rn20-640"
+ },
+ "paruvendu-1299252118": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299251711": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "bry-sur-marne-century21-immeuble-angle-vide-ancien-bar-hotel-11-chambres-500"
+ },
+ "paruvendu-1299238624": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "doublon possible : même secteur, surface et description proches",
+  "_id": "la-ferte-gaucher-batiment-commercial-artisanal-libre-1000"
+ },
+ "paruvendu-1299238625": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "commune non précisée (murs d'un hôtel loué, Val-de-Marne)",
+  "_id": ""
+ },
+ "paruvendu-1294556299": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1299224164": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1299224166": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1299237425": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1295654772": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "coulommiers-batiment-activite-1480"
+ },
+ "paruvendu-1299287171": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1299287163": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "saint-cloud-evolis-murs-commerce-loue-enseigne-268"
+ },
+ "paruvendu-1296901751": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296901748": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296901528": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1295022065": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1296029099": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1293030272": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1293030814": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1294987472": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1293031472": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1291125266": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1294987117": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1294987122": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1290529308": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "paruvendu-1285492939": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296005551": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "vitry-ancien-lieu-de-culte-1103"
+ },
+ "paruvendu-1296877690": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296878059": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296878173": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1296877759": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296878068": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296877539": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1296877714": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "surface commerciale d'environ 100 m² (murs et fonds, avec logement)",
+  "_id": ""
+ },
+ "paruvendu-1296877456": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "paris19-murs-epicerie-loues-rdc-vitrine-bail-neuf-230"
+ },
+ "paruvendu-1295937018": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1292947076": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1294959531": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1294945756": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1292627034": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1294942692": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "paruvendu-1292985216": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1291104455": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "paruvendu-1291062729": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "orpi-dc45291e-87c2-420c-bd7f-1773a154ee6a": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris11-orpi-loft-verriere-10m-timbaud-usage-mixte-254"
+ },
+ "orpi-110bb7f6-99a8-4ac1-8088-f6ea1c00c197": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "orpi-2bcf2322-610d-4a27-b871-a754967a05d6": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "orpi-b953d52a-c720-434f-a81e-925b215905e2": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "champigny-sur-marne-orpi-local-activite-showroom-hauteur-6m-centre-ville-563"
+ },
+ "orpi-378644bd-690d-41a5-b188-65d974dec410": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "ormesson-sur-marne-orpi-murs-commerciaux-loues-independants-230"
+ },
+ "orpi-a3cc0292-6997-446c-9e4d-fdce98063a52": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "saint-maur-orpi-plateau-bureaux-accueil-salle-attente-pmr-200"
+ },
+ "orpi-8dca0e4b-dfb1-4d8c-9a7c-1c6c2c91178d": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "le-perreux-sur-marne-orpi-ensemble-activite-bureaux-projet-padel-13-places-1294"
+ },
+ "orpi-a1b7bdbb-b8df-4f7e-a0ef-0697e8d64762": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "meulan-en-yvelines-orpi-immeuble-bureaux-centre-reception-173"
+ },
+ "orpi-89c6b7e6-3e47-4dcb-87fa-a70fa760dacb": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "orpi-4c345c25-9694-4791-b129-fb4a104710f0": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "orpi-49ee239e-bfc8-45d4-abc8-46a7200ffebd": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "vaires-sur-marne-orpi-restaurant-murs-et-fonds-licence-iv-appartement-180"
+ },
+ "orpi-7ca84bb4-ee38-417d-8a3e-22f7dfaf2b1b": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris05-orpi-murs-boutique-quartier-latin-rdc-caves-164"
+ },
+ "orpi-1f97d92c-20e2-4b80-95b2-cb84c529d22a": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "clamart-orpi-ancienne-eglise-et-imprimerie-moulin-de-pierres-472"
+ },
+ "orpi-579c9b78-6b9d-4068-a8df-636b53029529": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "boissy-le-chatel-orpi-local-showroom-atelier-terrain-1978-197"
+ },
+ "orpi-b4c008ad-be26-4cfd-949e-48e4b06e9c7d": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "saacy-sur-marne-orpi-entrepot-showroom-boutique-loue-460"
+ },
+ "orpi-0b9a8c9a-213a-47c8-bfbf-5ce295e03409": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "goussainville-orpi-cabinet-medical-pmr-terrain-860-265"
+ },
+ "orpi-bdd36ddc-9b76-4c78-9e56-700d29b54681": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "les-lilas-orpi-entrepot-deux-niveaux-quai-monte-charge-salle-de-sport-1000"
+ },
+ "orpi-a16681e7-b404-4aae-9d1c-b0f37ad3aca3": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "choisy-le-roi-orpi-ancien-centre-dentaire-8-cabines-gare-etage-163"
+ },
+ "orpi-8604b3f7-c5ea-4266-acd0-3fa726555c5e": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "bondy-orpi-batiment-independant-3-niveaux-murs-libres-gare-rer-265"
+ },
+ "orpi-36f876b7-16e9-4b03-a753-d3df7f80a370": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "menucourt-orpi-ancienne-pharmacie-murs-libres-pmr-201"
+ },
+ "orpi-6f9824ef-2e9f-4952-99c1-b5a26d474399": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "rambouillet-orpi-murs-restaurant-libres-face-chateau-verriere-433"
+ },
+ "orpi-13e08bd1-fff3-4bc1-a9a6-e4777648cf7c": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "provins-orpi-batiment-independant-visibilite-accueil-public-terrain-1110-301"
+ },
+ "orpi-cdaec2c1-6c24-4591-94b2-a3613eba04b5": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "mareuil-les-meaux-hayette-reception-908"
+ },
+ "orpi-5bc38b88-b6a9-45c4-af11-ebeec849cb07": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "le-perreux-sur-marne-orpi-local-commercial-pmr-6-places-279"
+ },
+ "orpi-2d2a3869-0734-4b65-9c0c-5cea37720da5": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "houilles-orpi-batiment-bureaux-accueil-gare-9-places-220"
+ },
+ "orpi-6f1d509b-e19a-4a50-8c34-bf889590ca94": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "poissy-orpi-showroom-renove-stockage-appartement-10-places-350"
+ },
+ "orpi-e62c3c9d-2a8a-47e7-bd07-c0142adc1bc4": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "montreuil-orpi-ancien-garage-automobile-parcelle-1650-projets-equipement-collectif-830"
+ },
+ "bnppre-OVACT2310141": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVACT2425125": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "bnppre-OVACT2425982": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVACT2535445": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVACT2535861": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVACT2533803": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "coignieres-activite-1550"
+ },
+ "bnppre-OVACT2645382": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVACT2425669": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVACT2425670": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVACT2315051": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVACT2643706": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVACT2532061": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "chennevieres-activite-1947"
+ },
+ "bnppre-OVACT2423977": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVBUR2532749": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "bnppre-OVBUR2638826": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVBUR2531857": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVBUR2533614": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "bnppre-OVBUR2643763": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVBUR2533639": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "paris16-bnp-bureaux-rdc-acces-clients-trocadero-petrarque-229"
+ },
+ "bnppre-OVBUR2643342": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "paris12-bastille-savills-triplex-bureaux-acces-independant-457"
+ },
+ "bnppre-OVBUR2530998": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "bnppre-OVBUR2642033": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "bnppre-OVBUR2530811": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "immprove-300400": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "courbevoie-immprove-bureaux-rdc-acces-direct-rue-abreuvoir-2-parkings-201"
+ },
+ "geolocaux-744876": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "arpajon-centre-827-occupe"
+ },
+ "geolocaux-621877": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "suresnes-pont-de-suresnes-bureaux-showroom-rdc-vitrine-mezzanine-290"
+ },
+ "fnaim-53252372": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris11-folie-mericourt-restaurant-erp-type-n-170"
+ },
+ "fnaim-53305657": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53305675": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52429764": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "melun-centre-ville-emplacement-commercial-150"
+ },
+ "fnaim-50714184": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "la-ferte-gaucher-batiment-commercial-artisanal-libre-1000"
+ },
+ "fnaim-52608696": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "rambouillet-atelier-bureaux-terrain-2200-343"
+ },
+ "fnaim-53051851": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "draveil-local-neuf-vefa-vitrine-12m-170"
+ },
+ "fnaim-51316466": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "voisenon-immeuble-restaurant-licence-iv-236"
+ },
+ "fnaim-53281105": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "alfortville-progress-immo-local-activites-accueil-stockage-mezzanine-grande-hsp-197"
+ },
+ "fnaim-46856421": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "fontainebleau-rue-grande-local-salle-202-281"
+ },
+ "fnaim-52817885": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "mouroux-magasin-700-terrain-750"
+ },
+ "fnaim-53221142": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "ivry-moulin-local-baie-vitree-sous-sol-livraisons-300"
+ },
+ "fnaim-53154732": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "chelles-coudreaux-deux-locaux-terrain-1000-436"
+ },
+ "fnaim-52848204": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "serris-parc-international-showroom-rdc-possibilite-erp-223"
+ },
+ "fnaim-53202384": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "fontainebleau-murs-boulangerie-occupee-325"
+ },
+ "fnaim-45127343": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "vaires-sur-marne-local-neuf-pmr-359"
+ },
+ "fnaim-46432005": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "chelles-chantereine-batiment-independant-showroom-480"
+ },
+ "fnaim-51890491": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris09-richer-murs-restaurant-occupe-184"
+ },
+ "fnaim-52936772": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris19-ourcq-volume-erp4-type-l-248"
+ },
+ "fnaim-52574389": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "serris-parc-international-food-court-terrasse-431"
+ },
+ "fnaim-53305824": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "doublon possible : même secteur, surface et description proches",
+  "_id": "paris14-ancienne-creche-rdc-172"
+ },
+ "fnaim-52823704": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris20-cbre-commerce-neuf-657"
+ },
+ "fnaim-46845226": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "le-chesnay-murs-et-fonds-2-niveaux-363"
+ },
+ "fnaim-45731323": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris11-charonne-murs-boutique-sport-occupee-341"
+ },
+ "fnaim-53183122": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris16-local-mixte-jardin-extraction-pmr-170"
+ },
+ "fnaim-53077443": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris16-passy-restaurant-bar-et-appartement-210"
+ },
+ "fnaim-53200732": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "noisy-le-sec-cbre-surface-commerciale-brut-1422"
+ },
+ "fnaim-52873016": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53174989": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "bezons-cbre-1820"
+ },
+ "fnaim-51178307": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "chanteloup-les-vignes-batiment-1000"
+ },
+ "fnaim-51674951": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "egly-cbre-1012"
+ },
+ "fnaim-52824178": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "viry-chatillon-n7-1000"
+ },
+ "fnaim-52823339": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "palaiseau-cbre-983"
+ },
+ "fnaim-51576120": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53027720": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "fnaim-53291731": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "fnaim-52946861": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "fnaim-53265085": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "fnaim-53240915": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "fnaim-53243094": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "fnaim-53047644": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "arthurloyd-439": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "champigny-massenet-632"
+ },
+ "arthurloyd-3254": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "roissy-en-brie-denis-papin-local-activite-hsp7m-1708"
+ },
+ "arthurloyd-1810": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "vaux-le-penil-arthur-loyd-immeuble-independant-bureaux-r1-20-places-650"
+ },
+ "arthurloyd-1822": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "melun-arthur-loyd-local-professionnel-accueil-salle-attente-pmr-152"
+ },
+ "arthurloyd-1859": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "savigny-le-temple-murs-occupes-940"
+ },
+ "arthurloyd-2480": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "montigny-le-bretonneux-frenes-2000-data-immo"
+ },
+ "arthurloyd-2493": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "melun-arthur-loyd-immeuble-vitrine-accueil-client-prefecture-208"
+ },
+ "arthurloyd-2552": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "breuillet-iad-local-neuf-angle-brut-extraction-rdc-93-sous-sol-69-162"
+ },
+ "eol-3717": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "paris12-nation-bureaux-rdc-renoves-architecte-5-parkings-355"
+ },
+ "eol-4689": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "louvres-noyer-malice-883"
+ },
+ "eol-7731": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "stains-stalingrad-lot-264"
+ },
+ "eol-1314": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "dampierre-en-yvelines-hotel-restaurant-950"
+ },
+ "eol-5948": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "versailles-reception-1000"
+ },
+ "eol-3529": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "meaux-wok-murs-fonds-1700"
+ },
+ "eol-78000": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "versailles-bnp-rdc-erp-pmr-renove-traversant-267"
+ },
+ "eol-6457": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "lisses-123-commerce-ferme-salles-reception-300-places-chambres-terrain-22000-500"
+ },
+ "eol-6676": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "bonnieres-sur-seine-safti-restaurant-bar-hotel-4-chambres-murs-et-fonds-260"
+ },
+ "eol-484": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "buc-rue-audemars-1470"
+ },
+ "eol-2858": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "buchelay-batiment-independant-782"
+ },
+ "eol-4123": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "montigny-les-cormeilles-commerce-530"
+ },
+ "eol-5478": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "buchelay-yfimo-local-commercial-axe-passant-terrain-8397-2685"
+ },
+ "eol-670": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "sarcelles-1121"
+ },
+ "eol-3913": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "malakoff-camelinat-immeuble-independant-rdc-r2-a-renover-530"
+ },
+ "eol-42139": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "cergy-francis-combe-1651"
+ },
+ "eol-34481": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "arcueil-batiment-independant-loft-cour-jardin-rer-b-251"
+ },
+ "eol-55801": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "vaux-le-penil-justice-535"
+ },
+ "eol-55802": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "stains-stalingrad-1056"
+ },
+ "eol-6747": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "cannes-ecluse-batiment-commercial-1328"
+ },
+ "eol-6149": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "neuilly-ile-de-la-jatte-immeuble-atypique-vue-seine-254"
+ },
+ "eol-304": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "saint-ouen-l-aumone-bureaux-accueil-10-places-207"
+ },
+ "eol-40517": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "suresnes-quais-loft-bureaux-rdc-mezzanine-terrasse-275"
+ },
+ "eol-331": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "longjumeau-commerce-966"
+ },
+ "eol-433": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "longjumeau-commerce-966"
+ },
+ "eol-3684": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "claye-souilly-batiment-commercial-independant-plain-pied-380"
+ },
+ "eol-3296": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "dourdan-iad-murs-loues-deux-boutiques-angle-centre-ville-162"
+ },
+ "eol-661": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "grigny-dl-1400"
+ },
+ "eol-3363": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "les-loges-en-josas-croix-blanche-1800"
+ },
+ "eol-6019": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "gazeran-za-local-commercial-vitrine-2-places-155"
+ },
+ "eol-58483": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "location seule",
+  "_id": ""
+ },
+ "eol-3341": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "versailles-notre-dame-bureaux-rdc-style-industriel-jardinet-284"
+ },
+ "eol-7759": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "montrouge-brossolette-murs-libres-angle-extraction-260"
+ },
+ "lesiteimmo-34415764": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "fonds seul",
+  "_id": ""
+ },
+ "lesiteimmo-34415349": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "bonnieres-sur-seine-iad-batiment-commercial-centre-ville-terrain-1474-939"
+ },
+ "lesiteimmo-34349498": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34325256": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34321512": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34315392": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "viry-chatillon-iad-murs-et-fonds-restaurant-140-couverts-pmr-3-logements-364"
+ },
+ "lesiteimmo-34276919": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34266906": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34266710": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34225116": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34220515": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34207580": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34205659": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34160924": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34157165": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34156064": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34109100": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34096733": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34086951": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34058712": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34054138": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33994303": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33988580": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33987232": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33875459": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33835874": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33806916": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33802217": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33801045": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33719215": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33713991": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33685919": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33673178": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33626147": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33418013": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33357447": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33296718": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33271844": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33149112": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33122389": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-32859671": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-32425622": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-32374893": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-32122151": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "lieusaint-restaurant-salle-reception-850"
+ },
+ "lesiteimmo-31487784": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-31487780": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-29931994": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-29548962": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-27736165": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-27003276": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-26304054": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-26204032": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-26198764": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-24655604": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-24573620": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-24454330": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-24215661": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-24203867": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-24009190": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-21006768": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34160918": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33737524": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33653852": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33491829": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33228594": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-31968358": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-34419973": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-34419970": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-34298758": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "lesiteimmo-33993075": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "claye-souilly-deux-cellules-1080"
+ },
+ "lesiteimmo-33576963": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-32064598": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "asnieres-immeuble-independant-r2-hsp-4m-400"
+ },
+ "lesiteimmo-32064595": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "bagnolet-batiment-independant-hauteur-9m-1200"
+ },
+ "lesiteimmo-31989788": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-31983278": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "neuilly-plaisance-evolis-965"
+ },
+ "lesiteimmo-31882130": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "romainville-ght-840"
+ },
+ "lesiteimmo-31864396": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "saint-denis-ght-local-activites-rdc-hsp-6m-terrain-800"
+ },
+ "lesiteimmo-31857084": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-31806630": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-31644884": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "tremblay-ght-showroom-erp-593"
+ },
+ "lesiteimmo-31586432": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "montreuil-ght-local-activite-rdc-cour-metro-mairie-435"
+ },
+ "lesiteimmo-31201792": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "montfermeil-entrepot-bureaux-2150"
+ },
+ "lesiteimmo-31177019": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "grigny-ght-770"
+ },
+ "lesiteimmo-31077870": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-29818210": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "moissy-cramayel-innovation-839"
+ },
+ "lesiteimmo-29246249": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-29195435": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "gennevilliers-louvresses-local-neuf-activite-bureaux-hall-195-1820"
+ },
+ "lesiteimmo-29175280": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-29142580": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "tremblay-aerolians-batiment-neuf-activite-2788"
+ },
+ "lesiteimmo-29142579": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "tremblay-aerolians-local-activite-hsp-4-20-1971"
+ },
+ "lesiteimmo-29142577": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-29142576": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-28939401": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "coubron-ensemble-608"
+ },
+ "lesiteimmo-28215959": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "stains-stalingrad-792"
+ },
+ "lesiteimmo-28207316": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même commune, surface et prix (±3 %)",
+  "_id": "stains-stalingrad-lot-264"
+ },
+ "lesiteimmo-28077207": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-28042238": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-28042237": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "lesiteimmo-28024236": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "ablon-activites-1500"
+ },
+ "lesiteimmo-28024012": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "annonce de 2023, surface contradictoire (145 ou 258 m²)",
+  "_id": ""
+ },
+ "lesiteimmo-27916911": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-27815257": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-27815255": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-27576966": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-27576965": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-27576964": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-27576963": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-27576962": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-27576961": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "lesiteimmo-26928365": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824080": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-52705556": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "< 150 m²",
+  "_id": ""
+ },
+ "fnaim-53297399": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823110": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53166262": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52824263": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52823665": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52823157": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52823685": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53209723": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53209858": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53209742": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53209709": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52697126": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52821406": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53119154": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52823830": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52823656": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-51327147": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52820362": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52821370": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52820230": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "villiers-sur-marne-immeuble-erp3-3070"
+ },
+ "fnaim-53108607": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52882144": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52824101": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53060128": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53185249": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53099579": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53275535": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53099482": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "limours-roussigny-cbre-930"
+ },
+ "fnaim-51686357": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53099717": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "noisy-le-grand-rer-a-832"
+ },
+ "fnaim-52267037": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-51757237": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-51955623": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-51905613": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-51974948": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52000099": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "déjà au radar (même lien)",
+  "_id": "argenteuil-rer-c-1440"
+ },
+ "fnaim-53220401": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-51755199": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-53099904": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "plus de 6 M€",
+  "_id": ""
+ },
+ "fnaim-52865544": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52854313": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824234": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52929707": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "doublon possible : même secteur, surface et description proches",
+  "_id": "paris18-montmartre-252"
+ },
+ "fnaim-52257909": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823346": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52882762": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "paris15-vaugirard-local-rdc-pmr-cabinet-medical-229"
+ },
+ "fnaim-53100019": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "doublon possible : même secteur, surface et description proches",
+  "_id": "paris17-ampere-entree-independante-196"
+ },
+ "fnaim-53100024": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53286405": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824001": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "paris17-cbre-local-vitrine-securit-rdc-219-sous-sol-porte-de-clichy-458"
+ },
+ "fnaim-52823112": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53275837": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52953225": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "doublon possible : même secteur, surface et description proches",
+  "_id": "boulogne-porte-saint-cloud-locaux-rdc-vitrine-issue-secours-pmr-216"
+ },
+ "fnaim-52823513": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "paris18-villa-de-guelma-bureau-atypique-plain-pied-309"
+ },
+ "fnaim-53099832": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53206547": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53279749": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099563": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53187979": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823197": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "paris15-cbre-local-angle-erpable-pmr-deux-acces-rdc-270-convention-310"
+ },
+ "fnaim-53099432": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824122": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824193": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52929694": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53194786": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "paris11-boulets-bureaux-rdc-erp-pmr-entree-sur-rue-494"
+ },
+ "fnaim-52823741": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "doublon possible : même secteur, surface et description proches",
+  "_id": "paris18-bnp-bureaux-renoves-rdc-erp-possible-duhesme-joffrin-432"
+ },
+ "fnaim-52882712": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824015": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "paris15-cbre-locaux-commerciaux-rdc-515-acces-independant-8-parkings-felix-faure-585"
+ },
+ "fnaim-52897515": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52871344": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823984": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "paris20-cbre-bureaux-erp5-rdc-1er-11-parkings-saint-fargeau-938"
+ },
+ "fnaim-53239590": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "paris11-bnp-bureaux-rdc-erp-possible-pmr-jean-aicard-saint-maur-581"
+ },
+ "fnaim-53099947": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823417": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53206548": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099849": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824211": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "paris15-cbre-local-commercial-projet-hotelier-dp-obtenue-patio-10-parkings-630"
+ },
+ "fnaim-53182344": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099783": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099567": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "paris12-bastille-savills-triplex-bureaux-acces-independant-457"
+ },
+ "fnaim-53200718": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "doublon possible : même secteur, surface et description proches",
+  "_id": "paris12-immprove-bureaux-independants-hall-accueil-rdc-433-reuilly-diderot-1220"
+ },
+ "fnaim-53241976": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53291833": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "paris15-newmark-castagnary-rdc-erp-acces-independant-cour-terrasse-860"
+ },
+ "fnaim-52683831": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52023129": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52683730": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53234168": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823276": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824096": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53156080": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823887": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824217": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099421": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53070952": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823244": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53244697": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099812": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "boulogne-sevres-bureaux-plain-pied-cour-15-parkings-potentiel-erp-458"
+ },
+ "fnaim-52956760": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52861801": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52929722": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53243608": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099986": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099447": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "saint-denis-cbre-bureaux-plaine-possibilite-erp3-type-r-front-populaire-599"
+ },
+ "fnaim-53163032": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "saint-ouen-cbre-bureaux-deux-niveaux-erpables-garibaldi-568"
+ },
+ "fnaim-53301512": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52820599": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52820733": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52820341": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53217164": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53271905": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52820373": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "vitry-sur-seine-cbre-locaux-neufs-profession-medicale-rdc-1er-6-parkings-806"
+ },
+ "fnaim-53274529": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52939564": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "vincennes-bnp-batiment-atypique-verriere-renove-sabotiers-360"
+ },
+ "fnaim-51180295": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "maisons-alfort-cbre-immeuble-independant-erp5-20-parkings-stade-1270"
+ },
+ "fnaim-53099988": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51987606": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "ivry-sur-seine-cbre-immeuble-independant-classement-erp5-cour-pierre-et-marie-curie-1398"
+ },
+ "fnaim-52821017": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52821562": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "fontenay-sous-bois-cbre-immeuble-independant-erp-possible-terrain-1634-1526"
+ },
+ "fnaim-52112175": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823924": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "paris20-cbre-commerce-neuf-657"
+ },
+ "fnaim-53207923": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51575599": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53275478": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53275520": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824069": {
+  "date": "2027-01-01",
+  "decision": "retenue",
+  "motif": "fiche ouverte et vérifiée le 01/01/2027",
+  "_id": "meaux-cbre-batiment-independant-showroom-facade-terrain-3504-1788"
+ },
+ "fnaim-52878034": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "chanteloup-en-brie-karea-local-activite-independant-hsp8-781"
+ },
+ "fnaim-52823278": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52877940": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même référence",
+  "_id": "serris-activite-954"
+ },
+ "fnaim-52878047": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51903253": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53185175": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53207971": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51178421": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52980642": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53185306": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52185238": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52186926": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53218910": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099881": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52878003": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52186915": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52076651": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52185262": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52186925": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52186923": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53156098": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53238145": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52131790": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823815": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53218941": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52873240": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099400": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51575869": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823267": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53129852": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823459": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51575948": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51777257": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53293224": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53144396": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823471": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099485": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52857586": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824108": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52661128": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51575955": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52901849": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "doublon possible : même secteur, surface et description proches",
+  "_id": "nanterre-767"
+ },
+ "fnaim-51179760": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "nanterre-batiment-independant-1660"
+ },
+ "fnaim-53099856": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51181112": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823834": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52953243": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52476392": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53218943": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51576345": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53099676": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53171812": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "doublon possible : même secteur, surface et description proches",
+  "_id": "saint-denis-reception-2192"
+ },
+ "fnaim-51751445": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52476351": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "tremblay-aerolians-batiment-neuf-activite-2788"
+ },
+ "fnaim-52002399": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52943154": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53185692": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823490": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53238113": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823862": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53291808": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52824136": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-52823853": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51905621": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51909098": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-53101752": {
+  "date": "2027-01-01",
+  "decision": "doublon",
+  "motif": "même bien déjà au radar",
+  "_id": "cergy-francis-combe-1651"
+ },
+ "fnaim-53099565": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51805616": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51762074": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
+  "_id": ""
+ },
+ "fnaim-51575924": {
+  "date": "2027-01-01",
+  "decision": "ecartee",
+  "motif": "hors critères après lecture : étage, activité ou bureaux sans accueil du public cité, logement ou non livré",
   "_id": ""
  }
 }

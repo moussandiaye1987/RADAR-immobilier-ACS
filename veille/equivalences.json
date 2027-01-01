@@ -1,6 +1,6 @@
 {
  "role": "Annonces du radar publiées sur un site protégé (SeLoger Bureaux & Commerces, PAP…) et retrouvées sur une source accessible. Seul le statut « verifiee » exclut automatiquement une candidature comme doublon ; « probable » la garde « à examiner » (diagnostic) jusqu'à comparaison des fiches. Aucune annonce existante n'est modifiée par ce fichier.",
- "verifie_le": "2026-12-30",
+ "verifie_le": "2027-01-01",
  "statut_possible": "probable = ressemblance trouvée par recherche web (agence, commune, surface, prix), fiches non comparées : la candidature reste à examiner ; verifiee = fiche accessible ouverte et comparée, preuves consignées dans « preuves » : doublon certain, exclu automatiquement ; differente = ce n'est pas le même bien (preuves consignées)",
  "correspondances": {
   "villeneuve-le-roi-plateau-1467": {
@@ -598,6 +598,14 @@
       "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774"
      ],
      "constat": "BureauxLocaux répond HTTP 403 ; l'extrait de recherche web reste le même (agence de Noisiel, 1 847 m², 2 000 000 €, autre page de l'agence à 1 480 m²). La fiche Orpi ouverte à Mareuil-lès-Meaux est un autre bien, déjà sur le radar (mareuil-les-meaux-hayette-reception-908).",
+     "conclusion": "aucune fiche du bien ouverte : statut laissé « probable »"
+    },
+    "examen_2027-01-01": {
+     "fiches_ouvertes": [],
+     "fiches_tentees": [
+      "https://www.bureauxlocaux.com/annonce/a-vendre-deux-cellules-commerciales-au-cour-dune-z--41482774"
+     ],
+     "constat": "BureauxLocaux répond HTTP 403 sur tout le site (24 recherches et page d'accueil) ; l'extrait de recherche web reste le même (Investisseur-Immo, 1 847 m², 2 000 000 €, autre page de l'agence à 1 480 m²). Aucune autre fiche accessible trouvée.",
      "conclusion": "aucune fiche du bien ouverte : statut laissé « probable »"
     }
    }
