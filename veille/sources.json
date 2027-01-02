@@ -58,13 +58,15 @@
   ],
   "pagination": "/page-N/ (ex. …/bureau/paris-75/page-2/) ; ?page=N renvoie toujours la première page",
   "remarque_bureaux": "Listes bureau et entrepôt lues le 30/12/2026 (8 départements) : à Paris, beaucoup de rez-de-chaussée avec vitrine ou « ERP possible » n'y figurent qu'en « bureau ». Le bas de fiche cite d'autres annonces : ne lire que le texte avant « Référence : ». Un même bien y est souvent publié par plusieurs agences.",
-  "remarque_villes": "La page /villes d'un département mêle des communes de province (Bordeaux, Brest, Nantes, Strasbourg…) : ne garder que les liens dont le code postal est en Île-de-France."
+  "remarque_villes": "La page /villes d'un département mêle des communes de province (Bordeaux, Brest, Nantes, Strasbourg…) : ne garder que les liens dont le code postal est en Île-de-France.",
+  "remarque_communes_bureaux": "Le 02/01/2027, les listes bureau et entrepôt ont été lues commune par commune (635 pages, 3 414 annonces) : environ 2 600 n'avaient jamais été vues. Carte : titre, agence, extrait, prix, surface ; la fiche ajoute « ERP », « Surface RDC » et « Dernière mise à jour ». Un même bien y figure souvent deux fois (bureau et entrepôt, suffixe -x2)."
  },
  "paruvendu": {
   "acces": "ok",
   "recherche": "https://www.paruvendu.fr/t/vente-local-commercial/ile-de-france/",
   "pagination": "?p=N",
-  "remarque": "Sur les cartes de la liste, le nombre de photos précède le prix (« 15 699 000 € » = 15 photos, 699 000 €) : lire le prix sur la fiche avant d'écarter un bien pour son prix (erreur corrigée le 01/01/2027)."
+  "remarque": "Sur les cartes de la liste, le nombre de photos précède le prix (« 15 699 000 € » = 15 photos, 699 000 €) : lire le prix sur la fiche avant d'écarter un bien pour son prix (erreur corrigée le 01/01/2027).",
+  "remarque_captcha": "Le 02/01/2027, verifier_liens.py a déclenché une page getCaptcha sur 31 liens ParuVendu, que le script classe à tort « redirigee » : les compter « non_verifiable », ne pas contourner. Les fiches ont répondu de nouveau ensuite."
  },
  "cessionpme": {
   "acces": "navigateur",
