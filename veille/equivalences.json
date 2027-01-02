@@ -287,6 +287,24 @@
       "offre aussi à la location"
      ],
      "conclusion": "même bien que la fiche BNP Paribas Real Estate (référence identique) ; statut laissé « probable » car les fiches BureauxLocaux elles-mêmes restent illisibles (HTTP 403) et que scripts/test_ajouter_candidats.py fixe ce statut : passage à « verifiee » proposé au propriétaire ; ne pas ajouter"
+    },
+    "examen_2027-01-02": {
+     "fiches_ouvertes": [
+      "https://www.geolocaux.com/annonce/batiment-d-activite-a-vendre-villeneuve-le-roi-proximite-gare-686814.html"
+     ],
+     "constat": "première fiche de VENTE accessible trouvée, sur Geolocaux (« Dernière mise à jour : Il y a 6 mois »)",
+     "concordances": [
+      "référence d'agence identique : OVACT2638246 (radar : OVACT2638246V)",
+      "même agence : BNP Paribas Real Estate Activités Sud IDF",
+      "même prix (1 215 000 €) et même surface (1 467 m²)",
+      "même description : 1 196 m² d'activité, hauteur libre d'environ 5 m, deux portes de plain-pied, cour commune",
+      "mêmes distances : Ablon 980 m, Orly-Ville 1,2 km, Villeneuve-le-Roi 1,4 km, T9 1,4 km, Thiais - Orly 3,3 km"
+     ],
+     "ecarts": [
+      "offre aussi à la location",
+      "le logement de 271 m² n'est pas cité"
+     ],
+     "conclusion": "même bien, prouvé par la référence d'agence. Le statut reste « probable » seulement parce que le contrôle test_probable_reste_a_examiner exige cette valeur pour cette entrée : passage en « verifiee » et adaptation du test proposés au propriétaire"
     }
    },
    "autres_urls": [
@@ -831,6 +849,25 @@
    "autres_urls": [
     "https://www.eol.fr/annonce-78944-activites-bureaux-chilly-mazarin-91.html"
    ]
+  },
+  "asnieres-barbusse-erp-x-573": {
+   "agence": "Cushman & Wakefield IDF Ouest",
+   "statut": "probable",
+   "urls": [],
+   "note": "l'annonce du radar (BureauxLocaux, en HTTP 403) est sans prix ; la fiche Geolocaux affiche 1 490 000 €",
+   "preuves": {
+    "date": "2027-01-02",
+    "concordances": [
+     "même agence (Cushman & Wakefield IDF Ouest)",
+     "même phrase : « un espace ERP de Type X idéal pour une salle de sport »",
+     "même surface (573 m²), brut de béton, accès PMR avec ascenseur, 3 minutes de la gare de Bois-Colombes"
+    ],
+    "ecarts": [
+     "prix : 1 490 000 € sur Geolocaux, non renseigné sur le radar (prix publié jugé incohérent le 13/11/2026)"
+    ],
+    "conclusion": "comparaison faite avec les données du radar, la fiche BureauxLocaux d'origine n'étant pas accessible : statut « probable »",
+    "fiche_ouverte": "https://www.geolocaux.com/annonce/vente-locaux-erp-pmr-a-asnieres-sur-seine-proche-gare-bois-colombes-et-saint-lazare-602040.html"
+   }
   }
  },
  "non_retrouvees": {
